@@ -227,7 +227,7 @@ Read Whitney beside Pāṇini. Whitney states what happens to the base: before a
 or i goes, and the first syllable of a secondary word may take vṛddhi. Among his -tā words is
 your own ममता, which he files as "of special formation" (§1237c); its base, मम, is a form of the pronoun अहम्. Pāṇini says when
 each thing happens. The final vowel goes where the base is bha (6.4.148), and a base is bha before an
-affix that begins with a vowel or य्, by 1.4.18 — the same line that Whitney draws, "a vowel or y". The
+affix that begins with a vowel or य्, by 1.4.18 — the same line that Whitney draws, "a vowel or with y". The
 first vowel takes vṛddhi where the affix carries ञ् or ण् as a marker.
 
 **The marker decides.** ठञ् and अञ् carry ञ्, अण् carries ण् — vṛddhi: लौकिक; दैवम्, whose अञ् a
@@ -1261,7 +1261,7 @@ peeking mid-quiz.
    as in §13, model sentence 5. ((a) यदा pairs with तदा, §12 mistake 6; (b) ततः "then" stands in the
    second clause, where v3.c05.l03 accepted it after यदा; the blank opens the first clause, and तावत्
    in the second asks for यावत्.)
-9. (b) — FACT [REF:monierwilliams1899 s.v. daiva]; the headword of §14. ((a) "a scholar" is today's पण्डितः;
+9. (b) — FACT [REF:monierwilliams1899 s.v. 1. daiva]; the headword of §14. ((a) "a scholar" is today's पण्डितः;
    (c) "the Veda" is today's वेदः.)
 10. (c) — TRADITION, §8 Step 2: 8.2.9 turns the म् of मतुप् into व् after a base in अ. ((a) बल keeps its
     last sound, अ; (b) बलवान् is one word, a taddhita derivative, not a compound.)

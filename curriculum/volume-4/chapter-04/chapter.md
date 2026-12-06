@@ -39,7 +39,7 @@ corrected. The fifth lesson is the Chapter 4 exam. The Hitopadeśa's story of th
 traveller is read in the first two lessons and its next part, the trap sprung, unseen, in the exam; the serial "the monkey
 and the crocodile, continued" takes the two friends out to sea. Every quoted sūtra is printed as the
 data file gives it; every commentary line is "text of the GRETIL e-text", but for the few readings that Teacher
-Notes of lessons 2 and 5 take from ashtadhyayi.com's text of the commentaries, each marked where it stands.
+Notes of lessons 1, 2 and 5 take from ashtadhyayi.com's text of the commentaries, each marked where it stands.
 
 ## Goals
 

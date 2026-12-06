@@ -1468,7 +1468,7 @@ has it, with the corrections listed (none other is made). Their sense gives the 
 - **On 2.2.18** (lines 9625; 9627–9629; 9632): *nityam iti vartate / … ku-gati-prādayaḥ samarthena
   śabdāntareṇa saha nityaṃ samasyante, tatpuruṣaś ca samāso bhavati / kuḥ pāpārthe - kupuruṣaḥ / gati -
   urarīkṛtam / … svatī pūjāyām - supuruṣaḥ* — no correction (the e-text's *urarīkṛtam* kept as
-  printed). The su of सुप्रभातम् is the Kāśikā's *su … pūjāyām*, "in the sense of praise".
+  printed). The su of सुप्रभातम् is the su of the Kāśikā's *svatī pūjāyām*, "su and ati, in the sense of praise".
 - **On 2.2.19** (lines 9676–9677; 9681): *upapadam atiṅantaṃ samarthena śabdāntareṇa saha
   samasyate nityam, tatpuruṣaś ca samāso bhavati / kumbhakāraḥ / … tena gatikārakopapadānāṃ kṛdbhiḥ saha
   samāsavacanaṃ prāk subutpatteḥ ity etad upapannaṃ bhavati* — no correction. Its last sentence is §8

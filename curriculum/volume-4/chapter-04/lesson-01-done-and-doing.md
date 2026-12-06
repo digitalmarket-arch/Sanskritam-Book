@@ -1454,7 +1454,7 @@ it, with the corrections listed (none other is made). Their sense gives the Engl
   bhavati jhalādau kṅiti pratyaye parataḥ / … anudāttopadeśā anunāsikāntā
   yamiraminamigamihanimanyatayaḥ* — no correction. The list of six roots is paraphrased in §8 Step 2.
 - **On 8.2.30** (lines 78707; 78712–78713): *cavargasya kavargādeśo bhavati jhali parataḥ, padānte ca /
-  … vaktā / vaktum* — no correction. After *vaktum* its examples run on to the pada-end case, वाक् among them: the course's example is the Kāśikā's own.
+  … vaktā / vaktum* — no correction. After *vaktum* its examples run on to the pada-end case, वाक् among them (read in ashtadhyayi.com's text of the Kāśikā, the second witness; the lines above stop at *vaktum*): the course's example is the Kāśikā's own.
 - **On 6.1.15** (lines 51504; 51508–51511; 51525): *teṣāṃ vacisv api yajādīnāṃ kiti pratyaye parataḥ
   samprasāraṇam bhavati / … vaci - uktaḥ / uktavā / svapi - suptaḥ / suptavān / … vada - uditaḥ* — read
   *vacisv api* as *vacisvapi-* and *uktavā* as *uktavān*. The source of उदित on the kṛt card.

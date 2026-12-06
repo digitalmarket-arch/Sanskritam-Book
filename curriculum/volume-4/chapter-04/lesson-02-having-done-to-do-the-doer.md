@@ -716,8 +716,8 @@ Words owned: सः, गृहम्, भोजन [भोजनम्], खा�
 व्याघ्रः, पान्थः, सरः; today's पश्चात्, स्नाति [स्नात्वा], शक्नोति, आकर्णयति [आकर्ण्य], लोभः
 [लोभात्], पङ्कः [पङ्कात्], आलोचयति [आलोचय, its imperative], and the card's वक्ता, गत्वा, आगत्य,
 कर्तुम्. वदति takes the person spoken to in the accusative: Apte s.v. vad gives "address, speak to"
-[REF:apte1890 s.v. vad], and the Hitopadeśa has *taṃ maṇḍūka-nātham avadat* "he spoke to the lord of
-the frogs" [REF:hitopadesha]. Sentence 2 is the doves' story of v3.c06.l02 in one line: the mouse
+[REF:apte1890 s.v. vad], and the Hitopadeśa's fourth book has *taṃ maṇḍūka-nātham avadat* "he spoke to the lord of
+the frogs" [REF:hitopadesha 4]. Sentence 2 is the doves' story of v3.c06.l02 in one line: the mouse
 came, then cut.
 
 The joins: पश्चात् भोजनम् → पश्चाद्भोजनम्, तत् वचनम् → तद्वचनम् — त् → द् before a voiced sound;
@@ -796,7 +796,7 @@ track).
 | पश्चात् | paścāt | /pɐɕt͡ɕɑːt̪/ | afterwards; after, behind [+ gen. or abl.] | बाद में, पीछे | ledger-new — indeclinable — MW "afterwards … (pleonast. after tatas or an ind.p.) … (as a prep. with abl. or gen.) after, behind"; Apte "ind. (Used by itself or with gen. or abl.)" |
 
 Four notes. **स्नाति** is class 2, like याति: no sign, the endings straight on the root — स्नाति,
-स्नान्ति. Its -तृ is not on the card: no form of it was found in the opened dictionaries. **शक्नोति**
+स्नान्ति. Its -तृ is not on the card: the opened dictionaries give it no meaning of its own. **शक्नोति**
 is class 5, like आप्नोति, and you produce its singular and its 3rd plural, शक्नुवन्ति, which keeps the उ of its
 sign as उव् after the conjunct क्न्, by a rule in Teacher Notes, as c03.l03's आप्नुवन्ति does — a cell
 of this table, ✓ as आप्नुवन्ति is. **आकर्णयति** is
@@ -858,7 +858,7 @@ Monier-Williams or an e-text the course has opened. Its sources are in Teacher N
 
 | Verb [owned] | -त [क्त] | -तवत् m. sg. | present participle m. sg. [✓ cells] | -त्वा | -य [with a prefix] | -तुम् | -तृ, nom. sg. |
 |---|---|---|---|---|---|---|---|
-| करोति [कृ] | कृत | कृतवान् | कुर्वन् · कुर्वाणः | कृत्वा | उपकृत्य [◐; Panc 1.366] | कर्तुम् | कर्ता [owned] |
+| करोति [कृ] | कृत | कृतवान् | कुर्वन् · कुर्वाणः | कृत्वा | उपकृत्य [◐; Pañcatantra 1] | कर्तुम् | कर्ता [owned] |
 | गच्छति [गम्] | गत | गतवान् | गच्छन् | गत्वा | आगत्य / आगम्य; उपगम्य / उपगत्य [the second pair ◐] | गन्तुम् | गन्ता |
 | ब्रवीति [वच्] | उक्त | उक्तवान् | — | उक्त्वा | — | वक्तुम् | वक्ता |
 | पठति [पठ्] | पठित | पठितवान् | पठन् | — | — | — | — |
@@ -913,7 +913,7 @@ lesson 1's inventory card only.
 - **A short root vowel before -य → -त्य:** आगत्य, उपगत्य, उपकृत्य.
 - **The negative अ- is no prefix:** अकृत्वा keeps -त्वा [the Kāśikā's counter-example; ○].
 
-उपकृत्य is उप + कृ "help" [Monier-Williams s.v. upa-kṛ], from a Pañcatantra verse [Panc 1.366]:
+उपकृत्य is उप + कृ "help" [Monier-Williams s.v. upa-kṛ], from a verse of the Pañcatantra's first book [REF:panchatantra tantra 1]:
 "having helped"; प्रदाय is प्र + दा "give": "having given"; उपगम्य or उपगत्य is उप + गम् "approach"
 [Monier-Williams s.v. upa-gam]: "having approached". None of these verbs is on your list: the four
 forms stand on the card for their shapes, ◐ — read, never asked, scored or offered as an option.
@@ -1399,8 +1399,8 @@ bracket line prints the source of a carried word as the data file gives it, and 
   same words upasarga when they are joined to a verb (both v3.c05.l03). So a prefix is an avyaya — the
   first member that 7.1.37's अनञ्पूर्वे asks for, as the Kāśikā reads it: after *akṛtvā, ahṛtvā* it goes
   on with *paramakṛtvā, uttamakṛtvā*, compounds whose first member is not नञ् and that keep -त्वा, and it
-  takes *anañ* as what is other than नञ् and like it, an avyaya (read in ashtadhyayi.com's text; the
-  GRETIL line numbers are to be added when the e-text can be opened). The Laghusiddhāntakaumudī, read in the same site's text, reads
+  takes *anañ* as what is other than नञ् and like it, an avyaya (read in ashtadhyayi.com's text of the Kāśikā, the
+  second witness, after *ahṛtvā* in its comment on 7.1.37; the GRETIL e-text was not opened for these words, and no GRETIL line is cited for them). The Laghusiddhāntakaumudī, read in the same site's text, reads
   the rule so too: अव्ययपूर्वपदेऽनञ्समासे क्त्वो ल्यबादेशः स्यात्। [REF:laghukaumudi on 7.1.37]
 - **The headings replaced by "(further headings: Teacher Notes)"** in §8's bracket lines, by the data
   file's `ad` field: आद्युदात्तश्च, 3.1.3 (accent: Volume 5), over 3.4.21 and 3.3.10; असिद्धवदत्राभात्,
@@ -1457,7 +1457,7 @@ has it, with the corrections listed (none other is made). Their sense gives the 
 - **On 1.1.39** (lines 1168–1169): *kṛd yo ma-kāra-antaḥ, ej-antaś ca tad-antaṃ śabda-rūpam
   avyaya-sañjñaṃ bhavati / svāduṅ-kāraṃ bhuṅkte* — no correction. Its example is an -अम् absolutive, a
   णमुल् form (the affix 3.4.22 above first gives; स्वादुङ्कारम् itself is made by 3.4.26 स्वादुमि णमुल्,
-  the Kāśikā's first example there), not a -तुम्; the lesson says that -तुम् ends in म् and so falls under the rule, and
+  the Kāśikā's first example there, read in ashtadhyayi.com's text, the second witness), not a -तुम्; the lesson says that -तुम् ends in म् and so falls under the rule, and
   no more.
 - **On 8.3.24** (line 80823): *nakārāsya makārasya ca apadāntasya anusvārādeśo bhavati jhali
   parataḥ* — read *nakārāsya* as *nakārasya*.
@@ -1478,10 +1478,11 @@ Pañcatantra e-text (*pradāya*; *upakṛtya*, Panc 1.366, line 2030; *ākarṇy
 ā-karṇaya ("ind.p. ā-karṇya") and s.v. 1. snā ("ind.p. snātvā́"). **-तुम्:** Apte's root entries
 (*kartuṃ, gaṃtuṃ, vaktuṃ, draṣṭuṃ, śrotuṃ, dātuṃ, jetuṃ, netuṃ, hartuṃ, bhavituṃ, carituṃ,
 jñātuṃ*); Whitney §968 (*kártum, cáritum, bhávitum*); the Kāśikā under 8.2.30 (*paktum*);
-Monier-Williams s.v. viś ("inf. veṣṭum") for प्रवेष्टुम्, and s.v. 1. snā ("inf. snātum"). **-तृ:**
-Monier-Williams s.v. kartṛ, gantṛ, vaktṛ, draṣṭṛ, śrotṛ, dātṛ, pra-veṣṭṛ; Whitney §943. Not printed,
-for want of a checked form: स्नाता — Monier-Williams has only *a-snātṛ* — and an -अयितुम् of
-आलोचयति.
+Monier-Williams s.v. 1. viś ("inf. veṣṭum") for प्रवेष्टुम्, and s.v. 1. snā ("inf. snātum"). **-तृ:**
+Monier-Williams s.v. kartṛ, gantṛ, vaktṛ, draṣṭṛ, śrotṛ, 1. dātṛ, pra-veṣṭṛ; Whitney §943. Not printed,
+for want of a checked form: स्नाता — Monier-Williams lists the stem snātṛ only as a pointer to
+*a-snātṛ* "not fond of bathing" (RV.), and has the -तृ noun "one who bathes, a bather" only with a
+prefix, *pra-snātṛ* (Nir.); Apte has no entry for snātṛ — and an -अयितुम् of आलोचयति.
 
 **The policy on forms**, said to the teacher: द्रष्टुम्, द्रष्टा, दृष्ट्वा, आलोच्य and प्रवेष्टुम् take
 shapes that rules in Teacher Notes make. They are scored as forms of the language — Whitney, Apte,
@@ -1525,7 +1526,7 @@ the cells of -तृ beyond T5's ✓ cells ◐; शक्नोति's dual and
 it. Second, \*गन्त्वा: keep the pairs of Step 5 on the board. Third, the negative अ-: अकृत्वा keeps
 -त्वा. नञ् is no prefix — §15 (3) says so for the learner's choice of form — but that is not Pāṇini's
 reason: 7.1.37 names नञ् and leaves its compound out, as the Kāśikā's अकृत्वा shows; नाना and द्विधा are no
-prefixes either, and the Kāśikā's नानाकृत्य and द्विधाकृत्य take -य. Whitney §990b states the अकृत्वा fact of
+prefixes either, and the Kāśikā's नानाकृत्य and द्विधाकृत्य take -य [words that the first "…" of the 7.1.37 line above cuts, read in ashtadhyayi.com's text, the second witness]. Whitney §990b states the अकृत्वा fact of
 the language. Fourth, 6.4.38: learners who have learnt आगत्य mark आगम्य wrong;
 both are right, and the keys accept both.
 
