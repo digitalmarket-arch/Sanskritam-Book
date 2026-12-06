@@ -821,8 +821,8 @@ next." (End card: संवादः।)
 - **Assets (all planned):** exam role cards (spare blank cards, the nine-asker deck,
   and the answer sheet for tasks A, B, D; layout per §23); listening test (12 items +
   key file); dictation set; chapter quiz + separate key (keys never on a learner
-  sheet). Reused, not re-made: l04's price-tag cards (v2c05l04-price-tags-and-role-
-  cards.pdf).
+  sheet). Reused, not re-made: l04's price-tag cards
+  (v2c05l04-price-tags-and-role-cards.pdf).
 - **Sibling availability:** v2.c05.l01–l04 were drafted in parallel; all four landed on
   disk before this draft closed, and every "l0N §…" pointer was checked against them
   (re-verified against the real files at review, Pass D). Checked: l01 §13, §14, §15;

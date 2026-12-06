@@ -4,6 +4,21 @@ All notable changes to the Sanskritam 2.0 curriculum. Format follows
 [Keep a Changelog](https://keepachangelog.com/); versions are project-wide milestones
 (individual lessons also carry their own semver in front matter).
 
+## [Unreleased]
+
+### Fixed
+
+- **Erratum, words split at a line-final hyphen in nine places of released lessons** (found at the
+  v4.c04 review, where two such splits in its own drafts were joined). The site shows a line break
+  inside a paragraph as a space, so a hyphenated word split across two lines was printed as two
+  words ("beside- not-below"). Each is now on one line: v1.c02.l02 Teacher Notes (beside-not-below,
+  smile-to-whistle), v2.c01.l05 (fluency-maintenance), v2.c02.l01 (meaning-bearing), the v2.c04
+  chapter frame (person-pattern wheel, doing-dialogue audio), v2.c04.l03 (daily-conversation),
+  v2.c05.l05 (the file name of the price-tag cards) and v2.c06.l04 (*un-break-able*). Four
+  line-final hyphens stay as they are, because the space after them is meant: "a k- they
+  inherited" (v2.c05.l01), "put -ए- inside" (v3.c03.l04), "माता- in C4" (v3.c05.l05) and "a
+  thematic -अ- stem" (v4.c03.l02). No wording changed. The JSON exports are regenerated.
+
 ## [0.22.0] — 2026-12-06
 
 Volume 4 (पाणिनीयम् · The Pāṇinian System), Chapter 4, कृत्-तद्धित-समासाः · Derivation & Compounds,

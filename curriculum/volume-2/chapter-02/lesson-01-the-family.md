@@ -306,8 +306,8 @@ every ऋ word since v1.c02.l03. The regional habit [ɾɪ] ("grih") is noted as 
 the target. Then /ɦ/ into a full final /ɐm/.
 
 **Narrow note — the two long ī words:** भगिनी /bʱɐgin̪iː/ and पुत्री /put̪ɾiː/ end in
-/iː/ — dīrgha, twice the length of the इ inside भगिनी. Final-vowel length is meaning-
-bearing in Sanskrit; give it its two beats.
+/iː/ — dīrgha, twice the length of the इ inside भगिनी. Final-vowel length is
+meaning-bearing in Sanskrit; give it its two beats.
 
 ## 11. Mouth Position
 

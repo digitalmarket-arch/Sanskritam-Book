@@ -866,8 +866,8 @@ courtesy exam.)
   keys never on the question sheet).
 - **Related lessons:** consolidates v2.c01.l01–l04; Station 0 collects the four
   lessons' converged +1-day/+1-week intervals; task E's micro-check keeps v1.c04
-  (varṇamālā) and v1.c05 (conjuncts) machinery warm — the volume's declared fluency-
-  maintenance habit begins here. Gates v2.c02 (परिवारः जगच्च — Family & the World);
+  (varṇamālā) and v1.c05 (conjuncts) machinery warm — the volume's declared
+  fluency-maintenance habit begins here. Gates v2.c02 (परिवारः जगच्च — Family & the World);
   this lesson's own +1-week re-runs (tasks C and E, fresh role card) land inside
   v2.c02's calendar.
 - **Rubric home:** §22 is the machine-readable rubric source; export flag

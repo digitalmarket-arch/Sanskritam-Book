@@ -931,8 +931,8 @@ narrator reads the cue, not the English spelling.
   booked verbatim in §20; the story's सायम्/गृहम् opening seeds the day-passage style,
   and the passage will turn the question on the reader), v2.c04.l05 (exam task C tests
   करोमि-करोषि-करोति as whole-word rows; task D's register cards reuse §15's honest
-  lines; Station 3 re-runs the doing-dialogue, both roles), v2.c05 (संवादः — the daily-
-  conversation chapter this engine gates), Volume 3 (the case system behind the म्-dress;
+  lines; Station 3 re-runs the doing-dialogue, both roles), v2.c05 (संवादः — the
+  daily-conversation chapter this engine gates), Volume 3 (the case system behind the म्-dress;
   tense beyond the present), and Volume 4 (कृ's full paradigm — the 1.x कृ-ubhayapadī
   fix lands there per ROADMAP).
 - **Editorial decisions (resolved):** the chapter fact base (§1/§3) left अन्नम्/क्षीरम्

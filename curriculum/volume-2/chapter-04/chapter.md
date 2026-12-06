@@ -56,9 +56,9 @@ By the end of this chapter the learner can:
 
 ## Assets manifest
 
-All `planned:`; per-lesson §23–24 prompts: the verb-bank action cards, the person-
-pattern wheel (the chapter keystone: one verb, three endings, three pronouns), doing-
-dialogue audio, the Chapter 4 drill pack (per-lesson dialogue audio: l01 and l02 §16/§17), the day-passage illustration + three-speed audio, conjugation exam
+All `planned:`; per-lesson §23–24 prompts: the verb-bank action cards, the
+person-pattern wheel (the chapter keystone: one verb, three endings, three pronouns),
+doing-dialogue audio, the Chapter 4 drill pack (per-lesson dialogue audio: l01 and l02 §16/§17), the day-passage illustration + three-speed audio, conjugation exam
 sheet, chapter quiz + key.
 
 ## Assessment

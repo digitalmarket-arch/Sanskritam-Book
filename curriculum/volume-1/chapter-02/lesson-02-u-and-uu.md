@@ -657,8 +657,8 @@ after" handles position; for direction, have students say "short curls back, lon
 on" as they write until it becomes silly, then unnecessary.
 
 **Dictation logistics:** read each word twice at natural speed, 10-second writing gap; do
-not over-round or over-lengthen as a hint. Collect error types, not just scores: beside-
-not-below, flipped hook, and length errors each get different remediation (stroke card,
+not over-round or over-lengthen as a hint. Collect error types, not just scores:
+beside-not-below, flipped hook, and length errors each get different remediation (stroke card,
 mnemonic, ladder drill respectively).
 
 **Differentiation — Hindi-literate learners:** the writing is automatic for them; their
@@ -670,8 +670,8 @@ to recitation-grade 2:1 in exercise 5, where fluency otherwise lets them coast.
 
 **What students find hard:** sustaining rounding through the second beat of ऊ (the mirror
 fixes what the ear forgives); hearing कुल/कूल at natural speed (normalize the 1-day retest —
-scores jump after sleep); and believing that lips alone are not enough — the smile-to-
-whistle slide, done slowly, converts the skeptics.
+scores jump after sleep); and believing that lips alone are not enough — the
+smile-to-whistle slide, done slowly, converts the skeptics.
 
 ## 23. AI Image Prompt
 

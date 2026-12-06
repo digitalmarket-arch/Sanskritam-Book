@@ -598,8 +598,8 @@ is not a historian.
   names no one and gives no date.
 
 The 1.x unit closed by crediting word-building from roots and affixes to a special
-genius of Sanskrit. The building is real; the uniqueness is not. English builds *un-
-break-able* and *tele-vision*; German builds *Fern-seh-er*. What Sanskrit has is a large,
+genius of Sanskrit. The building is real; the uniqueness is not. English builds
+*un-break-able* and *tele-vision*; German builds *Fern-seh-er*. What Sanskrit has is a large,
 highly productive system of roots, prefixes, suffixes and compounds — and a grammatical
 tradition that described that machinery in unusual detail, which Volume 3 begins to open
 [REF:cardona1997].
