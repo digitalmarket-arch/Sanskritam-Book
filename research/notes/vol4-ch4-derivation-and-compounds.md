@@ -2469,11 +2469,15 @@ collected when the sheet is handed out (B1 (3) asks आगत्य, which C (1)
 >   v4.c04.l05's Station 0 runs exactly this. **(4 min)**
 > - +1 week: derive पाणिनीयम् — derive, according to Pāṇini, in table form, पाणिनि + छ → पाणिनीयम्, each
 >   step with its sūtra; v4.c04.l05's Station 0 runs exactly this. **(5 min: 4 to write, 1 to mark)**
-> - Prompts (unscored, 1 min, said aloud): the two frames of -त, one sentence each (v4.c04.l01) · the
->   k-marker's three jobs, one form each (v4.c04.l02) · भवति's future, 3rd singular (v4.c03.l06)
+> - Prompts (unscored, 1 min, said aloud): the two frames of -त, one sentence each — "The book
+>   has been read by me", "Sītā has gone to the forest" (v4.c04.l01) · the k-marker's three jobs, one
+>   form each — the -त्वा of कृ, गम् and वच् (v4.c04.l02) · भवति's future, 3rd singular (v4.c03.l06)
 
-Key (✓ only): S0-fg and S0-ff as table 0.I; prompts: मया पुस्तकं पठितम्; रामो वनं गतः · कृत्वा (no guṇa),
-गत्वा (the nasal gone), उक्त्वा (samprasāraṇa) · भविष्यति. The teacher says aloud before the sitting
+Key (✓ only): S0-fg and S0-ff as table 0.I; prompts: मया पुस्तकं पठितम्; सीता वनं गता · कृत्वा (no guṇa),
+गत्वा (the nasal gone; left out when the lot has drawn गत्वा for task C (1)), उक्त्वा (samprasāraṇa) ·
+भविष्यति. The first two prompts name their sentences and roots, so that no answer said aloud is a form
+or a sentence that a task, a retake or the quiz asks: a free choice could give रामो वनं गतः, quiz Q3's
+sentence with task A (2)'s गतः, or श्रुत्वा, B1 (2)'s absolutive. The teacher says aloud before the sitting
 that task C will not ask पाणिनीयम् and that no task asks the six compounds of item 1 (the rule settled at
 Chapter 3: Station 0 before a sitting is said aloud when a task uses the same material). Tasks A–E,
 the quiz and the retake sets use no item of S0-fg or S0-ff (§6 item 9).
@@ -2488,7 +2492,7 @@ rule, no ◐ form, no accent, no D-tier number with the card closed). §6: the c
 lines, from §13 of l01, l03, l04 (मया पुस्तकं पठितम्। · बलमस्यास्तीति बली। · राज्ञः पुरुषो राजपुरुषः।).
 §7: the Hindi of the tasks' instructions (the task names as the booklet prints them in Hindi). §8:
 the instructions, task by task, with how to use the card. §9–§11: the chapter's sound points
-(ब्ध, ष्ट, -त्वा, the vṛddhi diphthongs) in one drill of eight words, read before the sitting.
+(ब्ध, ष्ट, -त्वा, the vṛddhi diphthongs) in one drill of seven words, none of them a form that a task or a retake asks the learner to make (the editor's ruling at drafting), read before the sitting.
 
 ### §12 Common mistakes (the chapter's six)
 
@@ -2766,7 +2770,12 @@ task's remediation exercise, nor a derivation any lesson prints worked (§6 item
 *Key:* B′1 (1) बालिका मालां गृहीत्वा नृत्यति। (2) गुरुः श्लोकं श्रुत्वा हसति। (3) नृपो नगरमागत्य सभां
 प्रविशति। [आगम्य accepted] (4) मकरो वानरस्य कथां श्रुत्वा स्वपिति। (5) पिता पुत्राय धनं दत्त्वा गच्छति। (6) वानरो
 मकरं दृष्ट्वा वृक्षं गच्छति। B′2 (1) पक्तुम् (2) जेतुम् (3) हर्तुम् (4) नेतुम् — before a consonant the joined पक्तुं, हर्तुं score the same. B′3 (1) दातारः (2) कर्तारम्
-(3) गन्तारः (4) द्रष्टारम्. (None is an item of l02 Ex 1, Ex 2 or Ex 4; B′1 (4) shares neither a sentence nor an absolutive with them.)
+(3) गन्तारः (4) द्रष्टारम्. (None is an item of l02 Ex 1, Ex 2 or Ex 4. B′1 (1), (3) and (6) ask गृहीत्वा, आगत्य and दृष्ट्वा, which Ex 1
+asks of other sentences; B′1 (4) shares neither a sentence nor an absolutive with Ex 1, Ex 2 and Ex 4,
+and asks श्रुत्वा, as B′1 (2) does: the kṛt card's other ✓ absolutives are Ex 1's answers, B′1 (5)'s
+दत्त्वा, and गत्वा, उक्त्वा and स्नात्वा, said or read before the sitting (§3's prompts, §9's drill, §13's
+models), which no item of B or B′ asks. No -तुम् or -तृ form of B′2–B′3 is an answer of l02 Ex 2 or
+Ex 4.)
 
 *C′ (18; pass 13; the same card):* Derive, according to Pāṇini, in table form, each step with its sūtra (number
 read off the card): (1) प्र + विश् + क्त्वा → प्रविश्य (2) माला + छ → मालीयम् (3) वने

@@ -114,8 +114,9 @@ Then one minute: swap and mark against the key, and log the two scores beside th
 
 **The prompts — one minute, said aloud, unscored.**
 
-1. From v4.c04.l01: the two frames of -त — one sentence each.
-2. From v4.c04.l02: the k-marker's three jobs — one form each.
+1. From v4.c04.l01: the two frames of -त — one sentence each: say "The book has been read by me" and
+   "Sītā has gone to the forest".
+2. From v4.c04.l02: the k-marker's three jobs — one form each: the -त्वा of कृ, of गम् and of वच्.
 3. From v4.c03.l06: भवति's future, 3rd singular.
 
 <details><summary>उत्तराणि · Station 0 key</summary>
@@ -147,12 +148,13 @@ its final इ before a taddhita"), and 1.4.18 [Q] by number or gist. Step 2 scor
 marked it, or with lesson 4's tools: "the ending inside goes (2.4.71)". A slip sends you to lesson 3
 §13, derivation (a), and §8 Step 3.
 
-**The prompts.** (1) Any sentence of each frame — for one, मया पुस्तकं पठितम्: the -त agrees with the
-thing done, the doer in the instrumental; for the other, सीता वनं गता: a verb of motion, the -त agrees
-with the doer (lesson 1 §15 (5)). (2) No guṇa — कृत्वा [1.1.5]; the nasal gone — गत्वा [6.4.37];
-samprasāraṇa — उक्त्वा [6.1.15]: any form of lesson 2's k-marker card for each job, the rules by gist.
-(3) भविष्यति. Unscored. If the examiner's lot has drawn गत्वा for task C (1), prompt 2 is said with the
-first and the third job only (§22).
+**The prompts.** (1) मया पुस्तकं पठितम्: the -त agrees with the thing done, the doer in the
+instrumental; सीता वनं गता: a verb of motion, the -त agrees with the doer (lesson 1 §15 (5)). (2) No
+guṇa — कृत्वा [1.1.5]; the nasal gone — गत्वा [6.4.37]; samprasāraṇa — उक्त्वा [6.1.15]; the rules by
+gist. (3) भविष्यति. Unscored. Prompts 1 and 2 name their sentences and roots, so that no answer said
+aloud is a form or a sentence that a task, a retake or the quiz asks (§22, the exam guard). If the
+examiner's lot has drawn गत्वा for task C (1), prompt 2 is said with the first and the third job only
+(§22).
 </details>
 
 **Said aloud before the sitting.** Task C will not ask पाणिनीयम्, and no task asks the six compounds
@@ -459,18 +461,17 @@ item 3). The tracks of lessons 1–4 are the models: 🔊
 `planned:assets/audio/volume-4/v4c04l03-derivation-read.mp3` and
 `planned:assets/audio/volume-4/v4c04l04-derivation-read.mp3`. This lesson plans no track of its own.
 
-**The drill — eight words, each twice,** slowly, then at speed:
+**The drill — seven words, each twice,** slowly, then at speed:
 
 1. लब्धः /lɐbd̪ʱɐh/ — the lips close for ब and open on a breathy ध at the teeth: no vowel between.
 2. लब्धवान् /lɐbd̪ʱɐʋɑːn̪/ — the same ब्ध, then व with the lower lip at the upper teeth.
-3. अष्ट /ɐʂʈɐ/ — "eight": the tongue curls back for ष and stays curled for ट.
-4. श्रेष्ठः /ɕɾeːʂʈʰɐh/ — "best": ष, then ठ with the tongue still curled back and a breath after it: do not let it flatten to a dental थ.
-5. कृत्वा /kr̩t̪ʋɑː/ — त at the teeth, then the lower lip comes up to the upper teeth for व, lips unrounded, with no vowel between.
-6. उक्त्वा /ukt̪ʋɑː/ — three consonants in one breath: क, त, व.
-7. दैवम् /d̪ɐi̯ʋɐm/ — ऐ, the vṛddhi of ए: two vowels in one syllable, /ɐi̯/, not a long ए.
-8. कौतुकम् /kɐu̯t̪ukɐm/ — "curiosity": औ, two vowels in one syllable, /ɐu̯/, not a long ओ.
+3. अष्ट /ɐʂʈɐ/ — "eight": the tongue curls back for ष and stays curled for ट: do not let it flatten to a dental त.
+4. कृत्वा /kr̩t̪ʋɑː/ — त at the teeth, then the lower lip comes up to the upper teeth for व, lips unrounded, with no vowel between.
+5. उक्त्वा /ukt̪ʋɑː/ — three consonants in one breath: क, त, व.
+6. दैवम् /d̪ɐi̯ʋɐm/ — ऐ, the vṛddhi of ए: two vowels in one syllable, /ɐi̯/, not a long ए.
+7. कौतुकम् /kɐu̯t̪ukɐm/ — "curiosity": औ, two vowels in one syllable, /ɐu̯/, not a long ओ.
 
-Say 7 beside the word it comes from: देव — दैवम्. The vowel you hear change is the first vowel.
+Say 6 beside the word it comes from: देव — दैवम्. The vowel you hear change is the first vowel.
 
 ## 10. IPA
 
@@ -478,7 +479,7 @@ No new values — spot-checks on known symbols.
 
 **The title:** चतुर्थपरीक्षा /t͡ɕɐt̪uɾt̪ʰɐpɐɾiːkʂɑː/ — one word, read whole.
 
-**The drill's eight:** लब्धः /lɐbd̪ʱɐh/ · लब्धवान् /lɐbd̪ʱɐʋɑːn̪/ · अष्ट /ɐʂʈɐ/ · श्रेष्ठः /ɕɾeːʂʈʰɐh/ ·
+**The drill's seven:** लब्धः /lɐbd̪ʱɐh/ · लब्धवान् /lɐbd̪ʱɐʋɑːn̪/ · अष्ट /ɐʂʈɐ/ ·
 कृत्वा /kr̩t̪ʋɑː/ · उक्त्वा /ukt̪ʋɑː/ · दैवम् /d̪ɐi̯ʋɐm/ · कौतुकम् /kɐu̯t̪ukɐm/.
 
 **Lines of §16, joined:** कृत्वेति /kr̩t̪ʋeːt̪i/ · कस्तद्धितः /kɐst̪ɐd̪d̪ʱit̪ɐh/ · वृद्धिर्नास्ति
@@ -1601,7 +1602,13 @@ names when the lot draws it. No kṛt card, no taddhita table, no compound steps
   compounds — राजपुरुषः, जन्मदिनम्, कपोतराजः, महाराजः, सिंहमूषकौ, नीलकण्ठः — are asked nowhere else (quiz
   Q8 asks राजपुत्रः, not राजपुरुषः); S0-ff's पाणिनीयम् is not task C (2), which is लौकिकम्, nor C′ (2),
   which is मालीयम्, derived by the same rules from a base of its own.
-- No text read before the sitting works out an item of it: §9's drill says no form that a task or a retake asks the learner to make — श्रेष्ठः in place of दृष्टः, कौतुकम् in place of लौकिकम्; §16's two questions are about कृत्वा and
+- No text read or said before the sitting works out an item of it: Station 0's first two prompts name
+  their sentences and roots, so that no learner says aloud रामो वनं गतः, quiz Q3's sentence with
+  task A (2)'s गतः, or a form that a task asks, such as श्रुत्वा [B1 (2)] or श्रुतः [A (8)]; prompt 2
+  leaves out गत्वा when the lot has drawn it; §9's drill leaves out दृष्टः, the first answer of task
+  A (4), and लौकिकम्, the form derived in task C (2) — अष्ट alone carries the ष्ट, कौतुकम् the औ — and
+  none of its seven words is a form that a task or a retake asks the learner to make; §16's two
+  questions are about कृत्वा and
   एकता, which no task asks; §13's model for task C is एकता, a derivation of neither C nor C′, and its
   models for task E use absolutives and a -तुम् — स्नात्वा, आकर्ण्य, वक्तुम् — that no item of B or B′
   asks; §12 names each fix and leaves its working to the lesson; N3b is printed nowhere before §18, and
@@ -1656,7 +1663,12 @@ accepted] (4) मकरो वानरस्य कथां श्रुत्
 गच्छति। B′2 (1) पक्तुम् · (2) जेतुम् · (3) हर्तुम् · (4) नेतुम् — before a consonant the joined पक्तुं, हर्तुं
 score the same, and so do the joined lines: माता भोजनं पक्तुं गृहं गच्छति। नृपो युद्धं जेतुमिच्छति। स तां
 मालां हर्तुं न शक्नोति। अहं मित्रं गृहं नेतुमिच्छामि। B′3 (1) दातारः · (2) कर्तारम् — त्वं कर्तारं पश्यसि। · (3) गन्तारः · (4) द्रष्टारम् — अहं द्रष्टारं
-पश्यामि। None is an item of l02 exercise 1, 2 or 4, and B′1 (4) shares neither a sentence nor an absolutive with them. Scoring as B.
+पश्यामि। None is an item of l02 exercise 1, 2 or 4. B′1 (1), (3) and (6) ask गृहीत्वा, आगत्य and दृष्ट्वा, which
+exercise 1 asks of other sentences; B′1 (4) shares neither a sentence nor an absolutive with
+exercises 1, 2 and 4, and asks श्रुत्वा, as B′1 (2) does: the kṛt card's other ✓ absolutives are
+exercise 1's answers, B′1 (5)'s दत्त्वा, and गत्वा, उक्त्वा and स्नात्वा, which are said or read before
+the sitting (§3's prompt 2, §9, §13) and which no item of B or B′ asks. No -तुम् or -तृ form of B′2–B′3
+is an answer of l02 exercise 2 or 4. Scoring as B.
 
 *C′ (18 marks; pass 13; the same card).* Derive, according to Pāṇini, in table form, each step with its
 sūtra, the number read off the card: (1) प्र + विश् + क्त्वा → प्रविश्य · (2) माला + छ → मालीयम् · (3) वने
@@ -1941,9 +1953,11 @@ Timed narration; Sanskrit terms carry IPA cues in [brackets], and the narrator f
   this lesson plans no audio of its own. §16 records into the Chapter 4 dialogue pack.
 - **Station 0 chain:** §3 runs S0-fg (booked by v4.c04.l04 §20, +1 day, in the wording amended at
   drafting, commit 6f827dd) and S0-ff (booked by v4.c04.l03 §20, +1 week), copied from those §20s as they
-  stand on disk (2026-12-06) and identical to the fact base's Station 0 table; the prompt keys give, for
-  the frames, सीता वनं गता beside मया पुस्तकं पठितम्, so that quiz Q3's sentence is not said aloud in
-  Station 0. §20 books S0-fi (+1 day, run by v4.c05.l01) and S0-fj (+1 week, run by v4.c05.l02),
+  stand on disk (2026-12-06) and identical to the fact base's Station 0 table; the first two
+  prompts name their sentences and roots — for the frames, सीता वनं गता beside मया पुस्तकं पठितम्; for
+  the k-marker's jobs, the -त्वा of कृ, गम् and वच् — so that neither quiz Q3's sentence nor a form a task
+  or a retake asks is said aloud in Station 0. §20 books S0-fi (+1 day, run by v4.c05.l01) and S0-fj
+  (+1 week, run by v4.c05.l02),
   verbatim from that table, without the S0 labels. Tasks A–E, the quiz and the retake sets use no item
   of S0-fg and no step of S0-ff.
 - **Related lessons:** consolidates v4.c04.l01–l04 and reaches v4.c03.l06; derives again the Chapter 3
@@ -1968,7 +1982,9 @@ Timed narration; Sanskrit terms carry IPA cues in [brackets], and the narrator f
   task C asks; §13's model for task C is एकता, not गन्तुम्, whose "no इट्" line works out a step of C
   (1)'s alternative; §13's models for task E use स्नात्वा, आकर्ण्य and वक्तुम्, not आगत्य and द्रष्टुम्,
   which B1 (3) and B2 (1) ask. (4) Quiz Q8 asks राजपुत्रः, not राजपुरुषः, which is S0-fg's item 1. (5)
-  The Station 0 prompt keys give सीता वनं गता for the second frame. (6) The card prints each English
+  The Station 0 prompt keys give सीता वनं गता for the second frame; at review, the first two
+  prompts were made to name their sentences and roots, so that no answer said aloud is a form or a
+  sentence that a task, a retake or the quiz asks. (6) The card prints each English
   line as its lesson printed it — 2.1.3 with [2.2.38], 8.4.58 beginning "anusvāra".
 - **Export notes:** the quiz key, the task keys and the §17 key stay in §19's `<details>`; the Station 0
   key in §3's. The retake sets of §22 export as `examiner_only`. The title, task D's glossed words and its
