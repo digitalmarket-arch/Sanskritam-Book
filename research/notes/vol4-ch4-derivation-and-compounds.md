@@ -78,10 +78,10 @@ listed form.
 | 0.4 | **Printing.** Every course-written line joined, its pause form beneath; a sūtra printed as the data file gives it, its tier after it in square brackets; a parenthesis directly after a Devanagari word holds that word's IAST and nothing else (every other note in square brackets); a ण्-final pratyāhāra name never directly before a vowel. Derivations: a four-column table, Step · String · Sūtra · What happens, headed "Derive, according to Pāṇini, …", at most ten lines, the last line the joined word in bold; a step whose rule is a later lesson's is one marked line; no derivation ends on a non-word (a stem is carried to its nominative, or the last line is labelled "last" with the later lesson named). Rules of 8.2–8.4 stand last in every table. | policy | STYLE_GUIDE §3.1; plan §7.6 (four-column derivations; "last"; the tripādī last) | Table 0.F holds every derivation in this form. |
 | 0.5 | **Seams.** Only the owned seams print in joined learner text: m → ṃ before a consonant; m + vowel written together; a stop voiced before a voiced sound; त् + च/छ → च्च/च्छ, त् + ज → ज्ज; न् after a short vowel before a vowel → न्न (none after a long vowel); no change, written together, before a voiceless sound and for न् before other consonants; the visarga map (र + र ◐). The ◐ seams — a stop before a nasal (त् + न → न्न), न् + ज, त् + ल, त् + श → च्छ, त् + ह → द्ध, न् + च/ट/त → ंश्च/ंष्ट/ंस्त — do not occur in course-written text; an authentic passage prints them as its e-text has them. | policy | v3.c04 0.C (the sandhi maps); STYLE_GUIDE §3.1 | Two plan model sentences crossed a ◐ seam and are re-worded (§7, deviations 4 and 5). |
 | 0.6 | **Registers.** What the language does is FACT, with Whitney, Apte, Monier-Williams or the DCS; what Pāṇini's rules say, and every derivation, is TRADITION, attributed ("According to Pāṇini …", "in Pāṇini's derivation") and asked only in that frame; dates are HISTORY, keyed and hedged; no SYMBOL claim. | policy | STYLE_GUIDE §4; plan §1.1 | The accent card of l04 sets TRADITION (6.1.223, 6.2.1; the Mahābhāṣya) beside FACT (Whitney §1267, §1295). |
-| 0.7 | **Commentary source line.** Every Kāśikā line: "text of the GRETIL e-text" [REF:kashika]; the Mahābhāṣya: "text of the GRETIL e-text (Kielhorn's edition)" [REF:mahabhashya Paspaśāhnika]. In learner text only K-lines marked "learner" in table 0.E print; the rest stand in Teacher Notes. No printed edition was opened. | policy | plan §4.6; verification log, v4.c03 evidence rule | Every correction of an e-text slip is listed beside its line (table 0.E) and goes to the plan's §4.6 spelling list (§8 (c)). |
+| 0.7 | **Commentary source line.** Every Kāśikā line: "text of the GRETIL e-text" [REF:kashika]; the Mahābhāṣya: "text of the GRETIL e-text (Kielhorn's edition)" [REF:mahabhashya Paspaśāhnika]. In learner text only K-lines marked "learner" in table 0.E print; the rest stand in Teacher Notes. No printed edition was opened. | policy | plan §4.6; verification log, v4.c03 evidence rule | Every correction of an e-text slip is listed beside its line (table 0.E) and goes to the plan's §4.6 spelling list (§8 (c)). At the review (2026-12-06), with the GRETIL e-texts not opened, a few readings were taken from ashtadhyayi.com's text of the commentaries, the second witness, and are marked so where they stand: the Kāśikā after *ahṛtvā* under 7.1.37 (K15's note, its GRETIL lines to be added at the release; l02 Teacher Notes); the Laghusiddhāntakaumudī on 7.1.37, the Nyāsa on 3.3.10 and the Kāśikā under 7.4.91 on the उ of रुक् (l02 Teacher Notes; the Nyāsa also in F-h); and the Padamañjarī on 1.1.56 (l05 Teacher Notes). |
 | 0.8 | **kṛt (3.1.93).** In the section headed by 3.1.91 धातोः, an affix after a root that is not a tiṅ ending is called kṛt. The participles (क्त, क्तवतु, शतृ, शानच्), the absolutive (क्त्वा, ल्यप्), the infinitive (तुमुन्) and the agent (तृच्) are kṛt affixes; a word ending in one is a nominal base (1.2.46, l04). | TRADITION | [REF:kashika 3.1.93] (K1, line 15604); [REF:kashika 1.2.46] (K49) | The Kāśikā's examples under 3.1.93 are gerundives (*kartavyam, karaṇīyam*: c05.l01) and are not printed in l01. |
 | 0.9 | **The k-marker's three jobs** (one card, l01 §15 (3), l02 §15 (1)): before a k-marked affix (1) guṇa and vṛddhi do not apply (1.1.5, owned Q): कृत, कृत्वा, श्रुत, against कर्तुम्, श्रोतुम्, whose तुमुन् has no क्; (2) the nasal of गम्, मन्, हन्, यम्, रम्, नम् (the roots taught unaccented) and of तन् and the rest drops before a jhal (6.4.37): गत, गत्वा, मत, हत, against गन्तुम्; (3) वच्, स्वप्, यज् and the rest take samprasāraṇa (6.1.15): उक्त, उक्त्वा, सुप्त, against वक्तुम्. | TRADITION; FACT for the forms | 1.1.5 (owned, c03.l03); [REF:kashika 6.4.37] (K5, lines 63932, 63941); [REF:kashika 6.1.15] (K7, lines 51504–51525); [REF:whitney1889 §954]; §968; §991 | Whitney §954 states the same forms as facts: "the weakest form", *uktá, suptá*; "A final m is lost after a in gatá, natá, yatá, ratá". The card prints both, TRADITION first. |
-| 0.10 | **Participles taught (l01).** -त (क्त) and -तवत् (क्तवतु), the niṣṭhā, for past time (3.2.102, 1.1.26); -अत् (शतृ) and -मान/-आन (शानच्) in place of laṭ (3.2.124). Production ✓: the -त in every cell, by the a-stem pattern (m. as राम, f. -ता as कमला, n. as वन); the -तवत् nominatives — m. sg. -वान्, f. sg. -वती, n. sg. -वत्, m. pl. -वन्तः; the -अत् participle's m. nom. sg. and pl. and its loc. sg. (गच्छन्, गच्छन्तः, गच्छति); every cell of -मान (a-stem). Each only for the verbs whose forms the lesson's two tables print. The rest of -अत् and -वत् declension is c05.l03's (◐); the future and perfect participles are on the inventory card (◐). | FACT (forms); TRADITION (rules) | [REF:whitney1889 §952]; §959; §960; §584; §447; §452; [REF:kashika 3.2.102] (K2); [REF:kashika 1.1.26] (K3); [REF:kashika 3.2.124] (K4) | Whitney §959: "तत् कृतवान् tát kṛtávān having done that … feminine ends in वती"; §960: the -tavant form "chiefly used predicatively … value of a personal verb-form in a past tense". |
+| 0.10 | **Participles taught (l01).** -त (क्त) and -तवत् (क्तवतु), the niṣṭhā, for past time (3.2.102, 1.1.26); -अत् (शतृ) and -मान/-आन (शानच्) in place of laṭ (3.2.124), when the participle agrees with a word not in the nominative (with a nominative, the stories' use, by 3.2.126, Teacher Notes). Production ✓: the -त in every cell, by the a-stem pattern (m. as राम, f. -ता as कमला, n. as वन); the -तवत् nominatives — m. sg. -वान्, f. sg. -वती, n. sg. -वत्, m. pl. -वन्तः; the -अत् participle's m. nom. sg. and pl. and its loc. sg. (गच्छन्, गच्छन्तः, गच्छति); every cell of -मान (a-stem). Each only for the verbs whose forms the lesson's two tables print. The rest of -अत् and -वत् declension is c05.l03's (◐); the future and perfect participles are on the inventory card (◐). | FACT (forms); TRADITION (rules) | [REF:whitney1889 §952]; §959; §960; §584; §447; §452; [REF:kashika 3.2.102] (K2); [REF:kashika 1.1.26] (K3); [REF:kashika 3.2.124] (K4) | Whitney §959: "तत् कृतवान् tát kṛtávān having done that … feminine ends in वती"; §960: the -tavant form "chiefly used predicatively … value of a personal verb-form in a past tense". |
 | 0.11 | **The two frames of -त** (l01 Step 4): with a verb that takes an object, the -त form agrees with the thing done and the doer stands in the instrumental — मया पुस्तकं पठितम् (Volume 3's R2); with a verb of motion or a verb with no object, the -त form agrees with the doer — रामो वनं गतः. -तवत् always agrees with the doer: स कार्यं कृतवान्. | FACT (Whitney §952: "qualifies anything as having endured the action … When made from an intransitive or neuter verb … only an indefinite past sense: गत gone"); TRADITION (3.4.72, K: the Kāśikā's *gato devadatto grāmam*) | [REF:whitney1889 §952]; [REF:kashika 3.4.72] (K9, lines 25002, 25004) | The frame is scored as FACT (row 0.2); 3.4.72 is read off the card. v3.c02.l05's "You read R2; you do not build it (v4.c04)" is redeemed here. |
 | 0.12 | **The absolutive, infinitive and agent (l02).** -त्वा (क्त्वा) for the earlier of two actions with one doer (3.4.21, Q); -य (ल्यप्) in its place in a compound whose first member is an avyaya other than नञ्, as after a prefix or a gati word (7.1.37, with 2.2.18 of l04 making the prefix and the kṛt-final word a compound; l04's ऊरीकृत्य, स्वीकृत्य); तुक् after a short vowel (6.1.71); the optional nasal loss before ल्यप् (6.4.38). -तुम् (तुमुन्) after a root that names the purpose of another action (3.3.10): स्नातुं गच्छति, the going is for the bathing; the -तुम् with इच्छति and शक्नोति (same doer) rests on 3.3.158 and 3.4.65 (Teacher Notes). Both are indeclinable (1.1.40; 1.1.39). The agent in -तृ: its stem is the -तुम् stem (Whitney §943); its nominative singular -ता; its cells those of दाता in T5 (v3.c02.l04: the singular and the nominative and accusative plural ✓). | TRADITION; FACT | [REF:kashika 3.4.21] (K14); [REF:kashika 7.1.37] (K15); [REF:kashika 6.1.71] (K16); [REF:kashika 3.3.10] (K17); [REF:kashika 6.4.38] (K18); [REF:kashika 1.1.40] (K19); [REF:kashika 1.1.39] (K20); [REF:whitney1889 §989]; §990; §991; §992; §968; §943; §1182 | The rule of -तृ, 3.1.133 ण्वुल्तृचौ, stays unseen for c06.l04 (plan §4.0.3); l02 names no rule for it. |
 | 0.13 | **Corpus counts.** No count prints in learner text in this chapter. The DCS lemma counts of the headwords (table 0.K) stand in this fact base only, with their method (Hitopadeśa lemma tokens, `hitlem.txt`); the absolutive count of आकर्णयति (11 of 687 absolutive tokens) is not printed and no scale claim is made of it. | policy | plan §7.5 E#14/P#10; verification log (the DCS wording rule) | |
@@ -89,7 +89,7 @@ listed form.
 | 0.15 | **The compound as a derivation (l04).** From 2.1.3 up to the rule before 2.2.38 कडाराः कर्मधारये the rules are about samāsa (the Kāśikā: *kaḍāra-saṃśabdanāt prāg*, K45); 2.1.4 सह सुपा: a pada with a sup compounds with another; the compound is a prātipadika (1.2.46); the endings inside it are deleted (2.4.71); a first member that is a pada loses its final न् (8.2.7, owned): राज्ञः पुरुषः → राजपुरुषः. Then a samāsānta may follow (टच् after -राजन्, -अहन्, -सखि at a tatpuruṣa's end, 5.4.91: कपोतराजः, महाराजः, राजसखः), and महत् becomes महा- before a member in the same case (6.3.46). The upapada kind (2.2.19) and the ku-gati-prādi kind (2.2.18) are compounds by their own rules. | TRADITION | [REF:kashika 2.1.3] (K45); [REF:kashika 2.1.4] (K46); [REF:kashika 2.4.71] (K47); [REF:kashika 1.2.46] (K49); [REF:kashika 5.4.91] (K48); [REF:kashika 6.3.46] (K55); [REF:kashika 2.2.18] (K50); [REF:kashika 2.2.19] (K51) | Volume 3's four kinds (v3.c05.l04) are the kinds of these derivations. |
 | 0.16 | **Compound accent (l04, the accent card).** According to Pāṇini a compound is accented on its last syllable (6.1.223, K) and a bahuvrīhi keeps its first member's own accent (6.2.1, K); the Mahābhāṣya gives इन्द्रशत्रुः as the word whose wrong accent turned its sense, and स्थूलपृषती as a word whose kind only the accent decides. Whitney states the same as facts of the Vedic language: tatpuruṣas whose last member is an ordinary noun "are regularly and usually accented on the final syllable" (§1267); the possessive "oftenest … has as a compound the natural accent of its prior member" (§1295). Only the meaning contrast is asked (इन्द्रस्य शत्रुः against इन्द्रः शत्रुः यस्य सः); no accent mark prints (accent: Volume 5). | TRADITION; FACT | [REF:kashika 6.1.223] (K57); [REF:kashika 6.2.1] (K58); [REF:mahabhashya Paspaśāhnika] (M1, M2); [REF:whitney1889 §1267]; §1295 | IR-026 corrected (X1). The Tvaṣṭṛ story behind इन्द्रशत्रुः is not printed (plan Q5). |
 | 0.17 | **Hindi parallels.** None prints as a FACT callout in this chapter. The Hindi column of each table is the course's own gloss. Candidates for a later plain-text line — Hindi tatsama words made by this chapter's rules (जन्मदिन; लौकिक, by 5.1.44; पंकज, by 3.2.97; उपर्युक्त, which v2.c06.l01's Teacher Notes analyse as उपरि + उक्त — not राष्ट्रीय, for which Pāṇini's 4.2.93 राष्ट्रावारपाराद्घखौ gives राष्ट्रिय, the Kāśikā's *rāṣṭriyaḥ*, and not भारतीय, since after a vṛddha country-name 4.2.124 जनपदतदवध्योश्च gives वुञ्, "chasya apavādaḥ") — are listed for Pass C and print only if a Hindi dictionary page is opened for each; [REF:kachru2006], cited bare, gives no locator for them. | policy | plan §7.6 ("Hindi tatsama examples must be made by the chapter's rules"); verification log (`kachru2006` stays bare; no locator found); v4.c03 editor's decision 4 | **Open item 2**; the editor's decision 2 (§7). |
-| 0.18 | **1.x corrections in this chapter.** IR-024 (p. 105: "शप् + य/यान (FUTURE PARTICIPLE)") in l01, by the participle inventory card; IR-017's second half (p. 96: "Sutra 8.2.39: झलां जश् झशि") in l01, by the data file's 8.2.39 झलां जशोऽन्ते and 8.4.53 झलां जश् झशि shown side by side; IR-026 (p. 82: both readings of इन्द्रशत्रु glossed alike) in l04; and, from pp. 106–107, the gloss of 7.1.37 ("After a prefix (other than नञ्)") and the use of 3.3.10 for रामः ग्रामं गन्तुम् इच्छति, in l02. Each quoted from the page image (table 0.G) and corrected in the open, with the data file or the Kāśikā. IR-005 (the taddhita unit taught twice, pp. 54 and 79–80) closes in l03, the single strand (plan §4.0.1). That unit's दाशरथिः under अण्, its वैयाकरणः under ठक्/ठञ्, its मतुप्/वतुप् glossed alike as "having" (p. 79) and its one -वत् for "having, like" (p. 54) are quoted from the page images and corrected in l03's Teacher Notes (4.1.95; 4.2.59; 5.2.94 against 5.2.39; 5.2.94 against 5.1.115). | FACT (what the page prints); TRADITION (the correction) | `Sanskritam-Curriculum.pdf` pp. 54, 79–80, 82, 96, 104–108, page images; plan §4.0.1 (IR rows) | The unsourced "70% of any text" (p. 106) and "3,500+ years" (p. 82) are not repeated; Teacher Notes say why (no number with a method and a source). |
+| 0.18 | **1.x corrections in this chapter.** IR-024 (p. 105: "शप् + य/यान (FUTURE PARTICIPLE)") in l01, by the participle inventory card; IR-017's second half (p. 96: "Sutra 8.2.39: झलां जश् झशि") in l01, by the data file's 8.2.39 झलां जशोऽन्ते and 8.4.53 झलां जश् झशि shown side by side; p. 96's 8.2.30 lines (X3: "word-finally", the sound-lists चय् and कय्, and वाक्सु) in l01, by the Kāśikā's two cases (K6), the c-row and the k-row, and वाक्षु, its ष् by 8.3.59; IR-026 (p. 82: both readings of इन्द्रशत्रु glossed alike) in l04; and, from pp. 106–107, the gloss of 7.1.37 ("After a prefix (other than नञ्)") and the use of 3.3.10 for रामः ग्रामं गन्तुम् इच्छति, in l02. Each quoted from the page image (table 0.G) and corrected in the open, with the data file or the Kāśikā. IR-005 (the taddhita unit taught twice, pp. 54 and 79–80) closes in l03, the single strand (plan §4.0.1). That unit's दाशरथिः under अण्, its वैयाकरणः under ठक्/ठञ्, its मतुप्/वतुप् glossed alike as "having" (p. 79) and its one -वत् for "having, like" (p. 54) are quoted from the page images and corrected in l03's Teacher Notes (4.1.95; 4.2.59; 5.2.94 against 5.2.39; 5.2.94 against 5.1.115). | FACT (what the page prints); TRADITION (the correction) | `Sanskritam-Curriculum.pdf` pp. 54, 79–80, 82, 96, 104–108, page images; plan §4.0.1 (IR rows) | The unsourced "70% of any text" (p. 106) and "3,500+ years" (p. 82) are not repeated; Teacher Notes say why (no number with a method and a source). |
 
 ### 0.A The kṛt card — the forms the lessons print (l01 §15 (2), l02 §15 (2))
 
@@ -257,7 +257,7 @@ Line numbers are those of `jvkasipu.htm` and `pmbhassu.htm` as opened.
 | K6 | 8.2.30 | 78707; 78712–78713 | *cavargasya kavargādeśo bhavati jhali parataḥ, padānte ca / … vaktā / vaktum* | none | TN (l01) |
 | K7 | 6.1.15 | 51504; 51508–51511; 51525 | *teṣāṃ vacisv api yajādīnāṃ kiti pratyaye parataḥ samprasāraṇam bhavati / … vaci - uktaḥ / uktavā / svapi - suptaḥ / suptavān / … vada - uditaḥ* | *vacisv api* → *vacisvapi-*; *uktavā* → *uktavān* | TN (l01) |
 | K8 | (1.1.5, owned) | — | quoted in v4.c03.l03 (Chapter 3's K-lines); not re-quoted | — | — |
-| K9 | 3.4.72 [K] | 25002; 25004 | *gaty-arthabhyo dhātubhyo 'karmakebhya śliṣādibhyaś ca yaḥ ktaḥ, sa kartari bhavati / … gato devadatto grāmam, gato devadattena grāman, gato devadattena grāmaḥ, gataṃ devadattena …* | *arthabhyo* → *arthebhyo*; *'karmakebhya* → *'karmakebhyaḥ*; the stray *gato devadattena grāman,* deleted (a garbled doublet of the *gato devadattena grāmaḥ* that follows it on the same line: with the doer in the instrumental the -त agrees with the nominative *grāmaḥ*) | TN (l01) |
+| K9 | 3.4.72 [K] | 25002; 25004 | *gaty-arthabhyo dhātubhyo 'karmakebhya śliṣādibhyaś ca yaḥ ktaḥ, sa kartari bhavati / … gato devadatto grāmam, gato devadattena grāman, gato devadattena grāmaḥ, gataṃ devadattena …* | *arthabhyo* → *arthebhyo*; *'karmakebhya* → *'karmakebhyaḥ*; the stray *gato devadattena grāman,* deleted (a garbled doublet of the *gato devadattena grāmaḥ* that follows it on the same line: with the doer in the instrumental the -त agrees with the nominative *grāmaḥ*) | TN (l01); the card's "as well" rests on the words the first "…" cuts, *cakārād yathāprāptaṃ ca bhāvakarmaṇoḥ* (ashtadhyayi.com's text, the second witness): the GRETIL line is to be added to this row at the release |
 | K10 | 7.2.82 [K] | 71174–71176 | *āne parato 'ṅgasyātaḥ mugāgamo bhavati / pacamānaḥ / yajamānaḥ* | none | TN (l01) |
 | K11 | 3.3.14 [K] | 20599–20606 (as opened for the plan) | *lṛṭaḥ sthāne satsañjñau śatṛśānacau vā bhavataḥ … kariṣyantaṃ devadattaṃ paśya / kariṣyamāṇaṃ devadattaṃ paśya* | none | TN (l01; IR-024) |
 | K12 | 8.2.40 [K] | 78961–78963 | *jhaṣa uttarayoḥ takārathakārayoḥ sthāne dhakāraḥ ādeśo bhavati, dadhātiṃ varjayitvā / labdhā / labdhum …* | none | TN (l01; IR-017) |
@@ -328,7 +328,10 @@ text of the GRETIL e-text (Kielhorn's edition)" [REF:mahabhashya Paspaśāhnika]
 
 Each in the four-column form of row 0.4; "marked" = a step whose rule is a later lesson's, one line.
 "labelled" = a step whose rule is in Teacher Notes. The keys of the derive-it-yourself items and of
-the exam's task C are these tables; a closed-book key accepts a D-tier rule named by its gist.
+the exam's task C are these tables; a closed-book key accepts a D-tier rule named by its gist, and a
+table that sets a rule of 8.2–8.4 before the ending line scores the same as the printed order: that
+order rests on 8.2.1, read in c06.l03, and the word is the same (the editor's ruling at the chapter's
+review; the exercise 3 keys of l01, l02 and l04, and l03's key to S0-fb, its Station 0 item 2).
 
 **F-a — Derive, according to Pāṇini, कृ + क्त → कृतम्** (l01 §8 Step 2; with the teacher)
 
@@ -415,14 +418,14 @@ the exam's task C are these tables; a closed-book key accepts a D-tier rule name
 | Step | String | Sūtra | What happens |
 |---|---|---|---|
 | 0 | गम् + तुमुन् | 3.3.10 तुमुन्ण्वुलौ क्रियायां क्रियार्थायाम् [D] | after a root that names the purpose of another action |
-| 1 | गम् + तुम् | 1.3.3 [B] · 1.3.9 [B] | न् a marker; the उ only for pronunciation (the Nyāsa on 3.3.10: तुमुनो नकार आद्युदात्तार्थः, उकार उच्चारणार्थः); 1.3.2 named for it scores too |
+| 1 | गम् + तुम् | 1.3.3 [B] · 1.3.9 [B] | न् a marker; the उ only for pronunciation (the Nyāsa on 3.3.10, read in ashtadhyayi.com's text: तुमुनो नकार आद्युदात्तार्थः, उकार उच्चारणार्थः); 1.3.2 named for it scores too |
 | 2 | गम्तुम् — no इट्, no nasal loss | labelled: no इट् (Teacher Notes) · 6.4.37 does not apply: तुमुन् has no क् | |
 | 3 | गम्तुम् + सुँ → गम्तुम् | marked (l04: 1.2.46) · 1.1.39 कृन्मेजन्तः [D] · 2.4.82 [D] | a word in a kṛt ending in म् is an avyaya; its ending is deleted |
 | 4 | गंतुम् | 8.3.24 नश्चापदान्तस्य झलि [D] | म् not at the end of a pada → anusvāra before a jhal |
 | 5 | गन्तुम् | 8.4.58 अनुस्वारस्य ययि परसवर्णः [D] | the anusvāra → the nasal of the next sound's row: न् before त् |
 | 6 | **गन्तुम्** | — | joined |
 
-**F-i — Derive, according to Pāṇini, पाणिनि + छ → पाणिनीयम्** (l03 §8 Step 4; with the teacher, beside F-j; S0-ff)
+**F-i — Derive, according to Pāṇini, पाणिनि + छ → पाणिनीयम्** (l03 §8 Step 3; with the teacher, beside F-j; S0-ff)
 
 | Step | String | Sūtra | What happens |
 |---|---|---|---|
@@ -434,7 +437,7 @@ the exam's task C are these tables; a closed-book key accepts a D-tier rule name
 | 5 | पाणिनीय + सुँ → पाणिनीयम् | 7.1.24 [D] · 6.1.107 [D] | the neuter nominative singular |
 | 6 | **पाणिनीयम्** | — | joined: "Pāṇini's [work]" |
 
-**F-j — Derive, according to Pāṇini, लोक + ठञ् → लौकिकम्** (l03 §8 Step 4; with the teacher, beside F-i; exam task C (2))
+**F-j — Derive, according to Pāṇini, लोक + ठञ् → लौकिकम्** (l03 §8 Step 3; with the teacher, beside F-i; exam task C (2))
 
 | Step | String | Sūtra | What happens |
 |---|---|---|---|
@@ -471,7 +474,7 @@ the exam's task C are these tables; a closed-book key accepts a D-tier rule name
 | 3 | बल + मत् | 1.3.2 [B] · 1.3.3 [B] · 1.3.9 [B] | उ and प् are markers |
 | last | **बलवान्** | marked: the masculine nominative singular, c05.l03, with 8.2.9 [D] among its 8.2 steps | the ending's work on -मत् is c05.l03's; after its rules before 8.2, 8.2.9 turns the म् of मतुप् into व् after a base in अ, and only then does the final त् drop, by c05.l03's rule |
 
-**F-m — Derive, according to Pāṇini, दशरथ + इञ् → दाशरथिः: with the teacher (display ○; never asked)** (l03 §8 Step 6)
+**F-m — Derive, according to Pāṇini, दशरथ + इञ् → दाशरथिः: read at home (display ○; never asked)** (l03 §8 Step 4)
 
 | Step | String | Sūtra | What happens |
 |---|---|---|---|
@@ -558,8 +561,11 @@ with पङ्क for जल at every step (पङ्क, l02's headword); last 
 
 **F-t — retake C′ (1): प्र + विश् + क्त्वा → प्रविश्य** (the editor's ruling at drafting: उपगम्य/उपगत्य, the
 -य of a verb not owned, is ◐): F-f's second route with प्र for आ and विश्, a root with no nasal, for गम् —
-no तुक् after a consonant (6.1.71); l05 prints the table. Not printed worked in any lesson; not in any
-remediation exercise.
+no तुक् after a consonant (6.1.71) — and one line more before it, shown and not scored: no guṇa of the light
+इ of विश्, which 7.3.86 [D] would give before the ārdhadhātuka ल्यप्; 1.1.5 [Q] stops it, ल्यप् counting
+as the k-marked क्त्वा it replaces (labelled: 1.1.56, c06.l03; the Padamañjarī under 1.1.56, read in
+ashtadhyayi.com's text: the kit-ness of क्त्वा passes to ल्यप्). l05 prints the table. Its step 5 names the nominal base, 1.2.46 [D], before 1.1.40 and 2.4.82, as F-f's step 5 marks it. Not
+printed worked in any lesson; not in any remediation exercise.
 
 **F-u — retake C′ (2): माला + छ → मालीयम्**: F-i with माला for पाणिनि — 0 माला + ङस् · 1 + छ
 (4.2.114, 1.1.73: its first vowel आ is vṛddhi) · 2 marked (2.4.71) · 3 माला + ईय (7.1.2) · 4 माल् + ईय
@@ -772,7 +778,9 @@ letter against the e-text:
 > पान्थोऽचिन्तयत्।
 
 Pause, translation and status table: the plan's §5.3, unchanged but for गृहाण, which is L, a ◐ form of
-गृह्णाति since the c03 review, where the plan has T (§7, deviation 20), never asked. IAST: *tad atra sarasi snātvā suvarṇa-kaṅkaṇam idaṃ gṛhāṇa |
+गृह्णाति since the c03 review, where the plan has T (§7, deviation 20), never asked, and उपगम्य, L too where the
+plan has T: the -य of उपगच्छति, a verb not owned, ◐ by the editor's ruling at drafting (the plan's §7.6 row of the
+v4.c04 review (Pass D; the editor's ruling on c04.l02); §7, deviation 20), named in task D's margin and never asked. IAST: *tad atra sarasi snātvā suvarṇa-kaṅkaṇam idaṃ gṛhāṇa |
 tato yāvad asau tad-vacaḥ-pratīto lobhāt saraḥ snātuṃ praviṣṭaḥ, tāvan mahā-paṅke nimagnaḥ
 palāyitum akṣamaḥ | taṃ paṅke patitaṃ dṛṣṭvā vyāghro 'vadat-ahaha mahā-paṅke patito 'si | atas
 tvām aham utthāpayāmi | ity uktvā śanaiḥ śanair upagamya tena vyāghreṇa dhṛtaḥ sa pāntho
@@ -907,7 +915,8 @@ learner builds it. Question: why is "gone" गत, with no trace of the म् o
 
 **The one grammar point.** An affix after a root that is not a verb ending is a kṛt (3.1.93). Two
 kṛt affixes make the participles of this lesson: the niṣṭhā क्त/क्तवतु for the past (3.2.102), and
-शतृ/शानच् in place of laṭ for "while doing" (3.2.124). The क् of क्त decides the root's shape:
+शतृ/शानच् in place of laṭ for "while doing" (3.2.124), when the participle agrees with a word not in the
+nominative. The क् of क्त decides the root's shape:
 no guṇa (1.1.5), the nasal of गम् gone (6.4.37), व् of वच् → उ (6.1.15).
 
 ### §3 Station 0 (10 minutes; the class plan's first ten)
@@ -1061,8 +1070,8 @@ teeth — no vowel between; in दृष्ट the tongue curls back for ष and
    mūrkheṇa.* — "By luck, wealth was gained by a fool."
 
 Seams: ओ for अः before a voiced sound (1, 4, 5); ṃ (all); न् before a consonant, written together
-(गच्छन्हसति, तिष्ठन्पान्थम्); the visarga of सरः before त → स् inside the compound (the visarga map).
-No ◐ seam. Sentence 6 is the plan's, its order kept (the doer last, for weight).
+(गच्छन्हसति, तिष्ठन्पान्थम्); the visarga of सरः before त → स् inside the compound (the visarga map); the visarga kept before
+स — व्याघ्रः सरस्तीरे, sentence 5; सः before a consonant → स — स कार्यं, sentence 3. No ◐ seam. Sentence 6 is the plan's, its order kept (the doer last, for weight).
 
 ### §14 Vocabulary
 
@@ -1268,7 +1277,7 @@ of table 0.E. **Commentary lines:** K1–K7, with their corrections. **Bracket l
 scored as forms and uses of the language (Whitney; Apte); their card rules are never asked (the editor's decision 1, §7).
 
 **Payoff (said in class, one line each):** कृत (v1.c02.l03) and गत (v1.c03.l01) are now made, and मृत (v1.c02.l03) is explained (no guṇa before the k-marked क्त; its verb is not on the kṛt card); मया
-कृतम् (R2, v3.c02.l05) is built; तेन उक्तम्, the Hitopadeśa's *tathā coktam*, is उक्तम्; मुक्तः (v2.c06.l02)
+कृतम् (R2, v3.c02.l05) is built, and तेन उक्तम् with it; the उक्तम् of उक्तं च, the Pañcatantra's verse-introducer, is the same word, whose formation v3.c02.l05 promised to this chapter; मुक्तः (v2.c06.l02)
 is मुच् + क्त with 1.1.5 and 8.2.30 — the learner's tools alone; बद्धः (v2.c06.l02) and युक्तः need
 Teacher-Notes rules
 (6.4.24 with 8.2.40, 8.4.53; 8.4.55), as c03.l03 promised for युक्तः; the -त of v3.c06.l04's निपातितः is
@@ -1333,7 +1342,7 @@ never build it" (v3.c06.l01 §8). Today you build it. Question:
 why does गत्वा lose the म् of गम् while गन्तुम् keeps its nasal (as न्)?
 
 **The one grammar point.** Two kṛt forms that do not decline: -त्वा (क्त्वा) for the earlier of two
-actions with one doer (3.4.21), -य (ल्यप्) in its place after a prefix (7.1.37); -तुम् (तुमुन्) for the
+actions with one doer (3.4.21), -य (ल्यप्) in its place in a compound headed by an avyaya other than नञ्, as after a prefix (7.1.37); -तुम् (तुमुन्) for the
 purpose of another action (3.3.10). क्त्वा is k-marked like क्त; तुमुन् and तृच् are not —
 so कृत्वा but कर्तुम्, कर्ता.
 
@@ -1443,7 +1452,7 @@ learner meets that rule unseen in the Volume 4 exam.
 
 Drill: गत्वा /gɐt̪ʋɑː/ · गन्तुम् /gɐn̪t̪um/ · गन्ता /gɐn̪t̪ɑː/ · कृत्वा /kr̩t̪ʋɑː/ · कर्तुम् /kɐɾt̪um/ · उक्त्वा
 /ukt̪ʋɑː/ · वक्तुम् /ʋɐkt̪um/ · दृष्ट्वा /d̪r̩ʂʈʋɑː/ · द्रष्टुम् /d̪ɾɐʂʈum/ · आगत्य /ɑːgɐt̪jɐ/ · आगम्य /ɑːgɐmjɐ/
-· प्रदाय /pɾɐd̪ɑːjɐ/. Mouth: in -त्वा the lower lip rises to the upper teeth for व, lips unrounded, while the tongue is still at
+· प्रदाय (◐) /pɾɐd̪ɑːjɐ/. Mouth: in -त्वा the lower lip rises to the upper teeth for व, lips unrounded, while the tongue is still at
 the teeth for त;
 in गन्तुम् the anusvāra is not a separate sound — the tongue is already at the teeth for न (8.4.58 in
 the mouth).
@@ -1625,7 +1634,7 @@ before क्त्वा; guṇa before तृच्, which has no क्: श�
 9. [TRADITION] According to Pāṇini, -त्वा and -तुम् words do not decline because — **their rules name
    them avyaya** · they are verbs · they are compounds
 10. [FACT] In the reading, who thought "This comes about by luck"? — **a traveller, drawn by greed** ·
-    the tiger · the king of the pigeons
+    the tiger · the king of the doves
 
 ### §20 Revision — the bookings
 
@@ -1671,7 +1680,7 @@ page's "two most COMMON non-finite forms" and "70% of any text" (p. 106) and "5+
 none of the three claims has a count, a method or a source behind it.
 
 **Previews and deferrals.** 1.1.56 (c06.l03, where the Kāśikā's own example is प्रकृत्य); 2.2.18
-(l04). The -अम् absolutive ◐; the gerundive (c05.l01); the locative absolute for two doers (c05.l04).
+and 1.2.46 (l04). The -अम् absolutive ◐; the gerundive (c05.l01); the locative absolute for two doers (c05.l04).
 
 **Verified pointers.** v3.c06.l01 §8, "The R5 card" (lines 359–364); v3.c06.l02 line 842 (एवमुक्त्वा);
 v2.c05.l03 objectives (इच्छामि with a noun); v3.c02.l04 §15 (T5's ✓ cells, line 775); v4.c03.l06 §20
@@ -1691,7 +1700,7 @@ first. Voice-over: Steps 1 and 5. Reel: "गत्वा, but गन्तुम
 
 **Front matter.** id `v4.c04.l03` · file `lesson-03-words-from-words.md` · title sa तद्धिताः · sa_iast
 *taddhitāḥ* · en "Words from Words: the Secondary Suffixes" · hi "शब्द से शब्द: तद्धित प्रत्यय" ·
-lesson_type grammar · cefr B1 · duration 45 · self_study_minutes **52** · prerequisites [v4.c04.l02] ·
+lesson_type grammar · cefr B1 · duration 45 · self_study_minutes **55** · prerequisites [v4.c04.l02] ·
 review_of [v4.c04.l02, v4.c04.l01, v4.c02.l02, v4.c03.l04, v1.c02.l05, v1.c02.l04, v1.c02.l01,
 v3.c02.l03, v3.c05.l01] · vocabulary_count **6** · tags [grammar, panini, taddhita, vrddhi, bha,
 matup, ini, abstract-nouns, comparative, yavat-tavat, hitopadesha, serial, spaced-review] · media
@@ -1814,7 +1823,7 @@ F-j (लौकिकम्: D — **5.1.44 लोकसर्वलोकाट�
 the ending of the phrase goes (lesson 4: 2.4.71).
 
 **Step 4 — a descendant, shown once (○).** D — **4.1.95 अत इञ्** [D] — "After a base in अ, in the sense
-'offspring', इञ्." F-m, with the teacher: दशरथ → दाशरथिः, Rāma. Display only: no item asks it.
+'offspring', इञ्." F-m, read at home (§21): दशरथ → दाशरथिः, Rāma. Display only: no item asks it.
 
 **Step 5 — the card (§15 (2)).** -तर/-तम (✓ as forms; 5.3.57, 5.3.55 [K]): प्रियतर, प्रियतम,
 बलवत्तर; यावत् … तावत् (✓ the pair; 5.2.39 [K]): "as long as … so long" — the pair Volume 3 left to this
@@ -2016,29 +2025,32 @@ word — प्रियतमं and प्रियतरं before मित�
 - +1 week: derive पाणिनीयम् — derive, according to Pāṇini, in table form, पाणिनि + छ → पाणिनीयम्, each
   step with its sūtra; v4.c04.l05's Station 0 runs exactly this.
 
-### §21 Homework (52 minutes)
+### §21 Homework (55 minutes)
 
 1. (7) Ex 1. 2. (12) Ex 3: items 1–2 (five each), 3–6 (two). 3. (5) Ex 4. 4. (6) §19 quiz,
 closed-book, then its key. 5. (5) §16 aloud. 6. (5) §17 aloud, then its two questions. 7. (3) The
 Hit 1.14 card line aloud, with its glosses. 8. (3) The §9 drill. 9. (4) The vocabulary card (six
-headwords, a sentence each). 10. (2) §6's second line and the दैवम् source line aloud. Sum 7 + 12 + 5 +
-6 + 5 + 5 + 3 + 3 + 4 + 2 = 52.
+headwords, a sentence each). 10. (2) §6's second line and the दैवम् source line aloud. 11. (3) §8 Step
+4 with F-m, read, 4.1.95 with its bracket line. Sum 7 + 12 + 5 + 6 + 5 + 5 + 3 + 3 + 4 + 2 + 3 = 55.
 
 ### §22 Teacher Notes
 
 **Timing plan (45):** 0–10 Station 0 (item 1 three, item 2 six, prompts one) → 10–12 §1–§2 → 12–21 Steps
-1–2 (4.1.76; the three questions, with 5.1.119, 5.2.94, 4.1.92; the table) → 21–31 Step 3 (7.2.117's
+1–2 (4.1.76; the three questions, with 5.1.119, 5.2.94, 4.1.92; the table) → 21–32 Step 3 (7.2.117's
 padaccheda; 6.4.148 and bha; F-i and F-j side by side, 1.1.73, 4.2.114, 7.1.2, 5.1.44 and 7.3.50 read in
-them) → 31–32 Step 4 (F-m, shown, not worked) → 32–35 Step 5 (the card) → 35–38 §13 1–6 → 38–43 Ex 2,
-in pairs → 43–45 §20, homework. Sum 10 + 2 + 9 + 10 + 1 + 3 + 3 + 5 + 2 = 45. Homework: Ex 1, Ex 3,
-Ex 4, §19, §16, §17, the card line, §6's second line and the दैवम् line, §9.
+them) → 32–35 Step 5 (the card) → 35–38 §13 1–6 → 38–43 Ex 2, in pairs → 43–45 §20, homework. Sum 10 +
+2 + 9 + 11 + 3 + 3 + 5 + 2 = 45. Homework: Ex 1, Ex 3, Ex 4, §19, §16, §17, the card line, §6's second
+line and the दैवम् line, Step 4 (F-m, read), §9.
 
 **Teacher-Notes rules:** 7.2.118 किति च (a k-marked taddhita gives vṛddhi too) · 4.3.101 तेन प्रोक्तम्
 (पाणिनीयम् "taught by"; K38) · 4.3.120 तस्येदम् (दैवम्, पाणिनेरिदम्; K39), with the vārttika देवाद्यञञौ under 4.1.85 (the Kāśikā, lines 27947–27949: दैवम्'s affix is अञ्, not अण्) · 5.2.37 प्रमाणे
 द्वयसज्दघ्नञ्मात्रचः (-मात्र) · 5.1.116 तत्र तस्येव (Hit 1.14's मातृवत्, लोष्ट्रवत्, आत्मवत्: "as towards a mother", the standard in the locative,
 as in the Kāśikā's *mathurāyām iva mathurāvat*) · 5.3.7 पञ्चम्यास्तसिल् (-तः) · 5.3.70 प्रागिवात्कः and 5.4.29 यावादिभ्यः कन्
 (-क) · 4.2.59 तदधीते तद्वेद and 7.3.3 न य्वाभ्यां पदान्ताभ्याम् पूर्वौ तु ताभ्यामैच् (वैयाकरणः, ○) · 4.1.82
-समर्थानां प्रथमाद्वा (the affix after the first word of the phrase) · 5.2.136 बलादिभ्यो मतुबन्यतरस्याम्
+समर्थानां प्रथमाद्वा (the affix after the first word of the phrase) · 4.1.83 प्राग्दीव्यतोऽण् (the general
+अण् of §8 Step 1 under 4.1.92, in the rules before 4.4.2; इञ् and छ its exceptions, K28, K32) · the
+headings behind the bracket lines' "(further headings: Teacher Notes)", by the `ad` field, none a tool:
+3.1.3, 4.1.1, 4.1.3, 4.1.82, 4.1.83, 5.1.18, 5.1.19, 6.4.22, 6.4.129, 8.1.16, 8.2.1 · 5.2.136 बलादिभ्यो मतुबन्यतरस्याम्
 (बलवान्, बली: the Kāśikā's own pair) and 5.2.131 सुखादिभ्यश्च (सुखी: इनि only) · 6.1.68 (सुँ gone after the feminine
 -आ, F-k's last line) · the ट् of टाप् a marker (1.3.7, Teacher Notes since c02). **Card rules [K]:**
 5.3.57, 5.3.55, 4.3.143, 5.1.115, 5.2.39 with K40–K44. **Commentary lines:** K23–K39. The comparative
@@ -2117,8 +2129,8 @@ the upapada kind the kṛt affix and the compound are made together (3.2.97, 2.2
 > - Prompts (unscored, 1 min): what does 8.2.7 drop? (v4.c02.l01) · the vigraha of विद्यालयः
 >   (v3.c05.l04) · जलज, खग — their meanings? (v1.c03.l02)
 
-Key (✓ only): S0-fe, S0-fd as table 0.I (in S0-fd the compound line is a marked step: "आ + गम् make a
-compound — today's rule"); prompts: the न् at the end of a nominal base that is a pada (8.2.7, a
+Key (✓ only): S0-fe, S0-fd as table 0.I (in S0-fd two lines are marked steps: "आ + गम् make a
+compound — today's rule" at step 1 and "the word is a nominal base — 1.2.46, today's rule" at step 5); prompts: the न् at the end of a nominal base that is a pada (8.2.7, a
 D rule, by gist) · विद्यायाः आलयः · water-born, lotus; sky-goer, bird. §3 reaches every lesson of
 review_of.
 
@@ -2437,8 +2449,8 @@ duration 45 · self_study_minutes **40** (15 before the sitting, 25 after) · pr
 [review, exam, krt, participle, absolutive, infinitive, agent-noun, taddhita, samasa, derivation,
 toolbox-card, hitopadesha, unseen-reading, spiral, spaced-review] · media (planned): image
 `v4c04l05-chapter-on-one-page.svg` (the kṛt card, the taddhita table and the compound steps as three
-panels); worksheet `v4c04l05-exam-booklet.pdf` (the Station 0 slip, the cover, the task pages and the
-loose toolbox card); quizzes `v4c04l05-quiz.md`, `v4c04l05-quiz-key.md`.
+panels); worksheet `v4c04l05-exam-booklet.pdf` (the Station 0 slip, the cover, the task pages with the leaf of tasks A and B, and
+the loose sheet of task C's items and the toolbox card); quizzes `v4c04l05-quiz.md`, `v4c04l05-quiz-key.md`.
 
 **Objectives (one per task):**
 1. en "Form the -त, the -तवत् and the present participle of ten owned verbs." · hi "दस परिचित क्रियाओं
@@ -2459,7 +2471,10 @@ minutes) runs before it and outside it, so the room time is about 55 minutes. Th
 tasks A, B, D and E and C's empty frames; a loose sheet prints task C's three items above the toolbox
 card of 131, handed out at minute 15, when task C
 begins, and collected at minute 27, when it ends: task C is the one task with the card open. Tasks A and B stand on a leaf of their own,
-collected when the sheet is handed out (B1 (3) asks आगत्य, which C (1) names when the lot draws it).
+the only leaf handed out at minute 2 and collected at minute 15, when the rest of the booklet is handed out
+with the sheet (B1 (3) asks आगत्य, which C (1) names when the lot draws it, and its accepted आगम्य is task
+D's उपगम्य with आ for उप; A (4) asks दृष्टः and दृष्टवान्, and task D prints दृष्ट्वा, which the k-marker card
+pairs with दृष्ट).
 
 ### §3 Station 0 (about 10 minutes, before the sitting and outside it)
 
@@ -2583,7 +2598,7 @@ Tools added: 0; toolbox 131.
 | 8.4.58 | अनुस्वारस्य ययि परसवर्णः | "Anusvāra before a yay sound becomes the nasal of that sound's row." | D · c04.l02 |
 
    Checked item by item against task C and C′ (§6 item 8): every rule their keys need is on the sheet
-   — 3.4.21, 7.1.37, 2.2.18, 6.4.38, 6.4.37, 6.1.71, 1.1.46, 1.1.40, 2.4.82 (आगत्य, प्रविश्य); 5.1.44, 4.2.114,
+   — 3.4.21, 7.1.37, 2.2.18, 6.4.38, 6.4.37, 6.1.71, 1.1.46, 1.1.40, 2.4.82 (आगत्य, प्रविश्य), with 7.3.86 and 1.1.5 for प्रविश्य's step 3, shown, not scored; 5.1.44, 4.2.114,
    1.1.73, 4.1.76, 1.2.46, 2.4.71, 1.3.3, 1.3.9, 7.3.50, 7.1.2, 7.2.117, 6.4.148, 1.4.18, 7.1.24, 6.1.107
    (लौकिकम्, मालीयम्); 3.2.97, 3.1.93, 6.4.143, 1.1.64, 2.2.19, 8.2.66, 8.3.15 (जलजम्, वनजः). The labelled
    steps (Teacher-Notes rules) are written as words, with no number, and score for their string.
@@ -2592,11 +2607,12 @@ Tools added: 0; toolbox 131.
 | Item | Status |
 |---|---|
 | -त (every cell), -तवत् nominatives, -अत् (m. nom. sg./pl., loc. sg.), -मान/-आन (every cell): the card's verbs | ✓ |
-| -त्वा, -य/-त्य, -तुम्, -तृ (T5's ✓ cells): the card's verbs | ✓ |
-| -ता/-त्व (every cell); -मत्/-वत्, -इन् (nominative); -तर/-तम; यावत् … तावत् | ✓ |
+| -त्वा, -तुम् (of purpose, and with इच्छति and शक्नोति) and -तृ (T5's ✓ cells): the card's verbs; -य and -त्य of the owned verbs and the headwords (आगत्य or आगम्य, प्रविश्य, आलोच्य, आकर्ण्य) | ✓ |
+| स्नाति, आकर्णयति, आलोचयति in laṭ P; शक्नोति in laṭ P singular, and its 3rd plural शक्नुवन्ति | ✓ |
+| -ता/-त्व (every cell); -मत्/-वत् (the nominatives of l01's -तवत्), -इन् (nominative singular); -तर/-तम; यावत् … तावत् | ✓ |
 | -इक, -ईय (derived, not coined); -मय, -वत् "like", -मात्र, -तः, -क | ◐ |
 | the genitive tatpuruṣa with 8.2.7; -ज upapada; -राज, -सख; महा-; the four kinds' vigraha | ✓ |
-| future and perfect participles; avyayībhāva, dvigu, gati compounds; the other cells of -अत्, -वत्, -इन् and of the n-stems | ◐ |
+| ददत्; उपकृत्य, प्रदाय, उपगम्य or उपगत्य (the -य of verbs not owned); future and perfect participles; avyayībhāva, dvigu, the other upapada kinds, gati compounds; the other cells of -अत्, -वत्, -मत्, -इन् and of the n-stems | ◐ |
 | the -इ patronymic; compound accent (marks) | ○ |
 
 ### §16 Conversation (eight turns; read aloud before the sitting, §21 item 3)
@@ -2662,13 +2678,13 @@ nominative plural.
 Pāṇini, in table form, each step with its sūtra (number read off the card): (1) आ + गम् + क्त्वा → आगत्य
 (2) लोक + ठञ् → लौकिकम् (3) जले जायते इति → जलजम्.
 *Key:* F-f, F-j, F-o. Six marks each: (1) steps 0, 1, 3, 4, 5 and the last (the line of 2.2.18 is a
-marked line: "आ + गम् make a compound, 2.2.18" scores within step 1); either route (on the आगम्य route step 4 is F-f's second-route line, and C′ (1)'s प्रविश्य has the same line at its step 3, "no तुक्: the root does not end in a
-short vowel", 6.1.71 by number or gist); (2) steps 1, 3, 4, 5,
+marked line: "आ + गम् make a compound, 2.2.18" scores within step 1; step 5 scores with or without its marked line of 1.2.46, "the word is a nominal base, 1.2.46"); either route (on the आगम्य route step 4 is F-f's second-route line, and C′ (1)'s प्रविश्य has the same line at its step 4, "no तुक्: the root does not end in a
+short vowel", 6.1.71 by number or gist; step 5 scores with or without its marked line of 1.2.46); (2) steps 1, 3, 4, 5,
 6, 7; (3) steps 1, 2 (the string; its rule is Teacher Notes), 3, 5, 6, 7. A step scores when its string
 and its rule are both right; a labelled step scores for its string. The plan's "drawn at random from
 the chapter set" (its main risk): C1 is the one item with a choice — the examiner may set गम् + क्त्वा →
 गत्वा in its place (key F-g; six marks: steps 0, 1, 3, 4, and one each for "no इट्" and "the k-marker's
-job in step 3"); C2 and C3 have no alternative, पाणिनीयम् and राजपुरुषः being Station 0 items of this
+job in step 3"; step 4 scores with or without its marked line of 1.2.46); C2 and C3 have no alternative, पाणिनीयम् and राजपुरुषः being Station 0 items of this
 sitting.
 
 **कार्यम् D · an unseen reading (11 min; 12 marks; pass 8).** N3b, as table 0.J prints it, joined, with
@@ -2677,7 +2693,7 @@ on; the tiger is speaking." Six questions, two marks each (English answers accep
 the passage scores the same): (1) What does the tiger tell the traveller to do before he takes the
 bracelet? (2) Why does the traveller go into the lake? (3) What happens as soon as he enters it?
 (4) What does the tiger do first — see the traveller, or speak? (5) What does the tiger say he will
-do? (6) After the tiger has said it, what happens to the traveller, and what does he then do?
+do? (6) After the tiger has said it, what happens to the traveller, and what does the traveller then do?
 *Key:* (1) bathe in the lake (सरसि स्नात्वा … गृहाण: first bathe, then take) (2) to bathe (स्नातुम्) — out
 of greed, trusting the tiger's word (लोभात्; तद्वचःप्रतीतः): either half scores both marks (3) he sinks in
 the deep mud and cannot get away (यावत् … तावत् महापङ्के निमग्नः पलायितुमक्षमः) (4) he sees him fallen in
@@ -2685,7 +2701,7 @@ the mud first (दृष्ट्वा), then speaks (अवदत्) (5) pull
 (तेन व्याघ्रेण धृतः); he thinks (अचिन्तयत्); "the tiger comes up slowly" (शनैः शनैरुपगम्य, ◐) is accepted, not required. Teacher Notes, before the sitting
 is marked: उक्त्वा and उपगम्य belong to the doer of धृतः, तेन व्याघ्रेण — the doer in the instrumental, l01's
 frame — not to पान्थः, the subject of अचिन्तयत्; in a passive sentence "the gerund qualifies the agent in the
-instrumental case" (Whitney §994c). No question asks गृहाण (◐).
+instrumental case" (Whitney §994c). No question asks गृहाण or उपगम्य (◐).
 
 **कार्यम् E · a day in six sentences (7 min; 14 marks; pass 10).** Write six sentences about your own
 day, joined, with: two sentences each with two absolutives before the main verb (3 marks each: each
@@ -2779,7 +2795,7 @@ Ex 4.)
 
 *C′ (18; pass 13; the same card):* Derive, according to Pāṇini, in table form, each step with its sūtra (number
 read off the card): (1) प्र + विश् + क्त्वा → प्रविश्य (2) माला + छ → मालीयम् (3) वने
-जायते इति → वनजः. *Key:* F-t, F-u, F-v; scored as C. (None printed worked in any lesson; none in l02, l03
+जायते इति → वनजः. *Key:* F-t, F-u, F-v; scored as C, six marks each, at the steps l05 §22 names: C′ (1) steps 0, 1, 2, 4 and 5 and the last, its step 3 (the guṇa of विश् stopped) shown, not scored; C′ (2) step 0 for its string and steps 1–5; C′ (3) steps 1, 2 (the string), 3, 5, 6 and 7. (None printed worked in any lesson; none in l02, l03
 or l04 Ex 3.)
 
 *D′ (12; pass 8):* Hit 2, kathā 8, line 2050, as table 0.J prints it, with its four glosses and the frame
@@ -2849,7 +2865,7 @@ before the lessons ship.
     l02 Ex 1, 2, 4; l02–l04 Ex 3; l01 Ex 4; l02 §13) and no derivation any lesson prints worked; D′ is
     unseen (item 12).
 11. **Minutes** — every class plan sums to 45 with every exercise and the quiz placed in class or in
-    §21; every §21 sums to its self_study_minutes (57 · 53 · 52 · 56 · 40).
+    §21; every §21 sums to its self_study_minutes (57 · 53 · 55 · 56 · 40).
 12. **D′ unseen** — grep `curriculum/` for *śaśakas taṃ gṛhītvā*, गभीरकूप, प्रतिबिम्ब: no lesson prints
     line 2050; Chapter 3's D′ (lines 2044, 2046) shares no sentence with line 2050, and of the words that D′ printed only ततः, तम् and शशकः recur.
 13. **Seams** — every course-written joined line (model sentences, §6 lines, conversations, serial,
@@ -2861,7 +2877,7 @@ before the lessons ship.
 16. **The 1.x pages** — X1–X8 re-read from the page images of pp. 82, 96, 104–108, word for word, and pp. 54 and 79–80 for IR-005.
 17. **DCS** — the counts of table 0.K (fact base only) re-counted from `hitlem.txt`; none prints in
     learner text.
-18. **GLOSSARY** — the rows of §7 (c) spelled as GLOSSARY.md spells its terms.
+18. **GLOSSARY** — the rows of §8 (c) spelled as GLOSSARY.md spells its terms.
 19. **Pointers** — every "v3.c…", "v4.c0…" pointer in the lesson blocks opened at its section.
 20. **Allowed text** — every Sanskrit word of the learner text of l01–l05 (model sentences, §6, conversations,
     serial, exercises and keys, Station 0, tasks) is owned (`ledger-entry-v4c04.tsv`), a headword of its lesson or
@@ -2939,7 +2955,7 @@ before the lessons ship.
 17. l01's +1-day booking (S0-fa) asks the -त and the -तवत् of the eight verbs, where the plan asks the -त alone.
 18. Task A asks one present participle of करोति, कुर्वन्, with कुर्वाणः accepted, where the plan asks both for an ubhayapada verb such as कृ.
 19. In l04, Ex 3 (1) has the learner derive जन्मदिनम् and Ex 3 (4) asks why राजन् loses its न्; राजपुरुषः is derived with the teacher (F-n), where the plan's main-risk line has the learner derive both.
-20. N3b's गृहाण is L, a ◐ form of गृह्णाति, where the plan's §5.3 table has T: the plan's §7.6 row of the v4.c03 review (Pass B) keeps गृहाण ◐.
+20. N3b's गृहाण is L, a ◐ form of गृह्णाति, where the plan's §5.3 table has T: the plan's §7.6 row of the v4.c03 review (Pass B) keeps गृहाण ◐. N3b's उपगम्य, the -य of उपगच्छति, a verb not owned, is L too, where the same table has T (c04.l02): the plan's §7.6 row of the v4.c04 review (Pass D; the editor's ruling on c04.l02) makes it ◐; task D names it in its margin, and no question asks it.
 
 **Corrections for the plan's §7.6** (rows to enter; "What the plan says" → "Correction"):
 
@@ -3055,7 +3071,7 @@ read at its line (list (b)), and each holds against the facts above.
   D; l03: 7.2.117, Q; fourteen D; l04: eleven D), the derivations the learner can now do (कृतम्, गतः,
   उक्तम्, पठितम्; आगत्य, गत्वा, गन्तुम्; पाणिनीयम्, लौकिकम्, एकता, बलवान्; राजपुरुषः, जलजम्, कपोतराजः,
   जन्मदिनम्, पङ्कजम्, महाराजः), the ✓ sets in the ledgers' words, the 1.x corrections (IR-024, IR-017's
-  second half, IR-026, pp. 106–107), the passages (N3a in l01–l02, N3b unseen in the exam, D′ in the
+  second half, p. 96's 8.2.30 lines, IR-026, pp. 106–107), the passages (N3a in l01–l02, N3b unseen in the exam, D′ in the
   retake), the toolbox of 131, the ledger at 591 (26 ledger-new: 565 → 573 → 580 → 586 → 591 → 591), the
   serial episodes 1–4, the exam's room time (about 55 minutes), and Station 0 as booked: v4.c05.l01 runs
   the exam's +1-day item and l04's +1-week item; v4.c05.l02 runs the exam's +1-week item. The chapter
@@ -3074,8 +3090,8 @@ read at its line (list (b)), and each holds against the facts above.
   vṛddha · "a word whose first vowel is a vṛddhi vowel (1.1.73): पाणिनि" · v4.c04.l03 — **मतुप्** · matup ·
   "the taddhita -मत्/-वत्, 'who has it' (5.2.94, 8.2.9)" · v4.c04.l03 — **टि** · ṭi · "the last vowel with
   what follows it (1.1.64): the अन् of जन्" · v4.c04.l04 — **समासान्त** · samāsānta · "an affix at a
-  compound's end: टच् after -राजन् (5.4.91)" · v4.c04.l04 — **गति** · gati · "a prefix or particle
-  joined to a verb (1.4.60–61), which compounds with a kṛt form of it (2.2.18): ऊरीकृत्य (◐)" · v4.c04.l04. Updated rows: **क्त्वा · ल्यप्** (formation
-  taught v4.c04.l02: 3.4.21, 7.1.37), **उपपद** (re-defined: "the word in the locative of a kṛt rule (3.1.92), which compounds with the kṛt-final word (2.2.19): the जल of जलज"; its kind taught v4.c04.l04: 2.2.19, 3.2.97), **प्रादि**
+  compound's end: टच् after -राजन् and -सखि, by 5.4.91: कपोतराजः, राजसखः" · v4.c04.l04 — **गति** · gati · "a prefix or particle
+  joined to a verb, so named by rules in Teacher Notes (v4.c04.l04), which compounds with a kṛt form of it (2.2.18): ऊरीकृत्य [◐]" · v4.c04.l04. Updated rows: **क्त्वा · ल्यप्** (formation
+  taught v4.c04.l02: 3.4.21, 7.1.37), **उपपद** (re-defined: "the word in the locative of a kṛt rule, so named by a rule in Teacher Notes (v4.c04.l04), which compounds with the kṛt-final word (2.2.19): the जल of जलज"; its kind taught v4.c04.l04: 2.2.19, 3.2.97), **प्रादि**
   (taught v4.c04.l04: 2.2.18), **समास** (+ "a derivation: 2.1.3–4, 1.2.46, 2.4.71; v4.c04.l04"), **अव्यय**
-  (+ 1.1.40, 1.1.39 for -त्वा and -तुम्), **प्रातिपदिकम्** (+ 1.2.46).
+  (+ 1.1.40 for -त्वा and -य, 1.1.39 for -तुम्), **प्रातिपदिकम्** (+ 1.2.46).

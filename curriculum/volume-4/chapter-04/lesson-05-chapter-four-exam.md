@@ -308,7 +308,8 @@ in the pause form: राज-पुरुषः.
 
 पहले पूरा अध्याय एक बार देख लीजिए। पहले पाठ ने कृदन्त दिए: धातु के बाद जो प्रत्यय तिङ् नहीं है,
 वह कृत् है। क्त से -त बनता है — कृत, गत; क्तवतु से -तवत् — कृतवान्; और लट् के स्थान पर शतृ और
-शानच् से वर्तमान कृदन्त — गच्छन्, लभमानः। क्त का क् इत् है, फिर भी वह धातु पर तीन काम करता है: गुण
+शानच् से वर्तमान कृदन्त — गच्छन्, लभमानः — जब कृदन्त प्रथमा के अलावा किसी और विभक्ति वाले शब्द से मेल खाए;
+कहानियों वाला प्रयोग, जिसमें कृदन्त प्रथमा वाले कर्ता से मेल खाता है, एक और नियम पर टिका है। क्त का क् इत् है, फिर भी वह धातु पर तीन काम करता है: गुण
 नहीं होने देता, गम् जैसी धातुओं का अनुनासिक गिरा देता है, और वच् में सम्प्रसारण करता है। दूसरे पाठ ने
 पूर्वकालिक कृदन्त दिया — -त्वा, और उपसर्ग के बाद -य — और साथ में तुमुन्, यानी -तुम्, और कर्ता-शब्द
 -तृ। तीसरे पाठ ने तद्धित दिए — वे प्रत्यय जो धातु के बाद नहीं, शब्द के बाद आते हैं — और बताया कि ञ्
@@ -329,11 +330,12 @@ in the pause form: राज-पुरुषः.
 - **कार्य E — मेरा एक दिन:** अपने दिन के छह वाक्य — दो वाक्यों में दो-दो पूर्वकालिक कृदन्त, एक में
   प्रयोजन का -तुम्, दो में -त रूप और कर्ता तृतीया में, और एक वाक्य अपनी ओर से — सात मिनट।
 
-सबसे पहले दो मिनट निर्देश।
+सबसे पहले दो मिनट निर्देश; फिर आपको केवल कार्य A और B का पन्ना मिलता है, और पुस्तिका के बाक़ी पन्ने —
+मुखपृष्ठ, कार्य C की ख़ाली तालिकाएँ, D और E — पन्द्रहवें मिनट पर मिलते हैं।
 
 सूत्रों की सूची [toolbox card] — एक सौ इकतीस सूत्र, संख्या के क्रम में, हर एक अपने पाठ और एक
-अंग्रेज़ी पंक्ति के साथ — केवल कार्य C में आपके पास रहती है: पन्द्रहवें मिनट पर मिलती है और
-सत्ताईसवें मिनट पर वापस ले ली जाती है। बाक़ी सब कार्यों में किताब बन्द है: कृत्-कार्ड, तद्धित-तालिका
+अंग्रेज़ी पंक्ति के साथ — केवल कार्य C में आपके पास रहती है: पन्द्रहवें मिनट पर, कार्य C के तीन प्रश्नों के साथ, मिलती है —
+उसी समय कार्य A और B का पन्ना वापस ले लिया जाता है — और सत्ताईसवें मिनट पर वापस ले ली जाती है। बाक़ी सब कार्यों में किताब बन्द है: कृत्-कार्ड, तद्धित-तालिका
 और समास के छह चरण आपकी स्मृति में हैं।
 
 तीन जाल, जिन पर अंक कटते हैं — अभी याद कर लीजिए। पहला: -त और -तवत् के ढाँचे मत मिलाइए। कर्म
@@ -1123,11 +1125,12 @@ is.
 ## 18. Exercises
 
 अभ्यासाः — the five exam tasks, one 45-minute sitting, closed-book (no notes, no lesson open, none of
-the tables of §15 (1)–(5)): 2 minutes of instructions and the hand-out of the booklet, then the five
-tasks in this order. The booklet prints tasks A, B, D and E and task C's three empty frames;
+the tables of §15 (1)–(5)): 2 minutes of instructions and the hand-out of the leaf of tasks A and B,
+then the five tasks in this order. The booklet prints tasks A, B, D and E and task C's three empty frames;
 a sheet of its own prints task C's three items above the toolbox card of §15 (6): it is handed out at minute 15, when task C begins, and collected at minute 27, when task C
-ends. Tasks A and B stand on a leaf of their own, torn off and collected when the sheet is handed
-out. Every task scores against §19's key. Production: A, B and E are written production — forms,
+ends. Tasks A and B stand on a leaf of their own, torn from the booklet: it alone is handed out at
+minute 2, and it is collected at minute 15, when the rest of the booklet — its cover and the pages of
+tasks C, D and E — is handed out with the sheet. Every task scores against §19's key. Production: A, B and E are written production — forms,
 joins, sentences of your own; C is a derivation written with the card; D is reading.
 
 | Task | Content | Time | Marks | Pass |
@@ -1224,7 +1227,7 @@ its verb not on your list.
 (1) What does the tiger tell the traveller to do before he takes the bracelet? (2) Why does the
 traveller go into the lake? (3) What happens as soon as he enters it? (4) What does the tiger do first
 — see the traveller, or speak? (5) What does the tiger say he will do? (6) After the tiger has said it,
-what happens to the traveller, and what does he then do?
+what happens to the traveller, and what does the traveller then do?
 
 Two marks each.
 
@@ -1592,9 +1595,12 @@ asks it.
 
 **The booklet** prints tasks A, B, D and E as §18 sets them out and §23 lays them out, and task C's
 three empty frames; task C's three items print on the loose sheet above the toolbox card. Tasks A and B
-stand on a leaf of their own, torn off and collected when the sheet is handed out, so that no line of
-task C is in the hands of a learner who can still write in task B: B1 (3) asks आगत्य, the form C (1)
-names when the lot draws it. No kṛt card, no taddhita table, no compound steps: none of the tables of §15 (1)–(5).
+stand on a leaf of their own, torn from the booklet and handed out alone at minute 2; at minute 15 the
+leaf is collected and the rest of the booklet — its cover and the pages of tasks C, D and E — is handed
+out with the loose sheet, so that no line of task C or task D is in the hands of a learner who can still
+write in task A or B: B1 (3) asks आगत्य, the form C (1) names when the lot draws it, and its accepted
+आगम्य is task D's उपगम्य, which D's margin names "the -य of उप + गम्", with आ for उप; A (4) asks दृष्टः and
+दृष्टवान्, and task D prints दृष्ट्वा, which the k-marker card pairs with दृष्ट. No kṛt card, no taddhita table, no compound steps: none of the tables of §15 (1)–(5).
 
 **The exam guard.**
 
@@ -1624,9 +1630,9 @@ names when the lot draws it. No kṛt card, no taddhita table, no compound steps
 | Task | Pass | Below the mark → remediation, then a retake of that task after one week | The item for §21 item 7 |
 |---|---|---|---|
 | A (30) | 22 | l01 §15 (1)–(2), the forms table and the kṛt card; then l01 §18 exercises 1 and 2 | l01 exercise 1, items 1–4, again, the card covered, with each verb's present participle added |
-| B (20) | 15 | l02 §18 exercise 1 (B1), exercise 2 (B2), exercise 4 (B3); l02 §15 (2)–(4) | the exercise of your weakest part, again |
+| B (20) | 15 | l02 §18 exercise 1 (B1), exercise 2 (B2), exercise 4 (B3); l02 §15 (2)–(4) | four items of the exercise of your weakest part, again: exercise 1 items 1–4, exercise 2 items 1–4, or exercise 4 items 1–4 |
 | C (18) | 13 | C1: l02 §18 exercise 3; C2: l03 §18 exercise 3; C3: l04 §18 exercise 3 (2) | the derivation of your weakest item's address, in table form, the card open |
-| D (12) | 8 | l01 §13, the reading box, and §18 exercise 4; l02 §13, the reading box | l01 exercise 4 again, the reading read aloud first |
+| D (12) | 8 | l01 §13, the reading box, and §18 exercise 4; l02 §13, the reading box | l01 exercise 4, questions 3, 5 and 6, again, the reading read aloud first |
 | E (14) | 10 | l02 §13 and §16; l01 §15 (5), the two frames | four sentences of l02 §13's kind, joined, the pause form beneath each |
 
 **Pass** = every task at its pass mark (94 marks) and the §19 quiz at 7/10 → Chapter 4 complete; the gate
@@ -1684,12 +1690,13 @@ route, with प्र for आ and a root with no nasal, and one line more — th
 | 2 | प्र + विश् + य | 1.3.8 [B] · 1.3.3 [B] · 1.3.9 [B] | ल् and प् are markers |
 | 3 | प्र + विश् + य — no guṇa | 7.3.86 [D] · 1.1.5 क्ङिति च [Q] · labelled: ल्यप् counts as the k-marked क्त्वा it replaces (1.1.56, c06.l03) | guṇa of the light इ of विश् would come before an ārdhadhātuka affix; ल्यप् counts as k-marked, as क्त्वा was, so it does not |
 | 4 | प्र + विश् + य — no तुक् | 6.1.71 ह्रस्वस्य पिति कृति तुक् [D] | तुक् comes only after a short vowel; विश् ends in a consonant |
-| 5 | प्रविश्य + सुँ → प्रविश्य | 1.1.40 [D] · 2.4.82 [D] | an avyaya: the ending after it is deleted |
+| 5 | प्रविश्य + सुँ → प्रविश्य | 1.2.46 [D] · 1.1.40 [D] · 2.4.82 [D] | the word is a nominal base, so an ending comes; an avyaya: the ending after it is deleted |
 | 6 | **प्रविश्य** | — | joined |
 
 No nasal is lost and none is kept: विश् has none, so neither 6.4.37 nor 6.4.38 has work to do. Step 3 is
 shown, not scored: lesson 2 taught that ल्यप् counts as a kṛt, not that it counts as k-marked, so no mark
-depends on it. Six marks: steps 0, 1, 2, 4 and 5, and the last.
+depends on it. Six marks: steps 0, 1, 2, 4 and 5, and the last; step 5 scores with or without its 1.2.46,
+as task C (1)'s step 5 does.
 
 (2) **Derive, according to Pāṇini, माला + छ → मालीयम्** — lesson 3's derivation (a), with माला for
 पाणिनि:
@@ -1888,8 +1895,8 @@ the chapter, 591 in all, 131 tools. Chapter 4 is closed.
 > each with a line for the compound and a box for its kind; back, an empty four-column frame of seven
 > rows headed "Derive, according to Pāṇini, पाणिनि + छ → पाणिनीयम्". Page 1: cover "चतुर्थपरीक्षा · The
 > Chapter 4 Exam", the task table of §18, the pass rule. Page 2: A, ten verbs, three boxes each, "6 min".
-> Page 3, the back of page 2 (pages 2 and 3 are one perforated leaf, torn off and collected when the
-> loose sheet is handed out): B1, six pairs with a joined line under each; B2, four sentences with their blanks; B3, four
+> Page 3, the back of page 2 (pages 2 and 3 are one perforated leaf, torn off and handed out alone at
+> minute 2, and collected at minute 15, when the rest of the booklet is handed out with the loose sheet): B1, six pairs with a joined line under each; B2, four sentences with their blanks; B3, four
 > boxes, "7 min". Page 4: C, three four-column frames of nine rows, headed (1), (2) and (3) only — "12 min — card open". Page 5: D, the frame line, the passage joined in a box
 > with its IAST beneath, the glosses and the two named forms in the right margin, six answer lines,
 > "11 min". Page 6: E, six double lines (joined · pause form for one), "7 min". Loose sheet, handed out

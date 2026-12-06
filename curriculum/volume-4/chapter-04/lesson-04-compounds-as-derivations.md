@@ -107,8 +107,8 @@ the key. Keep the page: a taddhita comes back today, at the end of a compound.
 
 Five minutes, alone, on paper: Step · String · Sūtra, from memory; the gloss in "What happens" is
 optional, and a D rule may be given by its gist in place of its number. About four minutes to
-write, one to mark. Keep the page: lesson 2 left one line of it marked — "आ + गम् make a compound" —
-and today that rule becomes yours.
+write, one to mark. Keep the page: lesson 2 left two lines of it marked — "आ + गम् make a compound" and
+"the word is a nominal base" — and today both rules become yours.
 
 **The prompts — one minute, said aloud, unscored.**
 
@@ -125,7 +125,7 @@ feminine and the neuter too, lesson 1's -तवत् cells: धनवती, �
 nominatives in -वान्, -मान् and -ई are read off lesson 3's table, whose cells are yours, and the
 rules that shape them are scored nowhere. A slip sends you to lesson 3 §15 (1).
 
-**Item 2.** The table of v4.c04.l02 §13, derivation (a), its marked line now named by today's rule:
+**Item 2.** The table of v4.c04.l02 §13, derivation (a), its two marked lines now named by today's rules:
 
 | Step | String | Sūtra | What happens |
 |---|---|---|---|
@@ -1382,8 +1382,8 @@ introduced.
 for बलवान् given for the -इन् word of बल — a word of lesson 3's table, but not the one the item asks —
 and for गुरुता, a -ता word, given for the -त्व word of गुरु: both score 0. Item 2 is five minutes, four to write and one to mark:
 the slips to watch for are \*आगत्वा, -त्वा after a prefix (lesson 2's §12), the तुक् line missing on
-the first route, and आगम्य marked wrong — both routes score. Step 1's marked line is today's 2.2.18:
-when Step 5 reaches it, point back to the learners' page. Log both scores.
+the first route, and आगम्य marked wrong — both routes score. Step 1's marked line is today's 2.2.18 and step 5's
+today's 1.2.46: when §8 Steps 5 and 2 reach them, point back to the learners' page. Log both scores.
 
 **Board work.** Left: derivation (a), built line by line: a bracket closing round the two padas, the
 inner ending struck out, the न् of राजन् circled and then rubbed out at line 4. Middle: the six steps
@@ -1412,8 +1412,8 @@ bracket line prints the source of a carried word as the data file gives it):
 - **1.1.62 प्रत्ययलोपे प्रत्ययलक्षणम्** — when an affix is deleted, what it causes still happens: राजन्,
   its sup deleted, is still a pada for 8.2.7. With **1.4.14 सुप्तिङन्तं पदम्** [owned], the pada.
 - **3.1.92 तत्रोपपदं सप्तमीस्थम्** — the word in the locative of a kṛt rule is called upapada: the जल of
-  जलज, the first member. (GLOSSARY.md's row उपपद still says otherwise; it is to be corrected when the
-  chapter ships.)
+  जलज, the first member. (GLOSSARY.md's row उपपद now gives this reading, corrected at the
+  chapter's review.)
 - **5.4.68 समासान्ताः** — the heading of the samāsānta affixes, among them 5.4.91's टच्.
 - **1.3.7 चुटू** — the c-row and the ṭ-row sounds at an affix's beginning are markers: the ड् of ड and
   the ट् of टच्.
@@ -1549,10 +1549,10 @@ last member in a compound (-राज, -सख)"); Teacher Notes on सुप्
 "water-born; lotus", "self-assembled") and v1.c03.l01 (खग). v4.c02.l01 §13, derivation (c), राज्ञा
 [lines 660–670], and 8.2.7 (line 467). v4.c03.l03 §15, the anubandha card's ड् row (line 862). v4.c03.l05
 §15, the card of the other four lakāras (भविता; "the ड् of डा", line 878) and T12 (करिष्य-, दास्य-,
-वक्ष्य-). v3.c06.l03 (रक्तमुखो नाम वानरः, lines 284, 296). v4.c04.l02 §13 derivation (a) (lines 643–651)
-and §20 (line 1291, the +1-week booking run in §3, identical to the fact base's). Lesson 3, drafted in
+वक्ष्य-). v3.c06.l03 (रक्तमुखो नाम वानरः, lines 284, 296). v4.c04.l02 §13 derivation (a)
+and §20 (the +1-week booking run in §3, identical to the fact base's). Lesson 3, drafted in
 parallel, is now on disk and was checked at review: §3 item 1 is identical, character for character, to
-its §20 +1-day booking (line 1348), and its §15 (1), its 6.4.148 and its serial episode 3 (§17) are
+its §20 +1-day booking, and its §15 (1), its 6.4.148 and its serial episode 3 (§17) are
 where and what §3, §8 Step 4 and §17 say.
 
 ## 23. AI Image Prompt
@@ -1632,14 +1632,13 @@ Narration for the lesson video (§24): §8 Step 2, then Step 4. Sanskrit terms c
   - `assets/quizzes/volume-4/v4c04l04-quiz.md`, `assets/quizzes/volume-4/v4c04l04-quiz-key.md` — §19
     and its key
 - **Station 0 chain:** §3 runs v4.c04.l03's +1-day booking (six new words) and v4.c04.l02's +1-week
-  booking (derive आगत्य). The second was diffed against v4.c04.l02 §20 as it stands on disk (line
-  1291): identical, character for character, to the chapter fact base
+  booking (derive आगत्य). The second was diffed against v4.c04.l02 §20 as it stands on disk: identical, character for character, to the chapter fact base
   (`research/notes/vol4-ch4-derivation-and-compounds.md`, Station 0 table). The first was taken from the
-  fact base's table, verbatim, and diffed at review against v4.c04.l03 §20 as it stands on disk (line
-  1348): identical, character for character. §20 books six compounds, +1 day, run by v4.c04.l05, and one
+  fact base's table, verbatim, and diffed at review against v4.c04.l03 §20 as it stands on disk:
+  identical, character for character. §20 books six compounds, +1 day, run by v4.c04.l05, and one
   compound, two readings, +1 week, run by v4.c05.l01, verbatim from the fact base.
 - **Related lessons:** reviews v4.c04.l03 (Station 0 item 1; 4.1.76 over टच्; 6.4.148 in राजसखः; the
-  taddhita words of 1.2.46), v4.c04.l02 (Station 0 item 2; 2.2.18, its marked line; 7.1.37 and the gati
+  taddhita words of 1.2.46), v4.c04.l02 (Station 0 item 2; 2.2.18 and 1.2.46, its marked lines; 7.1.37 and the gati
   absolutives; पङ्कः), v4.c02.l01 (8.2.7, 6.4.134, 1.4.18; राज्ञा and the vigraha's राज्ञः; 2.4.82; §3
   prompt 1), v3.c05.l04 (the vigraha and the four kinds, filed; the recognition card; the labels; "What
   waits"; §3 prompt 2), v1.c03.l02 (जलज, derived; §3 prompt 3); builds on v1.c03.l01 (खग), v2.c01.l03
@@ -1651,10 +1650,10 @@ Narration for the lesson video (§24): §8 Step 2, then Step 4. Sanskrit terms c
   1.1.56), Volume 5 (accent).
 - **Glossary:** candidate rows from the chapter fact base — **टि** · ṭi · "the last vowel with what
   follows it (1.1.64): the अन् of जन्" · v4.c04.l04 — **समासान्त** · samāsānta · "an affix at a compound's
-  end: टच् after -राजन्, by 5.4.91" · v4.c04.l04 — **गति** · gati · "a prefix or particle joined to a verb
-  (1.4.60–61), which compounds with a kṛt form of it (2.2.18): ऊरीकृत्य [◐]" · v4.c04.l04. Updated rows:
-  **उपपद** [re-defined: "the word in the locative of a kṛt rule (3.1.92), which compounds with the
-  kṛt-final word (2.2.19): the जल of जलज"; its kind taught v4.c04.l04: 2.2.19, 3.2.97], **प्रादि**
+  end: टच् after -राजन् and -सखि, by 5.4.91: कपोतराजः, राजसखः" · v4.c04.l04 — **गति** · gati · "a prefix or particle joined to a verb,
+  so named by rules in Teacher Notes (v4.c04.l04), which compounds with a kṛt form of it (2.2.18): ऊरीकृत्य [◐]" · v4.c04.l04. Updated rows:
+  **उपपद** [re-defined: "the word in the locative of a kṛt rule, so named by a rule in Teacher Notes
+  (v4.c04.l04), which compounds with the kṛt-final word (2.2.19): the जल of जलज"; its kind taught v4.c04.l04: 2.2.19, 3.2.97], **प्रादि**
   [taught v4.c04.l04: 2.2.18], **समास** [+ "a derivation: 2.1.3–4, 1.2.46, 2.4.71; v4.c04.l04"],
   **प्रातिपदिकम्** [+ 1.2.46]. Hindi forms as used in §7: समास, विग्रह, तत्पुरुष, षष्ठी-तत्पुरुष, कर्मधारय,
   द्विगु, बहुव्रीहि, द्वन्द्व, उपपद, प्रादि, प्रातिपदिक, पद, विभक्ति, प्रत्यय, इत्, लुक्, लोप, टि, समासान्त, कृत्,

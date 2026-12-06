@@ -12,7 +12,7 @@ lesson: 3
 lesson_type: grammar
 cefr: B1
 duration_minutes: 45
-self_study_minutes: 52
+self_study_minutes: 55
 prerequisites: [v4.c04.l02]
 review_of: [v4.c04.l02, v4.c04.l01, v4.c02.l02, v4.c03.l04, v1.c02.l05, v1.c02.l04, v1.c02.l01, v3.c02.l03, v3.c05.l01]
 objectives:
@@ -405,8 +405,9 @@ the general अण् from a heading before it, इञ् and the rest from rule
 
 **-ता and -त्व: "-ness".** एकता, ममता, पात्रता; गुरुत्वम्, बालत्वम्, पात्रत्वम्. -ता makes feminines,
 -त्वम् neuters, "of the same value" (Whitney §1237, §1239): a -ता word declines as कमला and a -त्व word
-as वन, in every cell. पात्र here is not "vessel" but "a fit or worthy person", as v3.c06.l04 read it
-with Apte: पात्रता, पात्रत्वम् "worthiness". The -ता is feminine and takes the feminine -आ by one more
+as वन, in every cell. In v3.c06.l04's first verse पात्र is not "vessel" but "a fit or worthy person", as that lesson read it
+with Apte: पात्रता, पात्रत्वम् "worthiness"; from the owned पात्र "vessel", पात्रता is also "the being a
+vessel", Monier-Williams's first sense of pātra-tā. The -ता is feminine and takes the feminine -आ by one more
 tool:
 
 **5. D, 4.1.4 अजाद्यतष्टाप्** (ajādyataṣ ṭāp).
@@ -571,7 +572,7 @@ Bracket line: [carried (data file): तस्य, 4.1.92; अपत्यम्,
 English: "After a base in अ, in the sense 'offspring', इञ्." [REF:ashtadhyayi 4.1.95]; [REF:kashika
 4.1.95]
 
-The sense is carried from 4.1.92: तस्य, अपत्यम्. §13, derivation (c), with the teacher: दशरथ → दाशरथिः
+The sense is carried from 4.1.92: तस्य, अपत्यम्. §13, derivation (c), read at home (§21): दशरथ → दाशरथिः
 "a descendant of Daśaratha", Rāma. The ञ् gives vṛddhi (7.2.117); the इ makes the base bha, and its अ
 drops (6.4.148). Display only: no item asks it.
 
@@ -733,7 +734,7 @@ the आ of पाणिनि was there before any affix came.
 
 ### Derivation (c) — shown, not asked [○]
 
-**Derive, according to Pāṇini, दशरथ + इञ् → दाशरथिः: with the teacher (display ○; never asked)**
+**Derive, according to Pāṇini, दशरथ + इञ् → दाशरथिः: read at home (display ○; never asked)**
 
 | Step | String | Sūtra | What happens |
 |---|---|---|---|
@@ -1355,7 +1356,7 @@ Spaced review (distributed practice helps retention [REF:cepeda2006]):
 
 ## 21. Homework
 
-गृहकार्यम् — 52 minutes in all.
+गृहकार्यम् — 55 minutes in all.
 
 1. **(7 min)** §18 exercise 1, items 1–8: the eight words with their meanings; then the key in §19.
 2. **(12 min)** §18 exercise 3: items 1–2 in table form, five minutes each, the toolbox card open;
@@ -1371,6 +1372,8 @@ Spaced review (distributed practice helps retention [REF:cepeda2006]):
    one sentence from §13, §16 or §17, joined.
 10. **(2 min)** §6's second line and §13's source line of दैवम्, each aloud, joined, then in its
    pause form, with the glosses.
+11. **(3 min)** §8 Step 4 with §13, derivation (c), read line by line: 4.1.95 with its bracket line,
+   and the descendant दाशरथिः — display, never asked.
 
 ## 22. Teacher Notes
 
@@ -1382,15 +1385,14 @@ Spaced review (distributed practice helps retention [REF:cepeda2006]):
 
 **Timing plan (45 min):** 0–10 Station 0, two items and the prompts (item 1 3, item 2 6, prompts 1) ·
 10–12 the Hook and §2 (2) · 12–21 Steps 1–2: 4.1.76 and §6's first line; the three questions, with
-5.1.119, 5.2.94 and 4.1.92; the table, with 4.1.4, 8.2.9 and 5.2.115 on the board (9) · 21–31 Step 3:
+5.1.119, 5.2.94 and 4.1.92; the table, with 4.1.4, 8.2.9 and 5.2.115 on the board (9) · 21–32 Step 3:
 7.2.117 read with its padaccheda and bracket line (2); 6.4.148 and bha (1); derivations (a) and (b)
-side by side, with the class, 1.1.73, 4.2.114, 7.1.2, 5.1.44 and 7.3.50 read in them (7) · 31–32 Step
-4: derivation (c) shown, not worked — its vṛddhi line and its bha line pointed out (1) · 32–35 Step 5:
-the card, read across (3) · 35–38 §13's model sentences 1–6, each joined, then in its pause form (3) ·
+side by side, with the class, 1.1.73, 4.2.114, 7.1.2, 5.1.44 and 7.3.50 read in them (8) · 32–35 Step
+5: the card, read across (3) · 35–38 §13's model sentences 1–6, each joined, then in its pause form (3) ·
 38–43 exercise 2, in pairs, three to write and two to mark (5) · 43–45 §20 read aloud, homework set
-(2). Sum 10 + 2 + 9 + 10 + 1 + 3 + 3 + 5 + 2 = 45. Homework (§21): exercise 1, exercises 3 and 4, the
-§19 quiz, §16, §17, the Hitopadeśa line of §15 (2), §6's second line and the source line of दैवम्, the
-§9 drills and the vocabulary card. §16 and §17 are not read in class.
+(2). Sum 10 + 2 + 9 + 11 + 3 + 3 + 5 + 2 = 45. Homework (§21): exercise 1, exercises 3 and 4, the
+§19 quiz, §16, §17, the Hitopadeśa line of §15 (2), §6's second line and the source line of दैवम्, §8
+Step 4 with derivation (c), the §9 drills and the vocabulary card. §16 and §17 are not read in class.
 
 **Station 0, in class.** Item 1 is three minutes for six sentences, two to write and one to mark: watch
 for \*गम्त्वा or \*गन्त्वा for गत्वा, \*दत्वा for दत्त्वा, and प्रविश्य उपविशति left unjoined — अ + उ → ओ,
@@ -1413,6 +1415,15 @@ line prints the source of a carried word or a heading as the data file gives it)
   bracket lines.
 - **4.1.82 समर्थानां प्रथमाद्वा** — a heading: the affix comes after the first of the connected words of
   the phrase, which is why each derivation begins with one, पाणिनेः [इदम्], लोके [विदितम्].
+- **4.1.83 प्राग्दीव्यतोऽण्** — a heading: in the rules after it and before 4.4.2, the limit it names, अण्
+  is the affix wherever no exception applies. It is the heading before 4.1.92 that gives §8 Step 1's
+  "general अण्" — the Kāśikā's example under 4.1.92, *upagorapatyam aupagavaḥ* (below) — and
+  इञ् [4.1.95] and छ [4.2.114] are its exceptions, the Kāśikā's *aṇo 'pavādaḥ* under each.
+- **The headings behind "(further headings: Teacher Notes)"**, by the data file's `ad` field; none is a
+  tool, none enters a count: 3.1.3 आद्युदात्तश्च [accent: Volume 5] and 4.1.1, over today's nine tools
+  from Books 4 and 5; 4.1.3, over 4.1.76 and 4.1.4; 4.1.82, over the other seven; 4.1.83, over 4.1.92,
+  4.1.95 and 4.2.114; 5.1.18 प्राग्वतेष्ठञ् and 5.1.19 आर्हादगोपुच्छसंख्यापरिमाणाट्ठक्, over 5.1.44; 6.4.22
+  असिद्धवदत्राभात् and 6.4.129, over 6.4.148; 8.1.16 पदस्य and 8.2.1 पूर्वत्रासिद्धम्, over 8.2.9.
 - **7.2.118 किति च** — "and before a k-marked [taddhita]": vṛddhi of the first vowel too (data file:
   वृद्धिः, अचः, ञ्णिति, तद्धितेषु, आदेः carried). No line of the lesson says "only ñ or ṇ".
 - **4.3.101 तेन प्रोक्तम्** — पाणिनीयम् "taught by Pāṇini", the Kāśikā's *proktam … na tu kṛtam*
@@ -1446,6 +1457,11 @@ line prints the source of a carried word or a heading as the data file gives it)
 - **6.4.129 भस्य** — the heading over 6.4.148, "of a bha base", behind its "(further headings)"; and
   **6.4.144 नस्तद्धिते**, **6.4.147 ढे लोपोऽकद्र्वाः** — the sources of the तद्धिते and लोपः that 6.4.148
   carries.
+- **The other headings behind "(further headings: Teacher Notes)"**, by the data file's `ad` field:
+  आद्युदात्तश्च, 3.1.3 (accent: Volume 5), over 4.1.76, 4.1.92, 4.1.95, 4.1.4, 4.2.114, 5.1.44, 5.1.119,
+  5.2.94 and 5.2.115; प्राग्दीव्यतोऽण्, 4.1.83, over 4.1.92, 4.1.95 and 4.2.114; प्राग्वतेष्ठञ्, 5.1.18, and
+  आर्हादगोपुच्छसंख्यापरिमाणाट्ठक्, 5.1.19, over 5.1.44; असिद्धवदत्राभात्, 6.4.22, over 6.4.148; पदस्य,
+  8.1.16, and पूर्वत्रासिद्धम्, 8.2.1, over 8.2.9. None is a tool; none enters a count.
 - **5.4.151 उरःप्रभृतिभ्यः कप्** — the end of the stretch "from सुँ on" that 1.4.17 and 1.4.18 carry, so
   that the two names reach the taddhitas (§8 Step 3). c02.l01's Teacher Notes promised this lesson the
   Kāśikā's examples under 8.2.7, *rājatā, rājataraḥ*: राजन् is pada before -ता and -तर, so the न् at the
@@ -1683,7 +1699,7 @@ reads the cue, not the English spelling.
   Hitopadeśa lines, the 1.x book's quoted lines. The Hitopadeśa lines of §13 and §15 (2) export as
   `authentic` with the source line "text of the GRETIL e-text". Joined spellings export as `sandhi_of`
   their pause-form words. Error forms: \*ऐकता, \*एक्ता, \*बलमान्, \*लोकिक, \*पाणिनियम्, \*यदा गुरुर्वदति,
-  तावत् … in §12 (\*ऐकता also in §5, §7, §20, §22 and §26; \*एक्ता in §7 and §22); \*गम्त्वा, \*गन्त्वा,
+  तावत् … in §12 (\*ऐकता also in §5, §19, §20, §22 and §26; \*एक्ता in §7 and §22; \*पाणिनियम् in §22); \*गम्त्वा, \*गन्त्वा,
   \*दत्वा in §22. The §19 key and the §3 Station 0 key stay in `<details>` in all renders.
 - **Verification flags for Pass C:** every sūtra number, text and padaccheda case against
   `corp/ashd/sutraani/data.txt` — tools 7.2.117 (pc: तद्धितेषु सप्तमी plural; अचाम् षष्ठी plural; आदेः

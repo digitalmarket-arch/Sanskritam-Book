@@ -84,8 +84,8 @@ scripts it cites are kept in `research/evidence/vol4-plan/`.
 | 5 | प्रयोगाः विभक्तिविस्तारश्च — Voices & Case in Depth | 5 | the passive and the impersonal; the causative and the case of the one made to act; the consonant stems as one system, with the numerals; the kāraka map and the locative absolute | 617 |
 | 6 | सूत्रपाठः — Reading Real Sūtras | 4 | definitions, operations and meta-rules read with the Kāśikā and the Laghusiddhāntakaumudī; the Volume 4 exam, in two sittings, with भू → भवति derived by the learner | 627 |
 
-The exit figures are the plan's (§3) and stay planned figures until each chapter ships; 521, 537
-and 565 are reached, at the reviews of Chapters 1, 2 and 3.
+The exit figures are the plan's (§3) and stay planned figures until each chapter ships; 521, 537,
+565 and 591 are reached, at the reviews of Chapters 1, 2, 3 and 4.
 
 **Chapter 1, as delivered** (reviewed 2026-11-13). Four lessons: the fourteen sūtras and the
 pratyāhāra (1.1.71; the marker, 1.3.3 and 1.3.9); savarṇa and tapara (1.1.69, 1.1.9, 1.1.70);

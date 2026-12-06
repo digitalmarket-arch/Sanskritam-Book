@@ -299,8 +299,8 @@ it, the derivation with the teacher, the tools run by you, then production. Toda
 कृत and गत from Volume 1 and मया कृतम् from Volume 3's R2; चरन्, which v4.c03.l02 said you would read
 here, is read in §13. The question is the Hook's: why गत, with no म्? Today's one grammar point: an affix after a root
 that is not a verb ending is a kṛt (3.1.93). Two kṛt affixes make the participles of this lesson: the
-niṣṭhā क्त/क्तवतु for the past (3.2.102), and शतृ/शानच् in place of laṭ for "while doing" (3.2.124).
-The क् of क्त decides the root's shape: no guṇa (1.1.5), the nasal of गम् gone (6.4.37), व् of वच् → उ
+niṣṭhā क्त/क्तवतु for the past (3.2.102), and शतृ/शानच् in place of laṭ for "while doing" (3.2.124), when the participle agrees with a word not in the
+nominative. The क् of क्त decides the root's shape: no guṇa (1.1.5), the nasal of गम् gone (6.4.37), व् of वच् → उ
 [6.1.15].
 
 Each new tool is printed once, here, with its tier, its bracket line and its English line. **D** is
@@ -962,8 +962,8 @@ Each rule makes a shape you take from the tables; the shape is yours, the rule i
 **Previewed:** the rest of the -अत् and -वत् cells (c05.l03); the passive construction proper, with the
 gerundive (c05.l01); the nominal base, 1.2.46 (l04). **Deferred:** the future and perfect participles
 (◐, the inventory card only); the absolutive, the infinitive and the agent noun (l02). **Payoff:** कृत and
-गत of Volume 1 are now made, and मृत [v1.c02.l03] is explained — no guṇa before the k-marked क्त; R2's मया कृतम् is built; तेन उक्तम्, the Hitopadeśa's *tathā coktam*,
-is उक्तम्; चरन्, promised by v4.c03.l02, is read in the Hitopadeśa.
+गत of Volume 1 are now made, and मृत [v1.c02.l03] is explained — no guṇa before the k-marked क्त; R2's मया कृतम् is built, and with it तेन उक्तम्; the उक्तम् of उक्तं च (uktaṃ ca), the Pañcatantra's verse-introducer
+[v3.c02.l05], is the same word; चरन्, promised by v4.c03.l02, is read in the Hitopadeśa.
 
 ### (6) Paradigm ledger (v4.c04.l01)
 
@@ -1327,10 +1327,10 @@ old, bathed, with kuśa-grass in his hand, on the shore of a lake: वृद्�
 > instrumental — मया पुस्तकं पठितम्; with motion or no object it agrees with the doer — रामो वनं गतः;
 > -तवत् always agrees with the doer — स कार्यं कृतवान्. **While doing:** शतृ and शानच् in place of laṭ
 > (3.2.124), agreeing with a word not in the nominative — with a nominative, the stories' use, by a
-> further rule; the -अत् stem: the 3rd plural less its -इ — गच्छन्ति → गच्छन्, गच्छन्तः, locative गच्छति; -मान after an
+> further rule; the -अत् stem: the 3rd plural less its -इ — गच्छन्ति → गच्छन्त्-: गच्छन्, गच्छन्तः; without its न्, गच्छत्-, the locative गच्छति; -मान after an
 > -अ stem, लभमानः, -आन otherwise, कुर्वाणः. **The inventory:** present and past ✓; future करिष्यन् and
 > the perfect ◐; the gerundive ○. **The 1.x pages:** क्त is "passive" only with an object; the
-> "future participle" is करिष्यन्, not शप् + य; 8.2.39 is झलां जशोऽन्ते. **The ledger:** eight new —
+> "future participle" is करिष्यन्, not शप् + य; 8.2.30 acts before a jhal as well as at a pada's end, and वाच् + सु is वाक्षु; 8.2.39 is झलां जशोऽन्ते. **The ledger:** eight new —
 > 573; cells drilled: 18; tools added: 7; toolbox: 96.
 
 Spaced review (distributed practice helps retention [REF:cepeda2006]):
@@ -1418,6 +1418,9 @@ the GRETIL e-text, IAST as the e-text has it, every correction listed and none o
   *gato devadattena grāman,* is deleted: a garbled doublet of the *gato devadattena grāmaḥ* that follows
   it on the same line — with the doer in the instrumental, the -त agrees with the nominative *grāmaḥ*.
   "The kta after roots meaning motion, roots with no object, and śliṣ and the rest is for the doer."
+  The words the first "…" cuts read the rule's च: the -त of these roots keeps the passive and the
+  impersonal uses it had before, as *gato devadattena grāmaḥ* and *gataṃ devadattena* show — the card's
+  "as well" (those words read in ashtadhyayi.com's text of the Kāśikā, the second witness).
 - **7.2.82** (lines 71174–71176): *āne parato 'ṅgasyātaḥ mugāgamo bhavati / pacamānaḥ / yajamānaḥ* —
   no correction.
 - **3.3.14** (lines 20599–20606): *lṛṭaḥ sthāne satsañjñau śatṛśānacau vā bhavataḥ …
@@ -1469,7 +1472,7 @@ are never asked. No derivation or rule item requires a step a K rule makes. This
 policy, settled by the editor.
 
 **Payoff (said in class, one line each):** कृत [v1.c02.l03] and गत [v1.c03.l01] are now made, and मृत [v1.c02.l03] is explained — no guṇa before the k-marked क्त; its verb is not on the kṛt card, so the form is read, not made; मया
-कृतम् [R2, v3.c02.l05] is built; तेन उक्तम्, the Hitopadeśa's *tathā coktam*, is उक्तम्; मुक्तः [v2.c06.l02]
+कृतम् [R2, v3.c02.l05] is built, and तेन उक्तम् with it; the उक्तम् of उक्तं च, the Pañcatantra's verse-introducer, is the same word, whose formation v3.c02.l05 promised to this chapter; मुक्तः [v2.c06.l02]
 is मुच् + क्त with 1.1.5 and 8.2.30 — the learner's tools alone; बद्धः [v2.c06.l02] and युक्तः need
 Teacher-Notes rules (6.4.24 with the card's 8.2.40 and 8.4.53; 8.4.55), as c03.l03 promised for युक्तः;
 the -त of v3.c06.l04's निपातितः is this lesson's क्त on a causative stem (the causative: c05); चरन्,

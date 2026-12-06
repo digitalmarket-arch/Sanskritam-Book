@@ -11,7 +11,7 @@ Rows are not strictly sorted (later additions were appended); search by IAST or 
 |---|---|---|---|---|
 | अक्षर | akṣara | syllable block — the script's writing unit | अक्षर | v1.c01.l04 |
 | अभिवादन | abhivādana | greeting, respectful salutation | अभिवादन | v2.c01.l01 |
-| अव्यय | avyaya | indeclinable — a word that never changes shape; named by 1.1.37, with the correlative grid and the particles: v3.c05.l03; words in -त्वा by 1.1.40 and in -तुम् by 1.1.39: v4.c04.l02 | अव्यय | v2.c02.l04 |
+| अव्यय | avyaya | indeclinable — a word that never changes shape; named by 1.1.37, with the correlative grid and the particles: v3.c05.l03; words in -त्वा and -य by 1.1.40 and in -तुम् by 1.1.39: v4.c04.l02 | अव्यय | v2.c02.l04 |
 | अनुच्छेद | anuccheda | passage, paragraph (standard modern term) | अनुच्छेद | v1.c06.l03 |
 | अनुस्वार | anusvāra | the nasal sign ं; for a word-final म् before a consonant, 8.3.23: v3.c04.l03; the class nasal optional before a stop | अनुस्वार | v1.c02.l06 |
 | अन्तर्निहित स्वर | antarnihita svara | inherent vowel — the अ carried by every unmarked consonant letter | अन्तर्निहित स्वर — भीतर बैठा हुआ स्वर | v1.c01.l03 |
@@ -129,7 +129,7 @@ Rows are not strictly sorted (later additions were appended); search by IAST or 
 | द्विगु | dvigu | a numeral first, a kind of tatpuruṣa, recognised but not scored in Volume 3: सप्ताहः | द्विगु | v3.c05.l04 |
 | बहुव्रीहि | bahuvrīhi | a compound that describes someone else, who has what it names (2.2.24): नीलकण्ठः = नीलः कण्ठः यस्य सः | बहुव्रीहि | v3.c05.l04 |
 | अव्ययीभाव | avyayībhāva | an indeclinable first, the whole indeclinable; recognised but not scored in Volume 3: यथाशक्ति | अव्ययीभाव | v3.c05.l04 |
-| उपपद | upapada | (label) the word in the locative of a kṛt rule (3.1.92), which compounds with the kṛt-final word (2.2.19): the जल of जलज; its kind taught v4.c04.l04 (2.2.19, 3.2.97): जलजम्, पङ्कजम्; खगः, पादपः read | उपपद | v3.c05.l04 |
+| उपपद | upapada | (label) the word in the locative of a kṛt rule, so named by a rule in Teacher Notes (v4.c04.l04), which compounds with the kṛt-final word (2.2.19): the जल of जलज; its kind taught v4.c04.l04 (2.2.19, 3.2.97): जलजम्, पङ्कजम्; खगः, पादपः read | उपपद | v3.c05.l04 |
 | प्रादि | prādi | (label) प्र and the rest as the first member, taught v4.c04.l04 (2.2.18): सुप्रभातम् | प्रादि | v3.c05.l04 |
 | माहेश्वराणि सूत्राणि | māheśvarāṇi sūtrāṇi | the fourteen sūtras (अइउण् … हल्), handed down at the head of the Aṣṭādhyāyī; the grammar's list of sounds | माहेश्वर सूत्र | v4.c01.l01 |
 | इत् | it | a marker: a sound in a teaching that is not part of the form and is dropped (1.3.3, 1.3.9) | इत् (चिह्न-वर्ण) | v4.c01.l01 |
@@ -173,8 +173,8 @@ Rows are not strictly sorted (later additions were appended); search by IAST or 
 | वृद्ध | vṛddha | a word whose first vowel is a vṛddhi vowel (1.1.73): पाणिनि; as a word, वृद्धः "old", a ledger headword of v4.c04.l01 | वृद्ध | v4.c04.l03 |
 | मतुप् | matup | the taddhita -मत्/-वत्, "who has it" (5.2.94, 8.2.9) | मतुप् | v4.c04.l03 |
 | टि | ṭi | the last vowel with what follows it (1.1.64): the अन् of जन् | टि | v4.c04.l04 |
-| समासान्त | samāsānta | an affix at a compound's end: टच् after -राजन्, by 5.4.91 | समासान्त प्रत्यय | v4.c04.l04 |
-| गति | gati | a prefix or particle joined to a verb (1.4.60–61), which compounds with a kṛt form of it (2.2.18): ऊरीकृत्य [◐] | गति | v4.c04.l04 |
+| समासान्त | samāsānta | an affix at a compound's end: टच् after -राजन् and -सखि, by 5.4.91: कपोतराजः, राजसखः | समासान्त प्रत्यय | v4.c04.l04 |
+| गति | gati | a prefix or particle joined to a verb, so named by rules in Teacher Notes (v4.c04.l04), which compounds with a kṛt form of it (2.2.18): ऊरीकृत्य [◐] | गति | v4.c04.l04 |
 
 ## Course meta-vocabulary
 

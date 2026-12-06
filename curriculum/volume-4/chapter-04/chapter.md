@@ -33,12 +33,13 @@ a final -अ or -इ dropped where the base is bha (6.4.148) — so एकता
 पक्षी and पाणिनीयम्, the volume's own name, lose the base's last vowel, and लौकिक loses it and takes vṛddhi. The fourth lesson shows the compound as a derivation: two
 padas, one nominal base, the inner endings deleted (2.1.3–4, 1.2.46, 2.4.71), the first member still a
 pada (राजपुरुषः); the upapada जलज, owned since Volume 1 (3.2.97, 6.4.143, 2.2.19); the samāsānta of
-कपोतराजः and महाराजः [5.4.91, 6.3.46]; the kinds as Pāṇini files them; and one card on compound accent,
+कपोतराजः, महाराजः and राजसखः [5.4.91, 6.3.46]; the kinds as Pāṇini files them; and one card on compound accent,
 where the Mahābhāṣya's इन्द्रशत्रुः stands beside Whitney and the 1.x book's two identical glosses are
 corrected. The fifth lesson is the Chapter 4 exam. The Hitopadeśa's story of the old tiger and the
 traveller is read in the first two lessons and its next part, the trap sprung, unseen, in the exam; the serial "the monkey
 and the crocodile, continued" takes the two friends out to sea. Every quoted sūtra is printed as the
-data file gives it; every commentary line is "text of the GRETIL e-text".
+data file gives it; every commentary line is "text of the GRETIL e-text", but for the few readings that Teacher
+Notes of lessons 2 and 5 take from ashtadhyayi.com's text of the commentaries, each marked where it stands.
 
 ## Goals
 
@@ -54,7 +55,7 @@ data file gives it; every commentary line is "text of the GRETIL e-text".
 - Derive, according to Pāṇini, in table form, the chapter's participles, absolutives, taddhitas and
   compounds
 - The 1.x errors corrected in the open (IR-024, the "future participle"; IR-017's second half, 8.2.39
-  and 8.4.53; IR-026, the इन्द्रशत्रु glosses; the gloss of 7.1.37 and the use of 3.3.10); TRADITION and
+  and 8.4.53; p. 96's line on 8.2.30; IR-026, the इन्द्रशत्रु glosses; the gloss of 7.1.37 and the use of 3.3.10); TRADITION and
   FACT side by side on the participle's two frames and on compound accent
 - Read a Hitopadeśa story in two parts, the second unseen, printed joined with marginal glosses
 
@@ -108,8 +109,9 @@ All `planned:`; each lesson's §23–§26 carry the prompts.
 - **l04:** "the compound's steps": two padas with their endings, a bracket closing round them, the inner
   ending struck out, the न् of राजन् fading; a small ड beside जन् taking its अन्; the derivations and the
   verse the Mahābhāṣya quotes, read aloud (audio); the conversation audio; the compounds worksheet.
-- **l05:** the chapter on one page (three panels); the exam booklet, with the toolbox card of 131 on a
-  separate sheet; the chapter quiz and key.
+- **l05:** the chapter on one page (three panels); the exam booklet, its tasks A and B on a leaf collected
+  when task C begins, and a separate sheet with task C's three items above the toolbox card of 131; the
+  chapter quiz and key.
 
 ## Assessment
 
@@ -117,8 +119,8 @@ Lesson 5 is the Chapter 4 exam: one closed-book sitting of 45 minutes, 2 of them
 Station 0 (about 10 minutes: six compounds made and named, and पाणिनीयम् derived) runs before it and
 outside it, so the room time is about 55 minutes. A separate sheet prints task C's three items and the toolbox card (131 sūtras
 in number order, each with its text and the English line its lesson printed, no bracket line); it is
-handed out when task C begins, when the leaf of tasks A and B is collected, and taken back when task C
-ends. **A** — participles: the -त, the -तवत् and the
+handed out when task C begins, when the leaf of tasks A and B — the only leaf in hand until then — is
+collected and the rest of the booklet is handed out, and taken back when task C ends. **A** — participles: the -त, the -तवत् and the
 present participle of ten owned verbs (6 min; 30 marks, pass 22). **B** — six pairs of sentences
 joined with an absolutive, four -तुम् forms and four agent nouns (in -तृ; 7 min; 20, pass 15). **C** —
 three derivations, one each from lessons 2–4 (आगत्य, or गत्वा in its place; लौकिकम्; जलजम्), with the card
