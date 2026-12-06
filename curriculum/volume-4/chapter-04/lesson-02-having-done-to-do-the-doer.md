@@ -22,8 +22,8 @@ objectives:
     hi: "जिस क्रिया के लिए कोई दूसरी क्रिया की जाती है, उसका -तुम् रूप बनाएँ, और इच्छति तथा शक्नोति के साथ भी।"
   - en: "Derive, according to Pāṇini, आगत्य with the teacher and गत्वा and गन्तुम् by yourself, and say what the क् of क्त्वा does that तुमुन् and तृच् lack."
     hi: "पाणिनि के अनुसार शिक्षक के साथ आगत्य की, और स्वयं गत्वा और गन्तुम् की व्युत्पत्ति करें; और बताएँ कि क्त्वा का क् क्या करता है जो तुमुन् और तृच् में नहीं होता।"
-  - en: "Form the agent noun in -तृ of six card verbs, in the cells of दाता."
-    hi: "कार्ड की छह क्रियाओं से -तृ वाला कर्ता-शब्द बनाएँ, दाता के रूपों की तरह।"
+  - en: "Form the agent noun in -तृ of four card verbs, in the cells of दाता."
+    hi: "कार्ड की चार क्रियाओं से -तृ वाला कर्ता-शब्द बनाएँ, दाता के रूपों की तरह।"
 new_letters: []
 new_matras: []
 vocabulary_count: 7
@@ -69,7 +69,7 @@ of क्त्वा — and what happens where an affix has no क्.
 | 1 | Join two actions of one doer with -त्वा, or -य after a prefix, and test whether a pair has one doer. | एक ही कर्ता की दो क्रियाओं को -त्वा से, या उपसर्ग के बाद -य से, जोड़ें, और जाँचें कि किसी जोड़े का कर्ता एक है या नहीं। |
 | 2 | Form -तुम् for the purpose of another action, and with इच्छति and शक्नोति. | जिस क्रिया के लिए कोई दूसरी क्रिया की जाती है, उसका -तुम् रूप बनाएँ, और इच्छति तथा शक्नोति के साथ भी। |
 | 3 | Derive, according to Pāṇini, आगत्य with the teacher and गत्वा and गन्तुम् by yourself, and say what the क् of क्त्वा does that तुमुन् and तृच् lack. | पाणिनि के अनुसार शिक्षक के साथ आगत्य की, और स्वयं गत्वा और गन्तुम् की व्युत्पत्ति करें; और बताएँ कि क्त्वा का क् क्या करता है जो तुमुन् और तृच् में नहीं होता। |
-| 4 | Form the agent noun in -तृ of six card verbs, in the cells of दाता. | कार्ड की छह क्रियाओं से -तृ वाला कर्ता-शब्द बनाएँ, दाता के रूपों की तरह। |
+| 4 | Form the agent noun in -तृ of four card verbs, in the cells of दाता. | कार्ड की चार क्रियाओं से -तृ वाला कर्ता-शब्द बनाएँ, दाता के रूपों की तरह। |
 
 Objective 1 is built in §6, §8 Steps 1–3 and §15, and tested in §18 (exercise 1) and §19 (Q1–Q4);
 objective 2 in §8 Step 4 and §15, tested in §18 (exercise 2) and §19 (Q5, Q8); objective 3 in §8
@@ -167,9 +167,9 @@ excludes.
 > "earlier" — "he walks and talks", two actions at once — it does not apply either. Their Sanskrit
 > stands in Teacher Notes. [REF:ashtadhyayi 3.4.21]; [REF:kashika 3.4.21]
 
-**The 1.x lesson, restored.** The 1.x book taught today's forms in one lesson, "Lesson 11.23 —
-Gerund & Infinitive / क्त्वा-तुमुन्" (p. 106). Its forms of कृ and गम् — कृत्वा, गत्वा, आगत्य,
-उपगम्य, कर्तुम्, गन्तुम् — are cells of today's card, and its gloss of 3.4.21, "For two acts with
+**The 1.x lesson, restored.** The 1.x book taught today's absolutive and infinitive in one lesson, "Lesson 11.23 —
+Gerund & Infinitive / क्त्वा-तुमुन्" (p. 106); it has no agent noun. Six of its forms of कृ and गम् —
+कृत्वा, गत्वा, आगत्य, उपगम्य [◐], कर्तुम्, गन्तुम् — are cells of today's card, and its gloss of 3.4.21, "For two acts with
 the same agent, the earlier one takes ktvā" (p. 106), says what the rule says: it is kept. Two of
 its lines are corrected in the open, each quoted from the page image: its gloss of 7.1.37 in §8
 Step 3, and its use of 3.3.10 in §8 Step 4. Three of its claims, two on p. 106 and one on p. 107,
@@ -255,17 +255,17 @@ seam: खादति and गच्छति stand as they are before them.
 है" में दो कर्ता हैं — मैं और वह; यहाँ -त्वा नहीं लग सकता। आज ऐसी बात दो वाक्यों में कहिए; दो
 कर्ताओं वाली रचना पाँचवें अध्याय में आएगी।
 
-**उपसर्ग के बाद -य।** आगच्छति में आ उपसर्ग है। सूत्र 7.1.37 के अनुसार, जिस समास का पहला पद नञ्
+**उपसर्ग के बाद -य।** आगच्छति में आ उपसर्ग है। सूत्र 7.1.37 के अनुसार, जिस समास का पहला पद कोई अव्यय हो, पर नञ्
 यानी निषेध वाला अ- न हो, उसमें क्त्वा के स्थान पर ल्यप् आता है; ल् और प् इत् हैं, बचता है -य।
-उपसर्ग और धातु मिलकर समास बनाते हैं — यह नियम चौथे पाठ में आएगा। इसलिए गत्वा, पर आगत्य; और
+उपसर्ग भी अव्यय है, और वह कृत् प्रत्यय वाले शब्द के साथ समास बनाता है — यह नियम चौथे पाठ में आएगा। इसलिए गत्वा, पर आगत्य; और
 प्रविश्य, आलोच्य, आकर्ण्य। धातु के अन्त में ह्रस्व स्वर हो, तो -य से पहले त् जुड़ता है — यह तुक्
-आगम है, सूत्र 6.1.71: आ + ग + त् + य = आगत्य। दीर्घ स्वर के बाद यह त् नहीं जुड़ता: प्रदाय। और
+आगम है, सूत्र 6.1.71: आ + ग + त् + य = आगत्य। दीर्घ स्वर के बाद यह त् नहीं जुड़ता: प्रदाय [◐: इसकी क्रिया आपकी सूची में नहीं]। और
 गम् जैसी धातु, जिसके अन्त में म् है, -य से पहले अपना म् रख भी सकती है — सूत्र 6.4.38: आगत्य भी
 ठीक, आगम्य भी।
 
 **तुमुन्: "करने के लिए"।** स स्नातुं गच्छति — "वह नहाने जाता है": जाना नहाने के लिए है। सूत्र
 3.3.10 के अनुसार, जिस धातु की क्रिया किसी दूसरी क्रिया का प्रयोजन हो, उसके बाद तुमुन् प्रत्यय
-आता है; उ और न् इत् हैं, बचता है -तुम्: स्ना से स्नातुम्, गम् से गन्तुम्। इच्छति और शक्नोति के
+आता है; न् इत् है और उ केवल उच्चारण के लिए है, बचता है -तुम्: स्ना से स्नातुम्, गम् से गन्तुम्। इच्छति और शक्नोति के
 साथ भी -तुम् आता है, पर वह दो दूसरे नियमों से आता है, जो शिक्षक-टिप्पणी में हैं: अहं
 गन्तुमिच्छामि — "मैं जाना चाहता हूँ"; स वक्तुं न शक्नोति — "वह बोल नहीं सकता"।
 
@@ -347,7 +347,7 @@ earlier one takes ktvā" (p. 106), says the same, and is kept.
 क्त्वा → -त्वा: its क् is a marker, as the क् of क्त was (1.3.8, 1.3.9 [B]). And it does the same
 work as the क् of क्त: before a k-marked affix the root takes the shape it takes before -त. Whitney
 says the same of the language: with regard to the auxiliary vowel *i*, "as well as to the form of
-the root before it, the formation nearly agrees with that of the participle in *ta*"
+the root before it, the formation nearly agrees with that of the participle in त *ta*"
 [REF:whitney1889 §991]. So: कृत, कृत्वा; गत, गत्वा; उक्त, उक्त्वा; दृष्ट, दृष्ट्वा; श्रुत, श्रुत्वा;
 दत्त, दत्त्वा — of दा "only *dattvā́*", Whitney adds (§991). गम्, कृ and वच् take no इट् here, as
 before क्त: a labelled step, whose rule is in Teacher Notes.
@@ -371,20 +371,24 @@ affixes, whose forms the course does not teach. After an avyaya the case ending 
 
 Bracket line: [carried (data file): अन्यतरस्याम्, 7.1.35 (the file carries it; this rule does not use it)] [headings (data file): अङ्गस्य, 6.4.1]
 
-English: "In a compound whose first member is not नञ्, क्त्वा is replaced by ल्यप्."
+English: "In a compound whose first member is an avyaya other than नञ्, क्त्वा is replaced by ल्यप्."
 [REF:ashtadhyayi 7.1.37]; [REF:kashika 7.1.37]
 
 The ल् and the प् of ल्यप् are markers (1.3.8, 1.3.3, 1.3.9 [B]): what remains is -य. नञ् is the
 negative particle अ- "not". The Kāśikā's pairs make the two conditions plain: कृत्वा [no compound]
 against प्रकृत्य [प्र + कृ, a compound]; अकृत्वा "without doing" [a compound, but its first member is
-नञ्] against प्रकृत्य. Why is आ + गम्-क्त्वा a compound at all? A prefix compounds with a kṛt-final
+नञ्] against प्रकृत्य. And the Kāśikā reads अनञ् as other than नञ् but like it — an avyaya other than
+नञ्, so that a compound headed by a word that is not an avyaya keeps -त्वा [its परमकृत्वा, ○]. A prefix
+is such an avyaya — a particle, by a rule in Teacher Notes, and particles are avyaya by v3.c05.l03's
+1.1.37. Why is आ + गम्-क्त्वा a compound at all? A prefix compounds with a kṛt-final
 word: 2.2.18, lesson 4's rule — in today's derivation, one marked line.
 
 > **The 1.x gloss, corrected in the open.** The 1.x book printed: 'Sutra: समासेऽनञ्पूर्वे क्त्वो
 > ल्यप् (7.1.37) → "After a prefix (other than नञ्), क्त्वा becomes ल्यप् → -य"' (p. 106). The sūtra
-> does not say "after a prefix": it says "in a compound whose first member is not नञ्". नञ् is not
-> a prefix but the negative अ-, and the compound it heads keeps -त्वा, as the Kāśikā's अकृत्वा
-> shows. A prefix brings -य only because a prefix and a root make a compound, by 2.2.18 (lesson 4).
+> does not say "after a prefix": it says "in a compound whose first member is not नञ्", which the
+> Kāśikā reads as an avyaya other than नञ्. नञ् is not a prefix but the negative अ-, and the compound
+> it heads keeps -त्वा, as the Kāśikā's अकृत्वा shows. A prefix brings -य because it is such an
+> avyaya and compounds with the kṛt-final word, by 2.2.18 (lesson 4).
 
 **4. The nasal, either way — D, 6.4.38 वा ल्यपि** (vā lyapi).
 
@@ -406,10 +410,11 @@ Bracket line: [carried (data file): —] [headings (data file): —]
 English: "After a short vowel, before a p-marked kṛt, the augment तुक्." [REF:ashtadhyayi 6.1.71];
 [REF:kashika 6.1.71]
 
-तुक् is त् with two markers, उ and क्; being k-marked, it goes at the end of what it is added to
+तुक् is त् with one marker, क्; its उ is there only to say the name, as the अ of ह and the rest is in
+the fourteen sūtras (c01.l01). Being k-marked, it goes at the end of what it is added to
 (1.1.46 [D, owned: c02.l02]). ल्यप् is p-marked; and it counts as a kṛt, as the क्त्वा it stands for
 did — a labelled step, whose rule is read in c06.l03. So, after a root that ends in a short vowel,
--त्य: आगत्य [ग, once its nasal is gone], उपकृत्य [कृ]. Not after a long vowel: प्रदाय [दा]; nor after a
+-त्य: आगत्य [ग, once its nasal is gone], उपकृत्य [कृ; ◐]. Not after a long vowel: प्रदाय [दा; ◐]; nor after a
 consonant: आगम्य, प्रविश्य.
 
 **With the teacher.** §13, derivation (a), takes आ + गम् + क्त्वा to आगत्य and to आगम्य, the two
@@ -427,7 +432,8 @@ routes side by side. Work down it one line at a time.
 - **Step 4.** On the first route ग ends in a short vowel, and ल्यप् is p-marked and counts as a kṛt:
   6.1.71 adds तुक्, and 1.1.46 sets the k-marked augment at the end of ग — ग + त्. On the second
   route गम् ends in म्, not a short vowel: no तुक्.
-- **Step 5.** The word is an avyaya (1.1.40): the ending after it is deleted (2.4.82).
+- **Step 5.** The word is a nominal base — lesson 4's rule, one marked line — so a case ending follows
+  it; it is an avyaya (1.1.40), and that ending is deleted (2.4.82).
 - **Step 6.** आगत्य, or आगम्य. Either is right, and every key accepts both.
 
 ### Step 4 — -तुम्, the infinitive
@@ -441,8 +447,9 @@ English: "After a root that names the purpose of another action, तुमुन
 [REF:ashtadhyayi 3.3.10]; [REF:kashika 3.3.10]
 
 स स्नातुं गच्छति (sa snātuṃ gacchati) "he goes to bathe": the going is for the bathing, so the root
-of the bathing, स्ना, takes तुमुन्. Its markers are the nasal उ and the final न्, by 1.3.2, 1.3.3 and
-1.3.9 [B]: what remains is -तुम्. The heading भविष्यति "in the future" gives the purpose its time, as the
+of the bathing, स्ना, takes तुमुन्. Its final न् is a marker, by 1.3.3 and
+1.3.9 [B]; the उ before it is there only for pronunciation, as the commentary on the Kāśikā says
+(Teacher Notes) — read as a nasal vowel instead, it would go by 1.3.2 [B]: either way what remains is -तुम्. The heading भविष्यति "in the future" gives the purpose its time, as the
 Kāśikā reads it: the bathing is still to come. ण्वुल्, the rule's second affix, is another kṛt,
 not taught in this lesson.
 
@@ -463,7 +470,7 @@ Notes.
 
 Bracket line: [carried (data file): अव्ययम्, 1.1.37] [headings (data file): —]
 
-English: "A kṛt ending in म् or in an एच् vowel is called avyaya." [REF:ashtadhyayi 1.1.39];
+English: "A word ending in a kṛt that ends in म् or in an एच् vowel is called avyaya." [REF:ashtadhyayi 1.1.39];
 [REF:kashika 1.1.39]
 
 -तुम् ends in म्, so a word in -तुम् is an avyaya, and its ending is deleted (2.4.82). The Kāśikā's
@@ -546,7 +553,7 @@ into the result:
 1. "क्त्वा — the क् is a marker; what you hear is त्वा" /t̪ʋɑː/.
 2. "ल्यप् — the ल् and the प् are markers; what you hear is य" /jɐ/.
 3. "Before य, गम् may lose its म्: ग" /gɐ/, "or keep it: गम्" /gɐm/.
-4. "तुक् — the उ and the क् are markers; what you hear is त्" /t̪/.
+4. "तुक् — the क् is a marker, and the उ only says the name; what you hear is त्" /t̪/.
 5. "आगत्य" /ɑːgɐt̪jɐ/, "or आगम्य" /ɑːgɐmjɐ/.
 
 Say the markers' names as names — ककार, लकार — and never put their sounds into the word: there is no
@@ -628,7 +635,7 @@ stay apart until the म्.
 4. **\*आगत्वा.** *Fix:* आगत्य. *Why:* after a prefix — in a compound — the absolutive ends in -य
    (7.1.37).
 5. **\*कृतुम्.** *Fix:* कर्तुम्. *Why:* तुमुन् has no क्: guṇa (7.3.84).
-6. **\*प्रदत्य.** *Fix:* प्रदाय. *Why:* तुक् only after a short vowel (6.1.71).
+6. **\*प्रदत्य.** *Fix:* प्रदाय [◐: a shape of the card; its verb is not on your list]. *Why:* तुक् only after a short vowel (6.1.71).
 
 ## 13. Examples
 
@@ -643,16 +650,17 @@ card. The bracket lines of its new sūtras are in §8 Steps 1–3.
 | Step | String | Sūtra | What happens |
 |---|---|---|---|
 | 0 | आ + गम् + क्त्वा | 3.4.21 समानकर्तृकयोः पूर्वकाले [Q] | the earlier of two actions with one doer: क्त्वा |
-| 1 | आ + गम् + ल्यप् | 7.1.37 समासेऽनञ्पूर्वे क्त्वो ल्यप् [D] · marked: आ + गम् make a compound (l04: 2.2.18) | in a compound whose first member is not नञ्, क्त्वा → ल्यप् |
+| 1 | आ + गम् + ल्यप् | 7.1.37 समासेऽनञ्पूर्वे क्त्वो ल्यप् [D] · marked: आ + गम् make a compound (l04: 2.2.18) | in a compound whose first member is an avyaya other than नञ्, क्त्वा → ल्यप् |
 | 2 | आ + गम् + य | 1.3.8 [B] · 1.3.3 [B] · 1.3.9 [B] | ल् and प् are markers |
 | 3 | आ + ग + य, or आ + गम् + य | 6.4.38 वा ल्यपि [D] | before ल्यप् the nasal loss of 6.4.37 is optional; for a root in म्, either |
-| 4 | आ + ग + त् + य, the first route; आ + गम् + य, the second: no तुक् | 6.1.71 ह्रस्वस्य पिति कृति तुक् [D] · 1.1.46 [D] · labelled: ल्यप् counts as a kṛt, as क्त्वा did (1.1.56, c06.l03) | after a short vowel, before a p-marked kṛt, the augment तुक् at the end of ग; its उ and क् markers; on the second route गम् ends in म्, not a short vowel: no तुक् |
-| 5 | आगत्य + सुँ → आगत्य; आगम्य + सुँ → आगम्य | 1.1.40 [D] · 2.4.82 [D] | an avyaya: the ending after it is deleted |
+| 4 | आ + ग + त् + य, the first route; आ + गम् + य, the second: no तुक् | 6.1.71 ह्रस्वस्य पिति कृति तुक् [D] · 1.1.46 [D] · labelled: ल्यप् counts as a kṛt, as क्त्वा did (1.1.56, c06.l03) | after a short vowel, before a p-marked kṛt, the augment तुक् at the end of ग; its क् a marker, its उ only for pronunciation; on the second route गम् ends in म्, not a short vowel: no तुक् |
+| 5 | आगत्य + सुँ → आगत्य; आगम्य + सुँ → आगम्य | marked: the word is a nominal base (l04: 1.2.46) · 1.1.40 [D] · 2.4.82 [D] | an avyaya: the ending after it is deleted |
 | 6 | **आगत्य** or **आगम्य** | — | joined; the key accepts either route |
 
 Step 4's labelled line names its rule by number only as a pointer: 1.1.56 is read in c06.l03, where
 the Kāśikā's own example is प्रकृत्य; today the step is written "ल्यप् counts as a kṛt". Step 1's
-marked line is lesson 4's: there 2.2.18 becomes a tool.
+marked line is lesson 4's: there 2.2.18 becomes a tool; so is step 5's, the nominal base: there 1.2.46
+becomes one.
 
 ### The Kāśikā's own examples
 
@@ -744,7 +752,8 @@ margin, not yours to build.
 
 | Form (pause) | What it is | Status |
 |---|---|---|
-| ततः · केनचित् · एतत् | owned: ततः since v1.c02.l06, एतत् since Volume 1; केनचित् a cell of कश्चित् [v3.c05.l02] | taught |
+| ततः · एतत् | owned: ततः since v1.c02.l06, एतत् since Volume 1 | taught |
+| केनचित् | a cell of कश्चित् [v3.c05.l02], read there and never asked [◐] | listed |
 | पान्थेन · भाग्येन | the instrumental of lesson 1's पान्थः and भाग्यम् | taught |
 | आलोचितम् | the -त of today's आलोचयति, on the kṛt card | taught (today) |
 | सम्भवति | सम् + भवति, read with the upasarga card of v3.c05.l03 | listed |
@@ -767,8 +776,8 @@ Cells drilled: 19 (Ex 1: कृत्वा, आकर्ण्य, प्रव
 Tools added: 9 (3.4.21; 7.1.37, 6.1.71, 3.3.10, 6.4.38, 1.1.40, 1.1.39, 8.3.24, 8.4.58); toolbox 105.
 
 ✓ covers only the cells this lesson's tables print and the cells owned since Volume 3: the -त्वा,
--य, -तुम् and -तृ forms of §15 (2); the -तृ nouns in the cells T5 makes ✓ for दाता; स्नाति, आकर्णयति
-and आलोचयति in laṭ P, शक्नोति in laṭ P singular.
+-य, -तुम् and -तृ forms of §15 (2), except its four ◐ -य shapes of verbs not on your list; the -तृ nouns in the cells T5 makes ✓ for दाता; स्नाति, आकर्णयति
+and आलोचयति in laṭ P, शक्नोति in laṭ P singular and its 3rd plural शक्नुवन्ति.
 
 Seven headword rows, all ledger-new, all drilled (vocabulary_count 7). Each was checked against the
 word list of Volumes 1–3, Chapters 1–3 of this volume and lesson 1 of this chapter: none is owned.
@@ -779,28 +788,30 @@ track).
 | देवनागरी | IAST | IPA | English | हिन्दी | Notes |
 |---|---|---|---|---|---|
 | स्नाति | snāti | /sn̪ɑːt̪i/ | bathes | नहाता है | ledger-new — verb, class 2, P.; ✓ laṭ P, singular and plural, and the kṛt forms the card prints: स्नात, स्नात्वा, स्नातुम् — Apte s.v. snā "2 P. (snāti, snāta) 1 To bathe, perform ablution"; MW s.v. 1. snā "cl. 2. P. … snā́ti", with "inf. snātum" and "ind.p. snātvā́" |
-| शक्नोति | śaknoti | /ɕɐkn̪oːt̪i/ | is able, can | सकता है | ledger-new — verb, class 5, P.; ✓ laṭ P singular — शक्नोमि, शक्नोषि, शक्नोति — with -तुम्; its plural ◐ [शक्नुवन्ति: the -उव्-, Teacher Notes] — Apte s.v. śak "5 P. (śaknoti, śakta) 1 To be able, … (usually with an inf. and translateable by ‘can’)"; MW s.v. śak "cl. 5. P. … to be strong or powerful, be able to or capable of" |
+| शक्नोति | śaknoti | /ɕɐkn̪oːt̪i/ | is able, can | सकता है | ledger-new — verb, class 5, P.; ✓ laṭ P singular — शक्नोमि, शक्नोषि, शक्नोति — and the 3rd plural शक्नुवन्ति [its -उव्-, as in c03.l03's आप्नुवन्ति: Teacher Notes], with -तुम्; its dual and its 1st and 2nd plural ◐ — Apte s.v. śak "5 P. (śaknoti, śakta) 1 To be able, … (usually with an inf. and translateable by ‘can’)"; MW s.v. śak "cl. 5. P. … to be strong or powerful, be able to or capable of" |
 | आकर्णयति | ākarṇayati | /ɑːkɐɾɳɐjɐt̪i/ | listens, hears | सुनता है, कान देता है | ledger-new — verb, a denominative of कर्णः [stem आकर्णय-], lexicalised (rule 17); ✓ laṭ P; the absolutive आकर्ण्य — Apte s.v. ākarṇ "10 P. (properly a Den. form) To hear, give ear to, listen"; MW "Nom. P. … (ind.p. ā-karṇya) to give ear to, listen to, hear" |
 | लोभः | lobhaḥ | /loːbʱɐh/ | greed | लोभ, लालच | ledger-new — m., a-stem — Apte s.v. lobhaḥ "1 Covetousness, avarice, greed, cupidity … 2 Desire for, longing after … kaṅkaṇasya tu lobhena H. 1. 5"; MW "covetousness, cupidity, avarice" |
-| पङ्कः | paṅkaḥ | /pɐŋkɐh/ | mud, mire | कीचड़ | ledger-new — m. [MW m. n.], a-stem — MW "m. n. mud, mire"; Apte s.v. paṅkaḥ, -kaṃ "1 Mud, clay, mire" |
+| पङ्कः | paṅkaḥ | /pɐŋkɐh/ | mud, mire | कीचड़ | ledger-new — m. [MW m. n.], a-stem — MW "m. n. … mud, mire"; Apte s.v. paṅkaḥ, -kaṃ "1 Mud, clay, mire" |
 | आलोचयति | ālocayati | /ɑːloːt͡ɕɐjɐt̪i/ | considers, reflects | विचार करता है | ledger-new — verb, आ + लोच्, stem आलोचय- [class 10]; a prefixed lemma (rule 9); ✓ laṭ P; आलोच्य, आलोचित on the card — Apte s.v. āloc "1 Ā., 10 U. 1 To see, perceive. 2 To consider, reflect, think"; MW "Caus. P. Ā. -locayati … to consider, reflect, MBh.; … Hit." |
 | पश्चात् | paścāt | /pɐɕt͡ɕɑːt̪/ | afterwards; after, behind [+ gen. or abl.] | बाद में, पीछे | ledger-new — indeclinable — MW "afterwards … (pleonast. after tatas or an ind.p.) … (as a prep. with abl. or gen.) after, behind"; Apte "ind. (Used by itself or with gen. or abl.)" |
 
 Four notes. **स्नाति** is class 2, like याति: no sign, the endings straight on the root — स्नाति,
 स्नान्ति. Its -तृ is not on the card: no form of it was found in the opened dictionaries. **शक्नोति**
-is class 5, like आप्नोति, and you produce its singular only; its plural, शक्नुवन्ति, keeps the उ of its
-sign as उव् after the conjunct क्न्, by a rule in Teacher Notes, as c03.l03's आप्नुवन्ति does, and
-stays ◐. **आकर्णयति** is
+is class 5, like आप्नोति, and you produce its singular and its 3rd plural, शक्नुवन्ति, which keeps the उ of its
+sign as उव् after the conjunct क्न्, by a rule in Teacher Notes, as c03.l03's आप्नुवन्ति does — a cell
+of this table, ✓ as आप्नुवन्ति is. **आकर्णयति** is
 made from कर्णः "ear", yours since v3.c02.l01, with आ: its sense, "listens", is its own (rule 17),
 and its absolutive आकर्ण्य opens today's serial. **आलोचयति** is आ + लोच्, a class-10 stem, counted as
 its own lemma (rule 9); its -त, आलोचित, is the word of today's reading.
 
 Ledger arithmetic: none of the seven owned before; आकर्णयति counts once, as a lexicalised
 denominative (rule 17); every -त्वा, -य, -तुम् and -तृ form of an owned verb counts 0 (rule 18) —
-the -य forms with a prefix, उपकृत्य and प्रदाय among them, belong to their verbs; कर्ता and दाता,
+the -य forms of verbs on your list (आगत्य, आगम्य, प्रविश्य, आलोच्य, आकर्ण्य) belong to their verbs;
+उपकृत्य, प्रदाय, उपगम्य and उपगत्य, whose verbs are not on your list, are ◐ shapes of the card and
+count 0 (rules 5 and 13); कर्ता and दाता,
 counted in v3.c02.l04, stay counted.
 
-Review words in sentence dress, no rows: सः [स, तेन], गृहम् [गृहे], गच्छति [आगच्छ, गमिष्यामि],
+Review words in sentence dress, no rows: सः [स, तेन], गृहम्, गच्छति [आगच्छ, गमिष्यामि],
 आगच्छति, खादति, पूर्वः [पूर्वम्], च, भोजन [भोजनम्], मूषकः, जालम्, कृन्तति, जल [जले, जलम्], वदति,
 न, तत्, वचनम्, प्रविशति, निर्गच्छति, करोति [करिष्यसि], किम् [किमपि], इच्छति, इति, श्वः, अहम् [मम,
 तव, त्वम्, त्वया], नगरम्, मित्रम् [मित्र], पश्यति [द्रक्ष्यामि, पश्यसि], सह, आपणः, मार्गः, जानाति,
@@ -813,7 +824,7 @@ Labels, never vocabulary rows (rules 16, 20, 21): the affix names क्त्�
 ण्वुल्, तोसुन्, कसुन्, क्त, सुँ; नञ्; the pratyāhāras झल्, यय्, एच्; the roots गम्, कृ, वच्, दृश्, श्रु,
 दा, स्ना, विश्, ग्रह्, लोच्; every sūtra-internal or commentary form (समानकर्तृकयोः, पूर्वकाले,
 समासे …; the Kāśikā's प्रकृत्य, अकृत्वा). Display: पृष्ठम् "back" and आरुह्य "having climbed" [glossed
-in §17]; लोभाकृष्टेन [glossed in §13]; मय्यागते [preview: c05.l04, §12]; the 1.x book's quoted lines.
+in §17]; the card's ◐ shapes उपकृत्य, प्रदाय, उपगम्य, उपगत्य [glossed in §15 (3)]; लोभाकृष्टेन [glossed in §13]; मय्यागते [preview: c05.l04, §12]; the 1.x book's quoted lines.
 
 ## 15. Grammar
 
@@ -833,6 +844,11 @@ the -तुम् has none, and neither has the -तृ.
 | (3) brings samprasāraṇa | 6.1.15 [D] | उक्त · उक्त्वा | वक्तुम् · वक्ता |
 | — | [दृश्: an augment, only without क् — Teacher Notes] | दृष्ट · दृष्ट्वा | द्रष्टुम् · द्रष्टा |
 
+> **[FACT · तथ्यम्]** Whitney states the pattern of these pairs as a fact of the language, with one of
+> them as his example: the infinitive "naturally has, as a rule, the stronger or fuller root-form where
+> a weaker or contracted form is taken by the participle (and gerund in *tvā́*): e. g. *váktu* against
+> *uktá* (and *uktvā́*)". [REF:whitney1889 §968]
+
 ### (2) The kṛt card, complete
 
 Lesson 1 printed columns 1–4; today adds columns 5–8 and the rows of today's verbs, and the card is
@@ -841,14 +857,14 @@ Monier-Williams or an e-text the course has opened. Its sources are in Teacher N
 
 | Verb [owned] | -त [क्त] | -तवत् m. sg. | present participle m. sg. [✓ cells] | -त्वा | -य [with a prefix] | -तुम् | -तृ, nom. sg. |
 |---|---|---|---|---|---|---|---|
-| करोति [कृ] | कृत | कृतवान् | कुर्वन् · कुर्वाणः | कृत्वा | उपकृत्य [Panc 1.366] | कर्तुम् | कर्ता [owned] |
-| गच्छति [गम्] | गत | गतवान् | गच्छन् | गत्वा | आगत्य / आगम्य; उपगम्य / उपगत्य | गन्तुम् | गन्ता |
+| करोति [कृ] | कृत | कृतवान् | कुर्वन् · कुर्वाणः | कृत्वा | उपकृत्य [◐; Panc 1.366] | कर्तुम् | कर्ता [owned] |
+| गच्छति [गम्] | गत | गतवान् | गच्छन् | गत्वा | आगत्य / आगम्य; उपगम्य / उपगत्य [the second pair ◐] | गन्तुम् | गन्ता |
 | ब्रवीति [वच्] | उक्त | उक्तवान् | — | उक्त्वा | — | वक्तुम् | वक्ता |
 | पठति [पठ्] | पठित | पठितवान् | पठन् | — | — | — | — |
 | पश्यति [दृश्] | दृष्ट | दृष्टवान् | पश्यन् | दृष्ट्वा | — | द्रष्टुम् | द्रष्टा |
 | तिष्ठति [स्था] | स्थित | स्थितवान् | तिष्ठन् | — | — | — | — |
 | लभते [लभ्] | लब्ध | लब्धवान् | लभमानः | — | — | — | — |
-| ददाति [दा] | दत्त | दत्तवान् | ददत् [◐; Whitney §444] | दत्त्वा | प्रदाय | दातुम् | दाता [owned] |
+| ददाति [दा] | दत्त | दत्तवान् | ददत् [◐; Whitney §444] | दत्त्वा | प्रदाय [◐] | दातुम् | दाता [owned] |
 | शृणोति [श्रु] | श्रुत | श्रुतवान् | शृण्वन् | श्रुत्वा | — | श्रोतुम् | श्रोता |
 | जयति [जि] | जित | जितवान् | जयन् | — | — | जेतुम् | — |
 | त्यजति [त्यज्] | त्यक्त | त्यक्तवान् | त्यजन् | — | — | — | — |
@@ -882,7 +898,9 @@ Monier-Williams or an e-text the course has opened. Its sources are in Teacher N
 The status of the card, in the ledgers' words. ✓: the -त form in every cell and the -तवत्
 nominatives of every verb in columns 2–3; the present participle's masculine nominative singular and
 plural and locative singular, -अत्, and every cell of -मान/-आन, of every verb in column 4 except
-ददत्, which is ◐; the -त्वा, -य, -तुम् and -तृ forms of columns 5–8, the -तृ in T5's ✓ cells. ◐: ददत्;
+ददत्, which is ◐; the -त्वा, -य, -तुम् and -तृ forms of columns 5–8, the -तृ in T5's ✓ cells, except the four -य
+shapes of verbs not on your list. ◐: ददत्; उपकृत्य, प्रदाय, उपगम्य and उपगत्य, printed for their shapes,
+glossed in (3), and never asked, scored or offered as an option;
 every other cell of -अत् and -वत् [c05.l03]; the future participle and the perfect participle, on
 lesson 1's inventory card only.
 
@@ -894,8 +912,10 @@ lesson 1's inventory card only.
 - **A short root vowel before -य → -त्य:** आगत्य, उपगत्य, उपकृत्य.
 - **The negative अ- is no prefix:** अकृत्वा keeps -त्वा [the Kāśikā's counter-example; ○].
 
-उपकृत्य is उप + कृ "help" [Monier-Williams s.v. upa-kṛ], from a Pañcatantra verse [Panc 1.366];
-प्रदाय is प्र + दा "give". Neither verb is on your list: they stand on the card for their shapes.
+उपकृत्य is उप + कृ "help" [Monier-Williams s.v. upa-kṛ], from a Pañcatantra verse [Panc 1.366]:
+"having helped"; प्रदाय is प्र + दा "give": "having given"; उपगम्य or उपगत्य is उप + गम् "approach"
+[Monier-Williams s.v. upa-gam]: "having approached". None of these verbs is on your list: the four
+forms stand on the card for their shapes, ◐ — read, never asked, scored or offered as an option.
 
 ### (4) The same-doer test
 
@@ -910,11 +930,11 @@ earlier action. Their Sanskrit is in Teacher Notes.
 
 - **Q — 3.4.21 समानकर्तृकयोः पूर्वकाले** [two actions, one doer: क्त्वा for the earlier]. Assessed by
   gist: "According to Pāṇini, …".
-- **D — 7.1.37 समासेऽनञ्पूर्वे क्त्वो ल्यप्** [in a compound not headed by नञ्, ल्यप् for क्त्वा] · **D —
+- **D — 7.1.37 समासेऽनञ्पूर्वे क्त्वो ल्यप्** [in a compound headed by an avyaya other than नञ्, ल्यप् for क्त्वा] · **D —
   6.1.71 ह्रस्वस्य पिति कृति तुक्** [तुक् after a short vowel, before a p-marked kṛt] · **D — 3.3.10
   तुमुन्ण्वुलौ क्रियायां क्रियार्थायाम्** [तुमुन् after a root that names the purpose of another action] ·
   **D — 6.4.38 वा ल्यपि** [before ल्यप्, the nasal loss optional for a root in म्] · **D — 1.1.40
-  क्त्वातोसुन्कसुनः** [a word in क्त्वा is avyaya] · **D — 1.1.39 कृन्मेजन्तः** [a kṛt ending in म् or an
+  क्त्वातोसुन्कसुनः** [a word in क्त्वा is avyaya] · **D — 1.1.39 कृन्मेजन्तः** [a word in a kṛt ending in म् or an
   एच् vowel is avyaya] · **D — 8.3.24 नश्चापदान्तस्य झलि** [न् or म्, not pada-final, → anusvāra before a
   jhal] · **D — 8.4.58 अनुस्वारस्य ययि परसवर्णः** [anusvāra → the nasal of the next sound's row, before a
   yay]. Never recalled by number; with the card open, "which rule did this?".
@@ -927,10 +947,10 @@ earlier action. Their Sanskrit is in Teacher Notes.
 ### (6) Toolbox card
 
 > **Toolbox after l02 (105 = 96 + 9):** Chapters 1–3's eighty-nine and lesson 1's seven + 3.4.21
-> (क्त्वा for the earlier of two actions with one doer) · 7.1.37 (ल्यप् for क्त्वा in a compound not
-> headed by नञ्) · 6.1.71 (तुक् after a short vowel, before a p-marked kṛt) · 3.3.10 (तुमुन् after a
+> (क्त्वा for the earlier of two actions with one doer) · 7.1.37 (ल्यप् for क्त्वा in a compound
+> headed by an avyaya other than नञ्) · 6.1.71 (तुक् after a short vowel, before a p-marked kṛt) · 3.3.10 (तुमुन् after a
 > root that names the purpose of another action) · 6.4.38 (before ल्यप्, the nasal loss optional for
-> a root in म्) · 1.1.40 (a word in क्त्वा is avyaya) · 1.1.39 (a kṛt ending in म् or an एच् vowel is
+> a root in म्) · 1.1.40 (a word in क्त्वा is avyaya) · 1.1.39 (a word in a kṛt ending in म् or an एच् vowel is
 > avyaya) · 8.3.24 (न्, म् not pada-final → anusvāra before a jhal) · 8.4.58 (anusvāra → the nasal of
 > the next sound's row, before a yay) — forms derived: आगत्य, आगम्य [3.4.21, 7.1.37, 6.4.38, 6.1.71,
 > 1.1.40]; गत्वा [3.4.21, 6.4.37, 1.1.40]; गन्तुम् [3.3.10, 1.1.39, 8.3.24, 8.4.58].
@@ -948,13 +968,14 @@ now be named (Teacher Notes). The 1.x lesson of pp. 106–108 is restored, with 
 
 | Item | Status |
 |---|---|
-| -त्वा and -य/-त्य of the card's verbs | ✓ |
+| -त्वा and -य/-त्य of the card's verbs on your list | ✓ |
+| उपकृत्य, प्रदाय, उपगम्य, उपगत्य: -य shapes of verbs not on your list | ◐ |
 | -तुम्: of purpose (3.3.10), and with इच्छति, शक्नोति | ✓ |
 | -तृ: the card's agent nouns, in T5's ✓ cells | ✓ |
-| today's verbs: स्नाति, आकर्णयति, आलोचयति in laṭ P; शक्नोति in laṭ P singular | ✓ |
+| today's verbs: स्नाति, आकर्णयति, आलोचयति in laṭ P; शक्नोति in laṭ P singular and its 3rd plural शक्नुवन्ति | ✓ |
 | the -अम् absolutive (e.g. the Kāśikā's स्वादुङ्कारम्) | ◐ (Teacher Notes) |
 | the gerundive (कर्तव्यम्, करणीयम्: the Kāśikā's examples under 3.1.93) | ○ (c05.l01) |
-| शक्नोति's plural (शक्नुवन्ति) | ◐ |
+| शक्नोति's dual and its 1st and 2nd plural | ◐ |
 
 Every other line stands as at v4.c04.l01; its -त and -तवत् lines now reach the card's new rows,
 स्नात and आलोचित among them.
@@ -1189,7 +1210,7 @@ peeking mid-quiz.
    is the -तुम्, "to speak".)
 8. (b) — स्नातुम्, the -तुम् with शक्नोति, FACT. ((a) स्नात्वा is "having bathed"; (c) स्नातः is the -त,
    "bathed".)
-9. (c) — 1.1.40 names a word in क्त्वा avyaya, and 1.1.39 a kṛt ending in म्; after an avyaya the
+9. (c) — 1.1.40 names a word in क्त्वा avyaya, and 1.1.39 a word in a kṛt ending in म्; after an avyaya the
    ending is deleted (2.4.82) — §8 Steps 2 and 4, TRADITION. ((a): they are kṛt forms; no tiṅ ending
    stands on them; (b): a word in -त्वा is no compound, and a word in -तुम् neither.)
 10. (a) — FACT, the reading of §13: लोभाकृष्टेन केनचित्पान्थेन आलोचितम्. ((b) the tiger spoke in
@@ -1245,15 +1266,15 @@ The pause forms are the item lines with the form put in. A slip sends you to §8
 | 1 | गम् + त्वा | 1.3.8 [B] · 1.3.9 [B] | क् a marker |
 | 2 | गम् + त्वा — no इट् | labelled (Teacher Notes), as for गत | |
 | 3 | ग + त्वा | 6.4.37 [D] | the nasal drops before a k-marked affix beginning with a jhal |
-| 4 | गत्वा + सुँ → गत्वा | 1.1.40 [D] · 2.4.82 [D] | an avyaya; its ending is deleted |
+| 4 | गत्वा + सुँ → गत्वा | marked (l04: 1.2.46) · 1.1.40 [D] · 2.4.82 [D] | an avyaya; its ending is deleted |
 | 5 | **गत्वा** | — | joined |
 
 | Step | String | Sūtra | What happens |
 |---|---|---|---|
 | 0 | गम् + तुमुन् | 3.3.10 तुमुन्ण्वुलौ क्रियायां क्रियार्थायाम् [D] | after a root that names the purpose of another action |
-| 1 | गम् + तुम् | 1.3.2 [B] · 1.3.3 [B] · 1.3.9 [B] | the उ [a nasal vowel in the teaching] and न् are markers |
+| 1 | गम् + तुम् | 1.3.3 [B] · 1.3.9 [B] | न् a marker; the उ only for pronunciation [1.3.2 named for it scores too] |
 | 2 | गम्तुम् — no इट्, no nasal loss | labelled: no इट् [Teacher Notes] · 6.4.37 does not apply: तुमुन् has no क् | |
-| 3 | गम्तुम् + सुँ → गम्तुम् | 1.1.39 कृन्मेजन्तः [D] · 2.4.82 [D] | a kṛt ending in म् is an avyaya; its ending is deleted |
+| 3 | गम्तुम् + सुँ → गम्तुम् | marked (l04: 1.2.46) · 1.1.39 कृन्मेजन्तः [D] · 2.4.82 [D] | a word in a kṛt ending in म् is an avyaya; its ending is deleted |
 | 4 | गंतुम् | 8.3.24 नश्चापदान्तस्य झलि [D] | म् not at the end of a pada → anusvāra before a jhal |
 | 5 | गन्तुम् | 8.4.58 अनुस्वारस्य ययि परसवर्णः [D] | the anusvāra → the nasal of the next sound's row: न् before त |
 | 6 | **गन्तुम्** | — | joined |
@@ -1261,14 +1282,16 @@ The pause forms are the item lines with the form put in. A slip sends you to §8
 (3) The क् of क्त्वा blocks guṇa; तुमुन् has none: कर्-. (4) The nasal drops before the k-marked
 क्त्वा; not before तुमुन्. (5) Samprasāraṇa before क्त्वा; none before तुमुन्. (6) No guṇa before
 क्त्वा; guṇa before तृच्, which has no क्: श्रो-. Score (1) /5 and (2) /6: one point per step line,
-the string and the sūtra together — a labelled step scores with its label; the joined last line and
+the string and the sūtra together — a labelled step scores with its label, a marked line with its
+lesson, as in lesson 1; the joined last line and
 the gloss are not scored. Accept the marker step merged with step 0: a merged line scores for each
 step it holds. D-tier rules by number or by gist (the card is open). (3)–(6): one point each, /4. A
 slip sends you to §8 Steps 2, 4 and 5.
 
 4: (1) वक्ता; (2) द्रष्टा; (3) श्रोता; (4) गन्ता; (5) वक्तारः; (6) श्रोतारम् — त्वं श्रोतारं पश्यसि।
 (tvaṃ śrotāraṃ paśyasi.) — pause: त्वम् श्रोतारम् पश्यसि। (tvam śrotāram paśyasi.) Score /6: one
-point per form. A slip sends you to §8 Step 6 and to T5 in v3.c02.l04.
+point per form; in (6) the joined श्रोतारं, before प, scores the same. A slip sends you to §8 Step 6
+and to T5 in v3.c02.l04.
 </details>
 
 ## 20. Revision
@@ -1276,10 +1299,10 @@ point per form. A slip sends you to §8 Step 6 and to T5 in v3.c02.l04.
 पुनरावृत्तिः — one screen to remember.
 
 > **Having done, to do, the doer.** According to Pāṇini, क्त्वा comes after a root when two actions
-> have one doer, for the earlier (3.4.21): **गत्वा, कृत्वा, उक्त्वा, दृष्ट्वा**. In a compound not
-> headed by नञ् — a prefix and the root — क्त्वा → ल्यप्, **-य** [7.1.37]: प्रविश्य, आलोच्य; after a
+> have one doer, for the earlier (3.4.21): **गत्वा, कृत्वा, उक्त्वा, दृष्ट्वा**. In a compound
+> headed by an avyaya other than नञ् — a prefix and a kṛt-final word — क्त्वा → ल्यप्, **-य** [7.1.37]: प्रविश्य, आलोच्य; after a
 > short vowel, the augment तुक्, by 6.1.71: **आगत्य**, and for गम् also आगम्य, by 6.4.38; after a
-> long vowel, none: प्रदाय. **-तुम्** after a root that names the purpose of another action (3.3.10):
+> long vowel, none: प्रदाय [◐]. **-तुम्** after a root that names the purpose of another action (3.3.10):
 > स स्नातुं गच्छति; and with इच्छति, शक्नोति. Both are avyaya (1.1.40, 1.1.39). **The क्:** क्त्वा has
 > it, तुमुन् and तृच् do not — कृत्वा / कर्तुम्, कर्ता; गत्वा / गन्तुम्, गन्ता; उक्त्वा / वक्तुम्, वक्ता.
 > **The doer** in -तृ declines as दाता. **The test:** one doer, or no joining. **The ledger:** seven
@@ -1357,7 +1380,8 @@ bracket line prints the source of a carried word as the data file gives it, and 
 - **8.2.36 व्रश्चभ्रस्जसृजमृजयजराजभ्राजच्छशां षः** and **8.4.41 ष्टुना ष्टुः** — श् → ष् before a jhal,
   then त → ट after ष: दृष्ट्वा, द्रष्टुम्, द्रष्टा; प्रवेष्टुम्, प्रवेष्टा.
 - **6.4.77 अचि श्नुधातुभ्रुवां य्वोरियङुवङौ** — शक्नुवन्ति: the उ of the sign after the conjunct क्न्
-  becomes उव् before a vowel, as in c03.l03's आप्नुवन्ति. The plural of शक्नोति stays ◐.
+  becomes उव् before a vowel, as in c03.l03's आप्नुवन्ति. शक्नुवन्ति is ✓, a cell §14 prints, as
+  आप्नुवन्ति is in c03.l03; the rule itself is never asked.
 - **8.3.41 इदुदुपधस्य चाप्रत्ययस्य** — the ष् of निष्क्रम्य: the visarga of निस् → ष् before क.
 - **3.4.22 आभीक्ष्ण्ये णमुल् च** — the absolutive in -अम्, णमुल्, given first for a repeated action
   (◐; not taught). The Kāśikā's example under 1.1.39, *svāduṅ-kāraṃ bhuṅkte*, is a णमुल् form, an
@@ -1367,6 +1391,14 @@ bracket line prints the source of a carried word as the data file gives it, and 
   the Kāśikā's own example प्रकृत्य.
 - **2.2.18 कुगतिप्रादयः** [marked: lesson 4's D] — a prefix compounds with a kṛt-final word; the
   compound that 7.1.37's समासे needs.
+- **1.4.58 प्रादयः** — under the heading of the particles, 1.4.56 प्राग्रीश्वरान्निपाताः, प्र and the
+  rest are particles (v3.c05.l03's Teacher Notes); particles are avyaya by 1.1.37, and 1.4.59 names the
+  same words upasarga when they are joined to a verb (both v3.c05.l03). So a prefix is an avyaya — the
+  first member that 7.1.37's अनञ्पूर्वे asks for, as the Kāśikā reads it: after *akṛtvā, ahṛtvā* it goes
+  on with *paramakṛtvā, uttamakṛtvā*, compounds whose first member is not नञ् and that keep -त्वा, and it
+  takes *anañ* as what is other than नञ् and like it, an avyaya (read in ashtadhyayi.com's text; the
+  GRETIL line numbers are to be added when the e-text can be opened). The Laghusiddhāntakaumudī reads
+  the rule so too: अव्ययपूर्वपदेऽनञ्समासे क्त्वो ल्यबादेशः स्यात्। [REF:laghukaumudi on 7.1.37]
 
 The rule that gives तृच् is not named in this lesson, here or in learner text: it is the unseen sūtra
 of the Volume 4 exam, where the learner predicts कारकः beside कर्ता from its two markers.
@@ -1386,7 +1418,9 @@ has it, with the corrections listed (none other is made). Their sense gives the 
 - **On 7.1.37** (lines 67711–67713; 67717–67720): *samāse 'nañpūrve ktvā ity etasya lyap ity ayam
   ādeśo bhavati / prakṛtya / prahṛtya / … samāse iti kim ? kṛtvā / hṛtvā / anañpūrve iti kim ?
   akṛtvā / ahṛtvā* — no correction. "In a compound whose first member is not nañ, lyap is the
-  substitute for ktvā … Why 'in a compound'? kṛtvā. Why 'not with nañ first'? akṛtvā."
+  substitute for ktvā … Why 'in a compound'? kṛtvā. Why 'not with nañ first'? akṛtvā." After
+  *ahṛtvā* the Kāśikā goes on to read *anañ* as an avyaya other than nañ (read in ashtadhyayi.com's
+  text: 1.4.58 above).
 - **On 6.1.71** (lines 52776; 52779–52782; 52784–52786): *piti kṛti parato hrasvāntasya dhātoḥ
   tugāgamo bhavati / … prakṛtya / prahṛtya / upastutya / hrasvasya iti kim ? ālūya / … piti iti kim ?
   kṛtam / hṛtam / kṛti iti kim ? paṭutaraḥ* — no correction. "Before a p-marked kṛt, a root ending in
@@ -1406,13 +1440,20 @@ has it, with the corrections listed (none other is made). Their sense gives the 
 - **On 1.1.40** (lines 1192–1194): *ktvā, tosun, kasun, ity evam antaṃ śabda-rūpam avyaya-sañjñaṃ
   bhavati / kṛtvā / hṛtvā* — no correction.
 - **On 1.1.39** (lines 1168–1169): *kṛd yo ma-kāra-antaḥ, ej-antaś ca tad-antaṃ śabda-rūpam
-  avyaya-sañjñaṃ bhavati / svāduṅ-kāraṃ bhuṅkte* — no correction. Its example is an -अम् absolutive
-  (3.4.22 above), not a -तुम्; the lesson says that -तुम् ends in म् and so falls under the rule, and
+  avyaya-sañjñaṃ bhavati / svāduṅ-kāraṃ bhuṅkte* — no correction. Its example is an -अम् absolutive, a
+  णमुल् form (the affix 3.4.22 above first gives; स्वादुङ्कारम् itself is made by 3.4.26 स्वादुमि णमुल्,
+  the Kāśikā's first example there), not a -तुम्; the lesson says that -तुम् ends in म् and so falls under the rule, and
   no more.
 - **On 8.3.24** (line 80823): *nakārāsya makārasya ca apadāntasya anusvārādeśo bhavati jhali
   parataḥ* — read *nakārāsya* as *nakārasya*.
 - **On 8.4.58** (lines 84049–84051): *anusvārasya yayi parataḥ prasvarṇaḥ ādeśo bhavati / śaṅkitā /
   śaṅkitum* — read *prasvarṇaḥ* as *parasavarṇaḥ*.
+
+**The उ of तुमुन् and of तुक्.** The Nyāsa on 3.3.10, Jinendrabuddhi's commentary on the Kāśikā (read
+in ashtadhyayi.com's text), says that the न् of तुमुन् is there for the accent and its उ for
+pronunciation (*ukāra uccāraṇārthaḥ*); the commentaries say the same of the उ of the augments of the
+तुक् kind — the Kāśikā of the उ of रुक् under 7.4.91. So learner text calls only the न् and the क्
+markers. A learner who names 1.3.2 for the उ still scores: either way only -तुम् and त् are left.
 
 **Sources of the card's new columns.** **-त्वा, -य:** Whitney §991 ("from *dā* *give* only
 *dattvā́*"; the form of the root as before -*ta*), §992 (*gátya*, *gamya*; जित्य, कृत्य); the Kāśikā
@@ -1462,7 +1503,7 @@ v3.c02.l04, are now made.
 
 **Previews and deferrals.** 1.1.56 (c06.l03, where the Kāśikā's own example is प्रकृत्य); 2.2.18
 (lesson 4). The -अम् absolutive ◐; the gerundive (c05.l01); the construction for two doers (c05.l04);
-the cells of -तृ beyond T5's ✓ cells ◐; शक्नोति's plural ◐.
+the cells of -तृ beyond T5's ✓ cells ◐; शक्नोति's dual and its 1st and 2nd plural ◐.
 
 **What students find hard.** First, the main risk: the absolutive with a different doer
 (\*मय्यागत्य स गच्छति). Use the same-doer test of §15 (4) every time; exercise 1 items 7–8 are built for
@@ -1470,8 +1511,8 @@ it. Second, \*गन्त्वा: keep the pairs of Step 5 on the board. Thir
 -त्वा, because नञ् is not a prefix. Fourth, 6.4.38: learners who have learnt आगत्य mark आगम्य wrong;
 both are right, and the keys accept both.
 
-**Differentiation.** Fast learners: why is प्रदाय without त्? (दा ends in a long vowel: 6.1.71 needs a
-short one.) Why does निष्क्रम्य keep its म्? (क्रम् is not among 6.4.37's roots.) Learners who
+**Differentiation.** Fast learners: why has आगम्य no त्, when आगत्य has one? (On that route गम् keeps its म्: 6.1.71
+needs a short vowel.) Why does निष्क्रम्य keep its म्? (क्रम् is not among 6.4.37's roots.) Learners who
 struggle: give them the k-marker card with the "with क्" column filled; they write the "without क्"
 column.
 
@@ -1606,7 +1647,7 @@ Narration for the lesson video (§24): §8 Steps 1 and 5. Sanskrit terms carry I
   to be re-read from the page images; यय्, opened in §8 Step 4, against the fourteen sūtras; the
   Hindi of §7, the objectives and every gloss at Pass B; every joined line of §6, §13, §16, §17, the
   exercises, the quiz and the keys against the Volume 3 Chapter 4 maps.
-- **Register audit:** FACT ×2 callouts (§5 Whitney §§989, 990, 992, 968; §5 Whitney §943) ·
+- **Register audit:** FACT ×3 callouts (§5 Whitney §§989, 990, 992, 968; §5 Whitney §943; §15 (1) Whitney §968f) ·
   TRADITION ×1 callout (§4 3.4.21 and the Kāśikā's counter-examples); the sūtras' English lines in
   §8, the two 1.x boxes of §8 and the cards of §15 are TRADITION in plain text, attributed to Pāṇini
   or the Kāśikā · HISTORY ×0 · SYMBOL ×0. Quiz Q2, Q4, Q6 and Q9 assess TRADITION framed "According to

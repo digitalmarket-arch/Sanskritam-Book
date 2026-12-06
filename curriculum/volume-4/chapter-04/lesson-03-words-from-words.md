@@ -74,7 +74,7 @@ hear.
 
 Objective 1 is built in §6, §8 Steps 1–2 and §15 (1), and tested in §18 (exercise 1) and §19 (Q2,
 Q4); objective 2 in §5, §8 Step 3 and §15 (3), tested in §18 (exercise 2) and §19 (Q3); objective 3
-in §8 Steps 1, 3 and 4, §13 and §15 (4), tested in §18 (exercise 3) and §19 (Q1, Q5, Q6, Q10);
+in §8 Steps 1–3 and 6, §13 and §15 (4), tested in §18 (exercise 3) and §19 (Q1, Q5, Q6, Q10);
 objective 4 in §8 Step 5, §13 (model sentences 3 and 5), §15 (2) and §16, tested in §18 (exercise 4)
 and §19 (Q7, Q8). Q9 checks a headword of §14.
 
@@ -200,7 +200,7 @@ The volume's own name is one of today's words, and the Kāśikā says what kind 
 
 > **[TRADITION · परम्परा]** According to the Kāśikā, पाणिनीयम् is "taught by Pāṇini" (*proktam*),
 > "not made" (*na tu kṛtam*), by a rule in Teacher Notes — so this lesson says "taught by", never
-> "made by". [REF:kashika 4.3.101]
+> "made by". [REF:kashika]
 
 The 1.x book taught these suffixes twice, in two units (pp. 54 and 79–80). This lesson is the single
 strand; the lines of those pages that it corrects are quoted, with their corrections, in Teacher Notes.
@@ -222,11 +222,11 @@ a word, where the kṛt forms of lessons 1 and 2 are made from a root.
 > [REF:whitney1889 §1237]; [REF:whitney1889 §1239]
 
 Read Whitney beside Pāṇini. Whitney states what happens to the base: before a vowel or y its final a
-or i goes, and the first syllable of a secondary word may take vṛddhi. His example of a -tā word is
-your own ममता, which he files as "of special formation", made from a pronoun's form. Pāṇini says when
+or i goes, and the first syllable of a secondary word may take vṛddhi. Among his -tā words is
+your own ममता, which he files as "of special formation" (§1237c); its base, मम, is a form of the pronoun अहम्. Pāṇini says when
 each thing happens. The final vowel goes where the base is bha (6.4.148), and a base is bha before an
 affix that begins with a vowel or य्, by 1.4.18 — the same line that Whitney draws, "a vowel or y". The
-first vowel takes vṛddhi where the affix carries a marker.
+first vowel takes vṛddhi where the affix carries ञ् or ण् as a marker.
 
 **The marker decides.** ठञ् and अञ् carry ञ्, अण् carries ण् — vṛddhi: लौकिक; दैवम्, whose अञ् a
 vārttika gives (Teacher Notes). तल्, त्व, मतुप्, इनि and छ carry neither — no vṛddhi: एकता, not
@@ -256,8 +256,8 @@ the gloss.
 
 The first line sets today beside lesson 1's §6 line on kṛt: there धातोः परः, "after a root", here
 शब्दात् परः, "after a word". The second gives two senses of today's table as their phrases —
-एकस्य भावः, the sense of 5.1.119, and बलमस्यास्ति, the sense of 5.2.94 — each with the word that
-its affix makes.
+एकस्य भावः, the sense of 5.1.119, and बलमस्यास्ति, the sense of 5.2.94 — each with a word made in
+that sense: एकता by the तल् of 5.1.119, बली by the इनि that 5.2.115 gives in the sense of 5.2.94.
 
 Words owned: शब्दः [शब्दात्, the ablative], परः, न, धातुः [धातोः], एक [एकस्य], बलम्, अयम् [अस्य], अस्ति,
 इति; एकता, yours since v1.c02.l04; बली, a form of today's table. Glossed: भावः "being". Label: तद्धितः,
@@ -284,9 +284,9 @@ pause form before one.
 
 **तीन प्रश्न।** किसी तद्धित को पहचानना हो, तो उसका अर्थ पूछिए —
 
-- **"होने का भाव"?** — सूत्र 5.1.119: तल् और त्व। तल् का ल् इत् है; स्त्रीलिङ्ग का आ जुड़कर -ता
+- **"होने का भाव"?** — सूत्र 5.1.119: तल् और त्व। तल् का ल् इत् है; स्त्रीलिंग का आ जुड़कर -ता
   बनता है — सूत्र 4.1.4। त्व से -त्वम् बनता है। एक से एकता, मम से ममता, गुरु से गुरुत्वम्, बाल से
-  बालत्वम्। -ता वाले शब्द स्त्रीलिङ्ग हैं और कमला की तरह चलते हैं; -त्व वाले नपुंसकलिङ्ग हैं, वन
+  बालत्वम्। -ता वाले शब्द स्त्रीलिंग हैं और कमला की तरह चलते हैं; -त्व वाले नपुंसकलिंग हैं, वन
   की तरह।
 - **"जिसके पास है"?** — सूत्र 5.2.94: मतुप्, यानी -मत्। अ, आ या म् में समाप्त होने वाले शब्द के बाद
   इसका म् व् बन जाता है — सूत्र 8.2.9, जिसकी पूरी शर्त §8 में है: धन से धनवान्, बल से बलवान्, गुण से
@@ -394,8 +394,8 @@ Bracket line: [carried (data file): —] [headings (data file): प्रत्�
 
 English: "In the sense 'X's offspring'." [REF:ashtadhyayi 4.1.92]; [REF:kashika 4.1.92]
 
-This rule names a sense and no affix; the affix comes from the rules after it, by the shape of the
-base. Step 4 shows one, once.
+This rule names a sense and no affix; the affix comes from other rules, by the shape of the base —
+the general अण् from a heading before it, इञ् and the rest from rules after it. Step 4 shows one, once.
 
 ### Step 2 — the table
 
@@ -579,7 +579,7 @@ drops (6.4.148). Display only: no item asks it.
 
 - **-तर and -तम** — ✓ as forms; 5.3.57, 5.3.55 [K]. प्रियतर "dearer", प्रियतम "dearest"; बलवत्तर
   "stronger", on the stem बलवत्. They are adjectives in -अ — masculine -तरः, feminine -तरा, neuter
-  -तरम् — the suffixes of comparison of Whitney §1242. With them the thing surpassed stands in the
+  -तरम् — the suffixes of comparison of Whitney §1242. With -तर the thing surpassed stands in the
   ablative, as it did with श्रेष्ठः in v3.c02.l03: सिंहो मूषकाद्बलवत्तरः.
 - **यावत् … तावत्** — ✓ the pair; 5.2.39 [K]. "As long as … so long": the pair Volume 3 left to this
   chapter, in v3.c05.l03 — यावद्गुरुर्वदति, तावच्छात्राः शृण्वन्ति.
@@ -596,7 +596,7 @@ Each is read off the card; none of its rules is asked.
 ### Step 6 — your runs, and production
 
 Now run the tools yourself (§18 exercise 3, at home): एक + तल् → एकता and बल + मतुप् → बलवान्, in table
-form, each with its last line printed for you; then four questions on the teacher's two derivations.
+form, each with its last line printed for you; then four questions on the four derivations.
 Production: exercise 1 makes the table's words, exercise 4 puts the card's -तर, -तम and यावत् … तावत्
 into sentences, and exercise 2 sorts twelve words by their first vowel. §6's two lines and §13's model
 sentences 1–6 are your patterns; §16 is a dialogue built from today's words, and §17 continues the
@@ -893,11 +893,11 @@ rules, the tools by tier, the toolbox card and the paradigm ledger.
 | मतुप् | "who has it" [तदस्यास्त्यस्मिन्] | -मत् / -वत् [after अ, आ, म्] | श्रीमान्, धीमान्, धनवान्, बलवान्, गुणवान् | ✓ nom. [lesson 1's -तवत् cells] | 5.2.94 [D]; 8.2.9 [D] | the Kāśikā under 5.2.94 and 8.2.9; Whitney §1233, §1235, §452 |
 | इनि | the same, after a stem in अ | -इन्: -ई | पक्षी, बली, सुखी, धनी | ✓ nom. sg. | 5.2.115 [D] [the Kāśikā sets बली and सुखी under other rules: Teacher Notes] | the Kāśikā under 5.2.115; Whitney §1230 (*dhanín, pakṣín, balín*) |
 | ठञ् | "known in" [तत्र विदितः] | -इक, vṛddhi | लौकिक | ◐ [derived, not coined] | 5.1.44 [D]; 7.3.50 [D]; 7.2.117 [Q] | the Kāśikā under 5.1.44, *loke viditaḥ laukikaḥ*, and under 7.3.50, 7.2.117; Whitney §1204d |
-| छ | after a vṛddha base, "belonging to, taught by" | -ईय | पाणिनीय | ◐ [derived, not coined] | 4.2.114 [D]; 1.1.73 [D]; 7.1.2 [D] | the Kāśikā under 4.2.114, 1.1.73, 7.1.2; Whitney §1215; the Kāśikā gives *pāṇinīyam*, "taught", *na tu kṛtam*, under a rule in Teacher Notes [REF:kashika 4.3.101] |
+| छ | after a vṛddha base, "belonging to, taught by" | -ईय | पाणिनीय | ◐ [derived, not coined] | 4.2.114 [D]; 1.1.73 [D]; 7.1.2 [D] | the Kāśikā under 4.2.114, 1.1.73, 7.1.2; Whitney §1215; the Kāśikā gives *pāṇinīyam*, "taught", *na tu kṛtam*, under a rule in Teacher Notes [REF:kashika] |
 | इञ् | "descendant of" [तस्यापत्यम्], after a stem in अ | -इ, vṛddhi | दाशरथिः | ○ | 4.1.92 [D]; 4.1.95 [D] | the Kāśikā under 4.1.92, 4.1.95; Whitney §1221 |
 | अञ् [for अण्, by the vārttika देवाद्यञञौ] | "this is X's" [तस्येदम्] | vṛddhi, -अ | दैवम् [the headword, Hit 0.31] | ◐ | a rule in Teacher Notes | the vārttika as the Kāśikā gives it, *devād yañañau / daivyam / daivam* [Teacher Notes]; Whitney §1208h (*dāíva*, from *devá*) |
 
-Two words of the table are new to you as bases' partners: पात्रत्वम् [Monier-Williams s.v. pātra-tva:
+Two words of the table carry their own sources here: पात्रत्वम् [Monier-Williams s.v. pātra-tva:
 "capacity, worthiness, dignity,honour, Hit.", as the dictionary prints it] and धनी [Whitney §1230:
 *dhanín* "wealthy"]. Every form of the table is checked against Whitney, Apte or Monier-Williams.
 
@@ -1210,7 +1210,7 @@ ___ mitram tvam.)
 प्रश्नाः — ten questions, done at home after the exercises, closed-book; the key is at the end; no
 peeking mid-quiz.
 
-1. According to Pāṇini, a taddhita is added after: (a) a root; (b) a nominal base; (c) a verb ending
+1. According to Pāṇini, a taddhita is added after: (a) a root; (b) a nominal base; (c) a class sign, such as शप्
 2. "Oneness": (a) एकदा; (b) एकः; (c) एकता
 3. According to Pāṇini (7.2.117), the first vowel takes vṛddhi before: (a) a ñ- or ṇ-marked taddhita;
    (b) every taddhita; (c) every kṛt
@@ -1224,7 +1224,7 @@ peeking mid-quiz.
 8. ___ गुरुर्वदति, तावच्छात्राः शृण्वन्ति। (___ gurur vadati, tāvac chātrāḥ śṛṇvanti.) — pause: ___ गुरुः
    वदति, तावत् छात्राः शृण्वन्ति। (___ guruḥ vadati, tāvat chātrāḥ śṛṇvanti.) (a) यदा; (b) ततः; (c)
    यावत्
-9. दैवम् means: (a) a god; (b) fate, destiny; (c) the Veda
+9. दैवम् means: (a) a scholar; (b) fate, destiny; (c) the Veda
 10. According to Pāṇini, the व् of बलवान् is: (a) the last sound of बल; (b) the first sound of a second
     word; (c) the म् of मतुप्, after a base in अ
 
@@ -1233,14 +1233,15 @@ peeking mid-quiz.
 **Quiz.**
 
 1. (b) — TRADITION: a taddhita comes after a nominal base, a word; a heading at the head of Book 4
-   says so (Teacher Notes; §8 Step 1). ((a) is lesson 1's kṛt, which comes after a root; (c) a verb
-   ending is a tiṅ, which makes a verb form; the heading names the nominal base, and every derivation
-   of today adds its taddhita after one.)
+   says so (Teacher Notes; §8 Step 1). ((a) is lesson 1's kṛt, which comes after a root; (c) a class
+   sign such as शप् stands between a root and its verb ending [c03.l02], and no rule adds a taddhita
+   after it; the heading names the nominal base, and every derivation of today adds its taddhita
+   after one.)
 2. (c) — एकता, FACT [REF:whitney1889 §1237]; yours since v1.c02.l04. ((a) एकदा is "once", v2.c06.l02;
    (b) एकः is "one".)
 3. (a) — 7.2.117, with ञ्णिति carried from 7.2.115 (§8 Step 3), TRADITION. A k-marked taddhita brings
    vṛddhi too, by another rule (Teacher Notes); the question asks what 7.2.117 says. ((b) is §12's
-   \*ऐकता: तल् has no marker, and एकता has no vṛddhi; (c) the rule speaks of taddhitas only, and कृत, a
+   \*ऐकता: तल् has no ञ् or ण् marker, and एकता has no vṛddhi; (c) the rule speaks of taddhitas only, and कृत, a
    kṛt form, has none.)
 4. (a) — बली, FACT [REF:whitney1889 §1230]: "he has strength" — so, बली; §6 and §13, model sentence 2.
    बलवान्, the same sense by मतुप्, is right too, and is not among the options. ((b) बालकः is "boy",
@@ -1257,7 +1258,7 @@ peeking mid-quiz.
    as in §13, model sentence 5. ((a) यदा pairs with तदा, §12 mistake 6; (b) ततः "then" stands in the
    second clause, where v3.c05.l03 accepted it after यदा; the blank opens the first clause, and तावत्
    in the second asks for यावत्.)
-9. (b) — FACT [REF:monierwilliams1899 s.v. daiva]; the headword of §14. ((a) "a god" is देव, its base;
+9. (b) — FACT [REF:monierwilliams1899 s.v. daiva]; the headword of §14. ((a) "a scholar" is today's पण्डितः;
    (c) "the Veda" is today's वेदः.)
 10. (c) — TRADITION, §8 Step 2: 8.2.9 turns the म् of मतुप् into व् after a base in अ. ((a) बल keeps its
     last sound, अ; (b) बलवान् is one word, a taddhita derivative, not a compound.)
@@ -1272,7 +1273,9 @@ nectar: सोऽमृतमयानि फलानि खादति, अ�
 1: (1) ममता "mine-ness, selfishness" (2) पात्रता "worthiness" (3) पात्रत्वम् "worthiness" (4) गुणवान्
 "having good qualities" (5) धीमान् "wise" (6) पक्षी "winged; a bird" (7) सुखी "happy" (8) धनी "rich".
 Score /8: one point per item, the word and its meaning both right; "attachment" for ममता, as v1.c02.l01
-gave it, scores the same. The key prints the masculine; any correct nominative singular scores, in any
+gave it, scores the same. For (2) and (3), "the being a vessel" — 5.1.119's "the being of" on the owned पात्र
+"vessel", and Monier-Williams's first sense of pātra-tā — scores for either word, and so does any other
+sense Monier-Williams gives the two: "capacity", "dignity", "honour". The key prints the masculine; any correct nominative singular scores, in any
 gender — for (4) and (5) the feminine and neuter are lesson 1's -तवत् cells: गुणवती, गुणवत्; धीमती,
 धीमत्. A slip sends you to §8 Step 2 and §15 (1).
 
@@ -1375,13 +1378,14 @@ Spaced review (distributed practice helps retention [REF:cepeda2006]):
 
 **Timing plan (45 min):** 0–10 Station 0, two items and the prompts (item 1 3, item 2 6, prompts 1) ·
 10–12 the Hook and §2 (2) · 12–18 Steps 1–2: 4.1.76 and §6's first line; the three questions; the
-table, with 4.1.4, 8.2.9 and 5.2.115 on the board (6) · 18–24 Step 3: 7.2.117 read with its
-padaccheda and bracket line; 6.4.148 and bha; derivations (a) and (b) side by side, with the class (6)
-· 24–27 Step 4: derivation (c), display (3) · 27–31 Step 5: the card, read across (4) · 31–35 §6's
+table, with 4.1.4, 8.2.9 and 5.2.115 on the board (6) · 18–27 Step 3: 7.2.117 read with its
+padaccheda and bracket line; 6.4.148 and bha; derivations (a) and (b) side by side, with the class (9)
+· 27–28 Step 4: derivation (c) shown, not worked — its vṛddhi line and its bha line pointed out (1) · 28–31
+Step 5: the card, read across (3) · 31–35 §6's
 second line and §13's model sentences 1–6, each joined, then in its pause form, with the source line
 of दैवम् read last (4) · 35–40 exercise 2, in pairs, three to write and two to mark (5) · 40–43 exercise 1 items
-1–4, two to write and one to mark (3) · 43–45 §20 read aloud, homework set (2). Sum 10 + 2 + 6 + 6 + 3
-+ 4 + 4 + 5 + 3 + 2 = 45. Homework (§21): exercise 1 items 5–8, exercises 3 and 4, the §19 quiz, §16,
+1–4, two to write and one to mark (3) · 43–45 §20 read aloud, homework set (2). Sum 10 + 2 + 6 + 9 + 1
++ 3 + 4 + 5 + 3 + 2 = 45. Homework (§21): exercise 1 items 5–8, exercises 3 and 4, the §19 quiz, §16,
 §17, the Hitopadeśa line of §15 (2), the §9 drills and the vocabulary card. §16 and §17 are not read
 in class.
 
@@ -1392,7 +1396,7 @@ set before the nominative's line (it is a rule of 8.2, so it comes last) and the
 without its merge line; for गतः, 6.4.37 named by its gist is enough. Log both scores.
 
 **Board work.** Left: the three questions as three columns — "-ness?", "has?", "descendant of?" — with
-the words of the table under each. Middle: the marker box — ञ्/ण् → vṛddhi, no marker → no change — and
+the words of the table under each. Middle: the marker box — ञ्/ण् → vṛddhi, no ञ्, ण् or क् → no change — and
 a circled ञ् over the ठ of ठञ्. Right: derivations (a) and (b) side by side, the vṛddhi line of (b) in
 another colour, and the bha line of each underlined.
 
@@ -1441,12 +1445,12 @@ line prints the source of a carried word or a heading as the data file gives it)
 - **5.4.151 उरःप्रभृतिभ्यः कप्** — the end of the stretch "from सुँ on" that 1.4.17 and 1.4.18 carry, so
   that the two names reach the taddhitas (§8 Step 3). c02.l01's Teacher Notes promised this lesson the
   Kāśikā's examples under 8.2.7, *rājatā, rājataraḥ*: राजन् is pada before -ता and -तर, so the न् at the
-  end of a pada drops — the same pada status that lets एक keep its अ before -ता.
+  end of a nominal base that is a pada drops — the same pada status that lets एक keep its अ before -ता.
 
 **Card rules [K]:** 5.3.57, 5.3.55, 4.3.143, 5.1.115, 5.2.39, printed with their English lines in §15
-(5). Their Kāśikā lines are below. The forms they make — प्रियतर, प्रियतम, बलवत्तर — are scored as forms
-of the language in exercise 4 and quiz Q7 (Whitney §1242; Monier-Williams s.v. bala-vat-tara "more
-powerful, stronger"); no item asks the rules.
+(5). Their Kāśikā lines are below. The forms they make — प्रियतर, प्रियतम, बलवत्तर, and 5.2.39's यावत्, तावत् — are scored as forms
+of the language in exercise 4 and quiz Q7 and Q8 (Whitney §1242; Monier-Williams s.v. bala-vat-tara "more
+powerful, stronger", s.v. yāvat "as long as"); no item asks the rules.
 
 **Commentary lines behind the lesson** — text of the GRETIL e-text [REF:kashika]; IAST as the e-text
 has it, with the corrections listed (none other is made). Their sense gives the English lines of §8
@@ -1466,10 +1470,10 @@ and §15.
 - **On 5.2.94** (lines 44527; 44531; 44534–44535): *ṭat iti prathamā samarthavibhaktiḥ / … tad iti
   prathamāsamarthād asya+iti ṣaṣṭhyārthe 'sminn iti saptamyarthe vā matup pratyayo bhavati, yat tat
   prathamāsamartham asti cet tad bhavati / … gāvo 'sya santi gomān devadattaḥ / vṛkṣāḥ asmin santi
-  vṛkṣavān parvataḥ* — read *ṭat* as *tat*. Both senses, "his" and "in it", in §8 Step 1.
+  vṛkṣavān parvataḥ* — read *ṭat* as *tat* and *ṣaṣṭhyārthe* as *ṣaṣṭhyarthe*. Both senses, "his" and "in it", in §8 Step 1.
 - **On 4.1.95** (lines 28259–28262; 28264): *tasya apatyam ity eva / akārāntāt prātipadikāt iñ
   pratyayo bhavati / aṇo 'pavādaḥ / dakṣasya apatyaṃ dākṣiḥ / … kathaṃ pradīyatāṃ dāśarathāya maithili ?
-  śeṣavivakṣayā bhaviṣyati* — no correction. इञ् is the exception to अण् — *aṇo 'pavādaḥ*; the Kāśikā's
+  śeṣavivakṣayā bhaviṣyati* — read *maithili* as *maithilī*. इञ् is the exception to अण् — *aṇo 'pavādaḥ*; the Kāśikā's
   last question explains a दाशरथ with अण् in another sense, not the patronymic.
 - **On 6.4.148** (lines 66327; 66332; 66338): *ivarṇāntasya avarṇātasya ca bhasya ikāre pare taddhite
   ca lopo bhavati / … ivarṇāntasya taddhite - duli - dauleyaḥ / … avarṇāntasya taddhite - dākṣiḥ* — read
@@ -1555,7 +1559,7 @@ of rules? (It is vṛddha: 4.2.114 is the exception the Kāśikā names, *aṇo 
 कुटुम्बकम् keep its उ? — Its क् is no marker: 1.3.8. Learners who struggle: give them §15 (1) with the
 affix column filled; they write the words and their meanings.
 
-**The policy on forms**, said to the teacher: बलवत्तरः, प्रियतमम्, प्रियतरा and प्रियतरम् take shapes that
+**The policy on forms**, said to the teacher: बलवत्तरः, प्रियतमम्, प्रियतरा and प्रियतरम्, and यावत् and तावत्, take shapes that
 card rules make. They are scored as forms of the language — Whitney, Monier-Williams — and no item asks
 those rules.
 
@@ -1600,7 +1604,7 @@ vowel)**
 Lesson video, 45 s, motion graphics, no presenter.
 
 1. **Word plus affix (0:00–0:12):** the cards एक and ता slide together with no change: एकता. Caption:
-   "a word from a word: no marker, no change".
+   "a word from a word: no ञ्, ण् or क् marker, no change".
 2. **The lit vowel (0:12–0:28):** लोक and इक slide together; the ञ् of ठञ् glows as it drops away, and
    the ओ of लोक lights up and turns to औ: लौकिक. Caption: "ञ् or ण् → vṛddhi of the first vowel".
 3. **The last vowel (0:28–0:38):** पाणिनि meets ईय; its final इ fades: पाणिनीयम्. Caption: "a vowel
@@ -1666,7 +1670,7 @@ reads the cue, not the English spelling.
   after a word (4.1.76, to the end of Book 5)" · v4.c04.l03 — **वृद्ध** · vṛddha · "a word whose first
   vowel is a vṛddhi vowel (1.1.73): पाणिनि" · v4.c04.l03 — **मतुप्** · matup · "the taddhita -मत्/-वत्,
   'who has it' (5.2.94, 8.2.9)" · v4.c04.l03. Hindi forms as used in §7: तद्धित, प्रत्यय, प्रातिपदिक,
-  वृद्धि, वृद्ध, भ, पद, इत्, अङ्ग, भाव, स्त्रीलिङ्ग, नपुंसकलिङ्ग, प्रथमा.
+  वृद्धि, वृद्ध, भ, पद, इत्, अङ्ग, भाव, स्त्रीलिंग, नपुंसकलिंग, प्रथमा.
 - **Export notes:** 6 ledger-new — पक्षः, वेदः, शास्त्रम्, व्याकरणम्, पण्डितः, दैवम् — **580 → 586**;
   vocabulary_count 6; cells drilled 14; tools added 15 (7.2.117 Q; 4.1.76, 4.1.92, 5.1.119, 5.2.94,
   4.1.95, 6.4.148, 5.1.44, 7.3.50, 4.2.114, 1.1.73, 7.1.2, 5.2.115, 8.2.9, 4.1.4 D); toolbox 120. Labels,

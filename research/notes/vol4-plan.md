@@ -5238,7 +5238,7 @@ recorded in this table, and a later fact base follows the table, not the lines i
 | v4.c04 fact base | §4.4 c04.l05, the exam shape: A 8 min, D 12 min | A 7, D 11: the two minutes of instructions inside the 45; Station 0 (about ten minutes) outside, room time about 55. |
 | v4.c04 fact base | §4.4 c04.l03, the learner's बलवान्: बल + मतुप् → 8.2.9 → बलवत् → nom. बलवान् | the nominative's work (c05.l03) with 8.2.9 inside it, in one marked "last" line: 8.2.9 after every rule before 8.2 and before the final त् drops: the rules of 8.2 apply in their own order. |
 | v4.c04 fact base | §4.4 c04.l01: 3.2.124 printed without its condition | the condition (agreement with a word not in the nominative) and the Kāśikā's *kvacit prathamā-samānādhikaraṇe 'pi* (line 19093) both stated. |
-| v4.c04 fact base | §4.4 c04.l02, new headwords: शक्नोति "is able, can" (✓) | ✓ in laṭ P singular; the plural शक्नुवन्ति ◐ (6.4.77, Teacher Notes). |
+| v4.c04 fact base | §4.4 c04.l02, new headwords: शक्नोति "is able, can" (✓) | ✓ in laṭ P singular and the 3rd plural शक्नुवन्ति (6.4.77, Teacher Notes, as c03.l03's आप्नुवन्ति); the dual and the 1st and 2nd plural ◐. |
 | v4.c04 fact base | Chapter 4 (all) | **A form printed ✓ in a lesson's table is scored as a form whatever rule makes it; a K rule is never asked, and no derivation or rule item requires a step it makes** (the v4.c04 fact base's editor's decision 1). |
 | v4.c04 fact base | Chapter 4 exam | An exam's task C uses no derivation of its own Station 0; where a Station 0 item removes a lesson's option, the task says so in Teacher Notes. |
 

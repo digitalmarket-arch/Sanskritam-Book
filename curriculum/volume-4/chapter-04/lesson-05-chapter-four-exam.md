@@ -316,7 +316,7 @@ in the pause form: राज-पुरुषः.
 
 आज के पाँच कार्य:
 
-- **कार्य A — कृदन्त:** दस क्रियाओं के -त, -तवत् और वर्तमान कृदन्त रूप, पुंलिङ्ग, प्रथमा, एकवचन में —
+- **कार्य A — कृदन्त:** दस क्रियाओं के -त, -तवत् और वर्तमान कृदन्त रूप, पुल्लिंग, प्रथमा, एकवचन में —
   सात मिनट।
 - **कार्य B — पूर्वकालिक कृदन्त, तुमुन् और कर्ता:** छह वाक्य-जोड़ों को एक-एक वाक्य में जोड़ना, चार
   -तुम् रूप और चार कर्ता-शब्द — आठ मिनट।
@@ -771,7 +771,7 @@ The table (l03 §15 (1)):
 | मतुप् | "who has it" [तदस्यास्त्यस्मिन्] | -मत् / -वत् [after अ, आ, म्] | श्रीमान्, धीमान्, धनवान्, बलवान्, गुणवान् | ✓ nom. [lesson 1's -तवत् cells] | 5.2.94 [D]; 8.2.9 [D] | the Kāśikā under 5.2.94 and 8.2.9; Whitney §1233, §1235, §452 |
 | इनि | the same, after a stem in अ | -इन्: -ई | पक्षी, बली, सुखी, धनी | ✓ nom. sg. | 5.2.115 [D] [the Kāśikā sets बली and सुखी under other rules: Teacher Notes] | the Kāśikā under 5.2.115; Whitney §1230 (*dhanín, pakṣín, balín*) |
 | ठञ् | "known in" [तत्र विदितः] | -इक, vṛddhi | लौकिक | ◐ [derived, not coined] | 5.1.44 [D]; 7.3.50 [D]; 7.2.117 [Q] | the Kāśikā under 5.1.44, *loke viditaḥ laukikaḥ*, and under 7.3.50, 7.2.117; Whitney §1204d |
-| छ | after a vṛddha base, "belonging to, taught by" | -ईय | पाणिनीय | ◐ [derived, not coined] | 4.2.114 [D]; 1.1.73 [D]; 7.1.2 [D] | the Kāśikā under 4.2.114, 1.1.73, 7.1.2; Whitney §1215; the Kāśikā gives *pāṇinīyam*, "taught", *na tu kṛtam*, under a rule in Teacher Notes [REF:kashika 4.3.101] |
+| छ | after a vṛddha base, "belonging to, taught by" | -ईय | पाणिनीय | ◐ [derived, not coined] | 4.2.114 [D]; 1.1.73 [D]; 7.1.2 [D] | the Kāśikā under 4.2.114, 1.1.73, 7.1.2; Whitney §1215; the Kāśikā gives *pāṇinīyam*, "taught", *na tu kṛtam*, under a rule in Teacher Notes [REF:kashika] |
 | इञ् | "descendant of" [तस्यापत्यम्], after a stem in अ | -इ, vṛddhi | दाशरथिः | ○ | 4.1.92 [D]; 4.1.95 [D] | the Kāśikā under 4.1.92, 4.1.95; Whitney §1221 |
 | अञ् [for अण्, by the vārttika देवाद्यञञौ] | "this is X's" [तस्येदम्] | vṛddhi, -अ | दैवम् [the headword, Hit 0.31] | ◐ | a rule in Teacher Notes | the vārttika as the Kāśikā gives it, *devād yañañau / daivyam / daivam* [Teacher Notes]; Whitney §1208h (*dāíva*, from *devá*) |
 
@@ -872,7 +872,7 @@ line. According to Pāṇini, as the lessons read him with the Kāśikā [REF:as
 | 1.1.5 | क्ङिति च | "And before a k- or ṅ-marked affix, guṇa and vṛddhi [in place of an इक्] do not [apply]." | Q · c03.l03 |
 | 1.1.9 | तुल्यास्यप्रयत्नं सवर्णम् | "Sounds made at the same place in the mouth with the same effort are savarṇa." | D · c01.l02 |
 | 1.1.26 | क्तक्तवतू निष्ठा | "क्त and क्तवतु are called niṣṭhā." | D · c04.l01 |
-| 1.1.39 | कृन्मेजन्तः | "A kṛt ending in म् or in an एच् vowel is called avyaya." | D · c04.l02 |
+| 1.1.39 | कृन्मेजन्तः | "A word ending in a kṛt that ends in म् or in an एच् vowel is called avyaya." | D · c04.l02 |
 | 1.1.40 | क्त्वातोसुन्कसुनः | "A word ending in क्त्वा, तोसुन् or कसुन् is called avyaya." | D · c04.l02 |
 | 1.1.46 | आद्यन्तौ टकितौ | "An augment marked with ट् goes at the beginning, one marked with क् at the end [of the item it is added to]." | D · c02.l02 |
 | 1.1.49 | षष्ठी स्थानेयोगा | "A genitive [in the rules, whose link is not otherwise fixed] means 'in place of'." | Q · c01.l03 |
@@ -968,7 +968,7 @@ line. According to Pāṇini, as the lessons read him with the Kāśikā [REF:as
 | 7.1.12 | टाङसिङसामिनात्स्याः | "After an aṅga in short अ, टा, ङसिँ and ङस् are replaced by इन, आत् and स्य, in order." | D · c02.l03 |
 | 7.1.24 | अतोऽम् | "After a neuter stem in short अ, सुँ and अम् are replaced by अम्." | D · c02.l01 |
 | 7.1.34 | आत औ णलः | "After an आ-final aṅga, णल् is replaced by औ." | D · c03.l04 |
-| 7.1.37 | समासेऽनञ्पूर्वे क्त्वो ल्यप् | "In a compound whose first member is not नञ्, क्त्वा is replaced by ल्यप्." | D · c04.l02 |
+| 7.1.37 | समासेऽनञ्पूर्वे क्त्वो ल्यप् | "In a compound whose first member is an avyaya other than नञ्, क्त्वा is replaced by ल्यप्." | D · c04.l02 |
 | 7.2.35 | आर्धधातुकस्येड् वलादेः | "An ārdhadhātuka affix beginning with a वल् sound takes the augment इट्." | D · c03.l05 |
 | 7.2.58 | गमेरिट् परस्मैपदेषु | "After गम्, an s-initial ārdhadhātuka affix takes इट् in the parasmaipada." | D · c03.l05 |
 | 7.2.70 | ऋद्धनोः स्ये | "After an ṛ-final root, and after हन्, स्य takes इट्." | D · c03.l05 |
@@ -1270,7 +1270,7 @@ no task's item.
 **Quiz key**
 
 1. (b) — लिखितम्, FACT: with a verb that takes an object, the -त agrees with the thing done, पत्रम्,
-   neuter, and the doer, मया, stands in the instrumental (l01 §8 Step 4) [REF:whitney1889 §952]. (a)
+   neuter, and the doer, मया, stands in the instrumental (l01 §8 Step 4) [REF:whitney1889 §952]; [REF:whitney1889 §282]. (a)
    लिखितः is masculine, and पत्रम् is neuter; (c) लिखितवान् agrees with the doer and needs it in the
    nominative: अहं पत्रं लिखितवान्.
 2. (a) — TRADITION, framed "According to Pāṇini": the क् is a marker (1.3.8, 1.3.9), and before a
@@ -1359,15 +1359,16 @@ scores for each step it holds.
 | Step | String | Sūtra | What happens |
 |---|---|---|---|
 | 0 | आ + गम् + क्त्वा | 3.4.21 समानकर्तृकयोः पूर्वकाले [Q] | the earlier of two actions with one doer: क्त्वा |
-| 1 | आ + गम् + ल्यप् | 7.1.37 समासेऽनञ्पूर्वे क्त्वो ल्यप् [D] · marked: आ + गम् make a compound (l04: 2.2.18) | in a compound whose first member is not नञ्, क्त्वा → ल्यप् |
+| 1 | आ + गम् + ल्यप् | 7.1.37 समासेऽनञ्पूर्वे क्त्वो ल्यप् [D] · marked: आ + गम् make a compound (l04: 2.2.18) | in a compound whose first member is an avyaya other than नञ्, क्त्वा → ल्यप् |
 | 2 | आ + गम् + य | 1.3.8 [B] · 1.3.3 [B] · 1.3.9 [B] | ल् and प् are markers |
 | 3 | आ + ग + य, or आ + गम् + य | 6.4.38 वा ल्यपि [D] | before ल्यप् the nasal loss of 6.4.37 is optional; for a root in म्, either |
-| 4 | आ + ग + त् + य, the first route; आ + गम् + य, the second: no तुक् | 6.1.71 ह्रस्वस्य पिति कृति तुक् [D] · 1.1.46 [D] · labelled: ल्यप् counts as a kṛt, as क्त्वा did (1.1.56, c06.l03) | after a short vowel, before a p-marked kṛt, the augment तुक् at the end of ग; its उ and क् markers; on the second route गम् ends in म्, not a short vowel: no तुक् |
-| 5 | आगत्य + सुँ → आगत्य; आगम्य + सुँ → आगम्य | 1.1.40 [D] · 2.4.82 [D] | an avyaya: the ending after it is deleted |
+| 4 | आ + ग + त् + य, the first route; आ + गम् + य, the second: no तुक् | 6.1.71 ह्रस्वस्य पिति कृति तुक् [D] · 1.1.46 [D] · labelled: ल्यप् counts as a kṛt, as क्त्वा did (1.1.56, c06.l03) | after a short vowel, before a p-marked kṛt, the augment तुक् at the end of ग; its क् a marker, its उ only for pronunciation; on the second route गम् ends in म्, not a short vowel: no तुक् |
+| 5 | आगत्य + सुँ → आगत्य; आगम्य + सुँ → आगम्य | marked: the word is a nominal base (l04: 1.2.46) · 1.1.40 [D] · 2.4.82 [D] | an avyaya: the ending after it is deleted |
 | 6 | **आगत्य** or **आगम्य** | — | joined; the key accepts either route |
 
 Six marks: steps 0, 1, 3, 4, 5 and the last. The line of 2.2.18, a tool since lesson 4, scores within
-step 1, written "आ + गम् make a compound, 2.2.18" or as lesson 2 marked it. Either route scores: on the
+step 1, written "आ + गम् make a compound, 2.2.18" or as lesson 2 marked it; step 5 scores with or
+without its line of 1.2.46, written "the word is a nominal base, 1.2.46" or as lesson 2 marked it. Either route scores: on the
 आगम्य route, step 4 is the second-route line — "no तुक्: the root does not end in a short vowel", 6.1.71
 by number or gist — and the last line is आगम्य.
 
@@ -1380,11 +1381,12 @@ lesson 2's exercise 3 (1), as its key prints it:
 | 1 | गम् + त्वा | 1.3.8 [B] · 1.3.9 [B] | क् a marker |
 | 2 | गम् + त्वा — no इट् | labelled (Teacher Notes), as for गत | |
 | 3 | ग + त्वा | 6.4.37 [D] | the nasal drops before a k-marked affix beginning with a jhal |
-| 4 | गत्वा + सुँ → गत्वा | 1.1.40 [D] · 2.4.82 [D] | an avyaya; its ending is deleted |
+| 4 | गत्वा + सुँ → गत्वा | marked (l04: 1.2.46) · 1.1.40 [D] · 2.4.82 [D] | an avyaya; its ending is deleted |
 | 5 | **गत्वा** | — | joined |
 
 Six marks: steps 0, 1, 3 and 4, one for "no इट्" (step 2, labelled) and one for the k-marker's job in
-step 3 — the nasal drops because क्त्वा is k-marked.
+step 3 — the nasal drops because क्त्वा is k-marked. Step 4 scores with or without its line of 1.2.46,
+the nominal base.
 
 (2) **Derive, according to Pāṇini, लोक + ठञ् → लौकिकम्** — lesson 3 §13, derivation (b):
 
@@ -1511,10 +1513,11 @@ The steps are those of Chapter 3; nothing in Chapter 4 changes them. The card of
 
 > **Done and doing:** according to Pāṇini, an affix after a root that is not a tiṅ is a kṛt (3.1.93);
 > the niṣṭhā — क्त, क्तवतु [1.1.26] — for past time (3.2.102): कृत, कृतवान्; शतृ and शानच् in place of
-> laṭ (3.2.124): गच्छन्, लभमानः. **The क्** of क्त and क्त्वा stops guṇa (1.1.5), takes away the nasal of
+> laṭ (3.2.124, agreeing with a word not in the nominative; with a nominative, by a further rule):
+> गच्छन्, लभमानः. **The क्** of क्त and क्त्वा stops guṇa (1.1.5), takes away the nasal of
 > गम् and its kind (6.4.37), brings samprasāraṇa to वच् [6.1.15]: कृत, गत, उक्त. **Two frames:** मया
 > पुस्तकं पठितम्; रामो वनं गतः; and -तवत्, always with the doer. **Having done, to do:** क्त्वा for the
-> earlier of two actions with one doer (3.4.21); -य after a prefix, in a compound not headed by नञ्
+> earlier of two actions with one doer (3.4.21); -य after a prefix, in a compound headed by an avyaya other than नञ्
 > (7.1.37), with तुक् after a short vowel (6.1.71): आगत्य, or आगम्य [6.4.38]; -तुम् after a root that
 > names the purpose of another action (3.3.10); the doer in -तृ, declined as दाता. **Words from words:**
 > a taddhita after a word (4.1.76); vṛddhi of the first vowel before a ñ- or ṇ-marked one (7.2.117):
@@ -1660,7 +1663,7 @@ route, with प्र for आ and a root with no nasal:
 | Step | String | Sūtra | What happens |
 |---|---|---|---|
 | 0 | प्र + विश् + क्त्वा | 3.4.21 समानकर्तृकयोः पूर्वकाले [Q] | the earlier of two actions with one doer: क्त्वा |
-| 1 | प्र + विश् + ल्यप् | 7.1.37 समासेऽनञ्पूर्वे क्त्वो ल्यप् [D] · 2.2.18 कुगतिप्रादयः [D] | प्र and विश् make a compound, its first member not नञ्: क्त्वा → ल्यप् |
+| 1 | प्र + विश् + ल्यप् | 7.1.37 समासेऽनञ्पूर्वे क्त्वो ल्यप् [D] · 2.2.18 कुगतिप्रादयः [D] | प्र and विश् make a compound, its first member an avyaya other than नञ्: क्त्वा → ल्यप् |
 | 2 | प्र + विश् + य | 1.3.8 [B] · 1.3.3 [B] · 1.3.9 [B] | ल् and प् are markers |
 | 3 | प्र + विश् + य — no तुक् | 6.1.71 ह्रस्वस्य पिति कृति तुक् [D] | तुक् comes only after a short vowel; विश् ends in a consonant |
 | 4 | प्रविश्य + सुँ → प्रविश्य | 1.1.40 [D] · 2.4.82 [D] | an avyaya: the ending after it is deleted |
@@ -1972,7 +1975,7 @@ Timed narration; Sanskrit terms carry IPA cues in [brackets], and the narrator f
   573 → 580 → 586 → 591 → 591.
 - **Glossary:** no new term. Hindi forms as used in §7: कृदन्त, कृत्, इत्, गुण, अनुनासिक, सम्प्रसारण,
   पूर्वकालिक कृदन्त, उपसर्ग, तुमुन्, कर्ता, तद्धित, वृद्धि, समास, व्युत्पत्ति, प्रातिपदिक, विभक्ति, कर्म,
-  तृतीया, प्रथमा, एकवचन, पुंलिङ्ग, परम्परा, तथ्य.
+  तृतीया, प्रथमा, एकवचन, पुल्लिंग, परम्परा, तथ्य.
 - **Register audit:** FACT ×4 callouts holding Whitney's lines as lessons 1–4 printed them (§5: §952,
   §960; §989, §990, §992, §968, §943; §1203, §1204, §1230, §1237, §1239; §1249) · HISTORY ×1 (§4, the
   Hitopadeśa's date, keyed and hedged) · TRADITION ×1 callout (§4: kṛt, taddhita, samāsa; the rules,

@@ -201,8 +201,8 @@ The 1.x book's participle card (p. 104) calls क्त the "past passive partic
 [verb]ed". That is right for a verb that takes an object —
 मया पुस्तकं पठितम् (mayā pustakaṃ paṭhitam) "the book (was) read by me" — and wrong for a verb of
 motion or one with no object: गतः is "gone", not "been gone" (Whitney §952a). The lesson keeps the
-English name and states its condition. It corrects two more 1.x lines: the "future participle" of
-p. 105 (IR-024; §15 (4)), and p. 96's "Sutra 8.2.39: झलां जश् झशि" (IR-017, second half): in the data file 8.2.39 is झलां जशोऽन्ते and
+English name and states its condition. It corrects three more 1.x lines: the "future participle" of
+p. 105 (IR-024; §15 (4)); p. 96's 8.2.30 lines (§8 Step 3); and p. 96's "Sutra 8.2.39: झलां जश् झशि" (IR-017, second half): in the data file 8.2.39 is झलां जशोऽन्ते and
 8.4.53 is झलां जश् झशि — the rule that makes the ब् of लब्ध; with 8.2.40, which makes its ध, it
 stands on the card [K] (§15, the card rules; §12).
 
@@ -259,7 +259,7 @@ unjoined.
 तरह।
 दूसरा — गम्, मन्, हन् जैसी धातुओं का अनुनासिक, यानी नाक से बोला जाने वाला अन्तिम व्यञ्जन, गिर जाता
 है, सूत्र 6.4.37: गत, मत, हत। यही आज के पहले प्रश्न का उत्तर है — गत में गम् का म् क्यों नहीं।
-तीसरा — वच्, स्वप्, यज् में **सम्प्रसारण** होता है, सूत्र 6.1.15: अन्तःस्थ व्यञ्जन व् अपने स्वर उ में
+तीसरा — वच्, स्वप्, यज् में **सम्प्रसारण** होता है, सूत्र 6.1.15: अन्तःस्थ व्यञ्जन अपने स्वर में बदलता है; वच् और स्वप् का व् अपने स्वर उ में
 बदल जाता है — उक्त, सुप्त। उक्त में एक नियम और लगता है: त से पहले च् क् बन जाता है, सूत्र 8.2.30
 चोः कुः।
 
@@ -274,11 +274,11 @@ unjoined.
 पठितवान्।
 
 **वर्तमान कृदन्त: शतृ और शानच्।** "करता हुआ" के लिए पाणिनि लट् के स्थान पर शतृ और शानच् रखते हैं —
-सूत्र 3.2.124। शतृ परस्मैपद क्रियाओं के लिए है, और उससे -अत् बचता है; शानच् आत्मनेपद क्रियाओं के
+सूत्र 3.2.124, एक शर्त के साथ: जब कृदन्त प्रथमा के अलावा किसी और विभक्ति वाले शब्द से मेल खाए; काशिका जोड़ती है कि कभी-कभी प्रथमा वाले शब्द से भी। कहानियों वाला प्रयोग, जिसमें कृदन्त प्रथमा वाले कर्ता से मेल खाता है — जैसे नीचे का बालको ग्रामं गच्छन्हसति — एक और नियम पर टिका है। शतृ परस्मैपद क्रियाओं के लिए है, और उससे -अत् बचता है; शानच् आत्मनेपद क्रियाओं के
 लिए, और उससे -आन। अ में समाप्त होने वाले अङ्ग के बाद -आन की जगह -मान आता है: लभमानः — "पाता हुआ"।
 कुर्वाणः में -आन ही है।
 -अत् वाला रूप बनाने का एक सीधा तरीका है: लट् का प्रथम पुरुष बहुवचन लीजिए और उसका -इ हटा दीजिए।
-गच्छन्ति से गच्छन्त्-, और उससे गच्छन् "जाता हुआ" — पुंलिङ्ग, प्रथमा, एकवचन; बहुवचन गच्छन्तः।
+गच्छन्ति से गच्छन्त्-, और उससे गच्छन् "जाता हुआ" — पुल्लिंग, प्रथमा, एकवचन; बहुवचन गच्छन्तः।
 सप्तमी एकवचन गच्छति है — देखने में क्रिया गच्छति जैसा, पर दूसरा शब्द। बालको ग्रामं गच्छन्हसति —
 "लड़का गाँव जाता हुआ हँसता है"।
 
@@ -296,8 +296,8 @@ unjoined.
 
 The recipe of this volume, once more: forms you own, the question they raise, the tools that answer
 it, the derivation with the teacher, the tools run by you, then production. Today's owned forms are
-कृत and गत from Volume 1, मया कृतम् from Volume 3's R2, and चरन्, which v4.c03.l02 said you would read
-here. The question is the Hook's: why गत, with no म्? Today's one grammar point: an affix after a root
+कृत and गत from Volume 1 and मया कृतम् from Volume 3's R2; चरन्, which v4.c03.l02 said you would read
+here, is read in §13. The question is the Hook's: why गत, with no म्? Today's one grammar point: an affix after a root
 that is not a verb ending is a kṛt (3.1.93). Two kṛt affixes make the participles of this lesson: the
 niṣṭhā क्त/क्तवतु for the past (3.2.102), and शतृ/शानच् in place of laṭ for "while doing" (3.2.124).
 The क् of क्त decides the root's shape: no guṇa (1.1.5), the nasal of गम् gone (6.4.37), व् of वच् → उ
@@ -366,7 +366,7 @@ No इट् in कृत and गत: both roots take none before क्त [a l
 while पठ् does — पठित, by 7.2.35 [D, owned], as in पठिष्यति. Three owned tools stand behind
 these steps:
 
-- **Re-read [owned]: 3.4.114 आर्धधातुकं शेषः** [D, c03.l05] — "Every other affix after a root (not a
+- **Re-read [owned]: 3.4.114 आर्धधातुकं शेषः** [D, c03.l05]. Bracket line, as c03.l05 printed it: [carried (data file): —] [headings (data file): प्रत्ययः, 3.1.1; परश्च, 3.1.2; धातोः, 3.1.91] (further headings: Teacher Notes). English: "Every other affix after a root (not a
   tiṅ, not ś-marked) is called ārdhadhātuka." क्त is neither a tiṅ nor ś-marked: ārdhadhātuka.
 - **Re-read [owned]: 7.2.35 आर्धधातुकस्येड् वलादेः** [D, c03.l05]. Bracket line, as c03.l05 printed
   it: [carried (data file): —] [headings (data file): अङ्गस्य, 6.4.1]. English: "An ārdhadhātuka affix
@@ -399,7 +399,7 @@ both niṣṭhā forms.
 
 चोः "in place of a c-row sound", कुः "a k-row sound" — Chapter 1's case code. The two carried words
 give the two places, and the Kāśikā gives both cases: before a jhal, and at the end of a pada. उक्त is
-the first case: च् before त → क्; वाक्, yours since Volume 2, is the second: वाच् at a pada's end. The
+the first case: च् before त → क्; वाक्, yours since v1.c05.l01, is the second: वाच् at a pada's end. The
 rule stands in 8.2, so it comes last in the derivation, after the samprasāraṇa and the ending: उच्त → उक्त.
 
 > **The 1.x page, corrected in the open.** The 1.x book's pratyāhāra page (p. 96) printed: "Sutra
@@ -424,7 +424,7 @@ The -त form is an adjective: it takes its noun's gender, number and case, by V
 masculine as राम, the feminine in -ता as कमला, the neuter as वन. गतः, गता, गतम्; पठितः, पठिता, पठितम्.
 The -तवत् form is ✓ in its four nominatives: -वान्, -वती, -वत्, and the masculine plural -वन्तः.
 
-Card line [K]: 3.4.72 — the -त of a verb of motion or with no object is for the doer (§15, the card
+Card line [K]: 3.4.72 — the -त of a verb of motion or with no object is for the doer as well (§15, the card
 rules); it is read off the card, never asked. What is asked is the frame, a fact of the language. The
 feminine -ता: the affix of its -आ is lesson 3's [4.1.4, preview: l03].
 
@@ -455,8 +455,8 @@ between root and affix.
 
 A shortcut for the -अत् stem: take the 3rd plural present and drop its -इ — गच्छन्ति → गच्छन्त्-:
 गच्छन् [m. nom. sg.], गच्छन्तः [m. nom. pl.]; the weak stem without न्, गच्छत्-, gives the locative
-singular गच्छति — the same letters as the verb गच्छति, another word. The shortcut holds for every verb
-on the card; ददति → ददत्- is listed, ◐ — Whitney §444: the class-3 participle has no न्. Derivation
+singular गच्छति — the same letters as the verb गच्छति, another word. The shortcut holds for every parasmaipada verb
+on the card [an Ā verb takes -मान or -आन, not -अत्]; ददति → ददत्- is listed, ◐ — Whitney §444: the class-3 participle has no न्. Derivation
 (c) of §13 shows गच्छन् step by step; no task asks it (its अ + अ → अ is c06.l04's rule).
 
 ### Step 6 — the inventory (IR-024)
@@ -600,7 +600,7 @@ lines of its sūtras are in §8 Steps 1–2.
 | 0 | गम् + क्त | 3.2.102 [D] · 1.1.26 [D] | the niṣṭhā क्त, for past time |
 | 1 | गम् + त | 1.3.8 [B] · 1.3.9 [B] | क् a marker; it goes |
 | 2 | गम् + त — no इट् | 3.4.114 [D] · 7.2.35 [D] · labelled: गम् takes no इट् before क्त [Teacher Notes] | the इट् of गमिष्यति came from 7.2.58, which is for an affix beginning with स् |
-| 3 | ग + त | 6.4.37 [D] | before a k-marked affix beginning with a jhal, the nasal of गम्, a root taught unaccented, drops |
+| 3 | ग + त | 6.4.37 [D] | before a k-marked affix beginning with a jhal, the nasal of गम्, one of the six roots the Kāśikā names, drops |
 | 4 | गत + सुँ → गतस् → गतरुँ → गतः | marked (l04: 1.2.46) · 8.2.66 [D] · 8.3.15 [D] | the masculine nominative singular: स् → रुँ → visarga |
 | 5 | **गतः** | — | joined: रामो वनं गतः |
 
@@ -635,7 +635,7 @@ Both items are §18 exercise 3, homework, in the same table form; the keys are i
 
 Write Step · String · Sūtra; the gloss in "What happens" is optional before Chapter 6. The roots'
 entries are वच परिभाषणे, the root of ब्रवीति's other forms, and पठ व्यक्तायां वाचि [c03.l01]. Both end
-forms are yours: उक्तम् in the Hitopadeśa's *tathā coktam* "and so it is said", पठितम् in model
+forms are yours: उक्तम् in तेन उक्तम् "said by him", on Volume 3's R2 card [v3.c02.l05], पठितम् in model
 sentence 2.
 
 ### Model sentences 1–6
@@ -677,7 +677,7 @@ The joins: रामः वनम् → रामो वनं, बालकः
 before a voiced sound → ओ; वनम्, पुस्तकम्, कार्यम्, ग्रामम्, पान्थम्, धनम्, लब्धम् → ं before a consonant;
 गच्छन् हसति → गच्छन्हसति, तिष्ठन् पान्थम् → तिष्ठन्पान्थम् — न् before a consonant, written together; the
 visarga of सरः before त → स् inside the compound, सरस्तीरे, by the visarga map; व्याघ्रः सरस्तीरे keeps its
-visarga before स. No other seam. The ण of मूर्खेण is Chapter 2's 8.4.1–2: र, then the k-row ख and the
+visarga before स; सः कार्यम् → स कार्यं — सः before a consonant → स. No other seam. The ण of मूर्खेण is Chapter 2's 8.4.1–2: र, then the k-row ख and the
 vowel between, then न. Sentence 6 is the plan's, its order kept: the doer last, for weight.
 
 ### The reading: the Hitopadeśa
@@ -758,7 +758,7 @@ twice, at the end of the track).
 
 Three notes. **वृद्धः** is a participle that has become a word: the -त of वर्धते "grows", it means
 "old", and as a noun "an old man" — so it is headworded and counts once, where वृद्धवान् and वर्धमानः,
-built by today's pattern, count nothing. **सरः** is your first s-stem headword: today only its
+built by today's pattern, count nothing. **सरः** is an s-stem, as मनः [v1.c03.l04], the pause form of मनस्, is: today only its
 nominative and accusative singular and its compound form सरस्- are yours; the s-stems as a family are
 lesson 3 of Chapter 5's. **सुवर्णम् and कङ्कणम्** stand together in the reading as one compound,
 सुवर्णकङ्कणम्, of two owned members — and a compound of owned members counts nothing more (rule 10).
@@ -907,7 +907,7 @@ participles the grammar makes, with the affix Pāṇini gives each, and says whi
 | -त, motion or no object | of motion, or with no object | the doer | nominative | रामो वनं गतः (rāmo vanaṃ gataḥ) · सीता वनं गता (sītā vanaṃ gatā) |
 | -तवत् | any verb | the doer | nominative | स कार्यं कृतवान् (sa kāryaṃ kṛtavān) · सा कार्यं कृतवती (sā kāryaṃ kṛtavatī) |
 
-The frame is a fact of the language (Whitney §952, §960), asked as such. Pāṇini's rule for the second
+The frame is a fact of the language (Whitney §952, §960; the instrumental doer, §282a), asked as such. Pāṇini's rule for the second
 row, 3.4.72, is on the card below [K] and is never asked.
 
 ### The card rules [K] — looked up, never assessed
@@ -915,7 +915,7 @@ row, 3.4.72, is on the card below [K] and is never asked.
 Each rule makes a shape you take from the tables; the shape is yours, the rule is read here.
 
 - **K — 3.4.72 गत्यर्थाकर्मकश्लिषशीङ्स्थाऽऽसवसजनरुहजीर्यतिभ्यश्च** — "The क्त of a root of motion, of a
-  root with no object, and of श्लिष्, शी, स्था and the other roots it names, is for the doer." The
+  root with no object, and of श्लिष्, शी, स्था and the other roots it names, is for the doer as well" — by its च, the Kāśikā says, the -त keeps the uses it had before. The
   Kāśikā's own example: *gato devadatto grāmam* "Devadatta has gone to the village". [REF:ashtadhyayi
   3.4.72]; [REF:kashika 3.4.72]
 - **K — 7.2.82 आने मुक्** — "Before -आन, an aṅga ending in अ takes the augment म्": लभ + आन → लभमान.
@@ -961,8 +961,8 @@ Each rule makes a shape you take from the tables; the shape is yours, the rule i
 
 **Previewed:** the rest of the -अत् and -वत् cells (c05.l03); the passive construction proper, with the
 gerundive (c05.l01); the nominal base, 1.2.46 (l04). **Deferred:** the future and perfect participles
-(◐, the inventory card only); the absolutive, the infinitive and the agent noun (l02). **Payoff:** कृत,
-गत and मृत of Volume 1 are now made; R2's मया कृतम् is built; तेन उक्तम्, the Hitopadeśa's *tathā coktam*,
+(◐, the inventory card only); the absolutive, the infinitive and the agent noun (l02). **Payoff:** कृत and
+गत of Volume 1 are now made, and मृत [v1.c02.l03] is explained — no guṇa before the k-marked क्त; R2's मया कृतम् is built; तेन उक्तम्, the Hitopadeśa's *tathā coktam*,
 is उक्तम्; चरन्, promised by v4.c03.l02, is read in the Hitopadeśa.
 
 ### (6) Paradigm ledger (v4.c04.l01)
@@ -1203,7 +1203,7 @@ peeking mid-quiz.
 **Quiz.**
 
 1. (b) पठितम् — FACT: with a verb that takes an object, the -त form agrees with the thing done,
-   पुस्तकम्, neuter, and the doer, मया, stands in the instrumental (§8 Step 4) [REF:whitney1889 §952].
+   पुस्तकम्, neuter, and the doer, मया, stands in the instrumental (§8 Step 4) [REF:whitney1889 §952]; [REF:whitney1889 §282].
    ((a) पठितः is masculine, and पुस्तकम्, the thing done, is neuter — said of the doer, it is §12
    mistake 1; (c) पठितवान् agrees with the doer and needs it in the nominative: अहं पुस्तकं पठितवान्.)
 2. (a) गता — FACT: गम् is a verb of motion, so the -त agrees with the doer, सीता, feminine (§8 Step 4;
@@ -1324,7 +1324,8 @@ old, bathed, with kuśa-grass in his hand, on the shore of a lake: वृद्�
 > before त, by 8.2.30. **Two frames:** with an object the -त agrees with the thing done, the doer in the
 > instrumental — मया पुस्तकं पठितम्; with motion or no object it agrees with the doer — रामो वनं गतः;
 > -तवत् always agrees with the doer — स कार्यं कृतवान्. **While doing:** शतृ and शानच् in place of laṭ
-> (3.2.124): the 3rd plural less its -इ — गच्छन्ति → गच्छन्, गच्छन्तः, locative गच्छति; -मान after an
+> (3.2.124), agreeing with a word not in the nominative — with a nominative, the stories' use, by a
+> further rule; the -अत् stem: the 3rd plural less its -इ — गच्छन्ति → गच्छन्, गच्छन्तः, locative गच्छति; -मान after an
 > -अ stem, लभमानः, -आन otherwise, कुर्वाणः. **The inventory:** present and past ✓; future करिष्यन् and
 > the perfect ◐; the gerundive ○. **The 1.x pages:** क्त is "passive" only with an object; the
 > "future participle" is करिष्यन्, not शप् + य; 8.2.39 is झलां जशोऽन्ते. **The ledger:** eight new —
@@ -1414,7 +1415,7 @@ the GRETIL e-text, IAST as the e-text has it, every correction listed and none o
   "The kta after roots meaning motion, roots with no object, and śliṣ and the rest is for the doer."
 - **7.2.82** (lines 71174–71176): *āne parato 'ṅgasyātaḥ mugāgamo bhavati / pacamānaḥ / yajamānaḥ* —
   no correction.
-- **3.3.14** (lines 20599–20604): *lṛṭaḥ sthāne satsañjñau śatṛśānacau vā bhavataḥ …
+- **3.3.14** (lines 20599–20606): *lṛṭaḥ sthāne satsañjñau śatṛśānacau vā bhavataḥ …
   kariṣyantaṃ devadattaṃ paśya / kariṣyamāṇaṃ devadattaṃ paśya* — no correction; the source of IR-024's
   correction.
 - **8.2.40** (lines 78961–78963): *jhaṣa uttarayoḥ takārathakārayoḥ sthāne dhakāraḥ ādeśo bhavati,
@@ -1445,20 +1446,24 @@ it, with the corrections listed (none other is made). Their sense gives the Engl
   bhavati jhalādau kṅiti pratyaye parataḥ / … anudāttopadeśā anunāsikāntā
   yamiraminamigamihanimanyatayaḥ* — no correction. The list of six roots is paraphrased in §8 Step 2.
 - **On 8.2.30** (lines 78707; 78712–78713): *cavargasya kavargādeśo bhavati jhali parataḥ, padānte ca /
-  … vaktā / vaktum* — no correction. Its examples for the pada-end case are not the course's; वाक् is.
+  … vaktā / vaktum* — no correction. After *vaktum* its examples run on to the pada-end case, वाक् among them: the course's example is the Kāśikā's own.
 - **On 6.1.15** (lines 51504; 51508–51511; 51525): *teṣāṃ vacisv api yajādīnāṃ kiti pratyaye parataḥ
   samprasāraṇam bhavati / … vaci - uktaḥ / uktavā / svapi - suptaḥ / suptavān / … vada - uditaḥ* — read
   *vacisv api* as *vacisvapi-* and *uktavā* as *uktavān*. The source of उदित on the kṛt card.
 
 **The bracket lines** of §8 are the chapter's, generated from the data file's carried-word and heading
-fields and copied character by character; 1.1.5 and 7.2.35 keep the bracket lines Chapter 3 printed.
+fields and copied character by character; 1.1.5, 7.2.35 and 3.4.114 keep the bracket lines Chapter 3 printed.
+The headings they do not print by name, "(further headings: Teacher Notes)": under 3.1.93, 3.2.102,
+3.2.124 and 3.4.114 the data file also lists आद्युदात्तश्च, 3.1.3 (accent: Volume 5); under 6.4.37,
+असिद्धवदत्राभात्, 6.4.22; under 8.2.30, पदस्य, 8.1.16, and पूर्वत्रासिद्धम्, 8.2.1. They are not tools and
+enter no count.
 
 **The policy on forms**, said to the teacher: लब्ध, the -मान forms and the active गतः are scored as
 forms and uses of the language (Whitney; Apte); their card rules — 8.2.40 and 8.4.53, 7.2.82, 3.4.72 —
 are never asked. No derivation or rule item requires a step a K rule makes. This is the chapter's
 policy, settled by the editor.
 
-**Payoff (said in class, one line each):** कृत, मृत [v1.c02.l03] and गत [v1.c03.l01] are now made; मया
+**Payoff (said in class, one line each):** कृत [v1.c02.l03] and गत [v1.c03.l01] are now made, and मृत [v1.c02.l03] is explained — no guṇa before the k-marked क्त; its verb is not on the kṛt card, so the form is read, not made; मया
 कृतम् [R2, v3.c02.l05] is built; तेन उक्तम्, the Hitopadeśa's *tathā coktam*, is उक्तम्; मुक्तः [v2.c06.l02]
 is मुच् + क्त with 1.1.5 and 8.2.30 — the learner's tools alone; बद्धः [v2.c06.l02] and युक्तः need
 Teacher-Notes rules (6.4.24 with the card's 8.2.40 and 8.4.53; 8.4.55), as c03.l03 promised for युक्तः;
@@ -1513,7 +1518,7 @@ doers. Fourth, the locative singular गच्छति read as the verb: in Ste
 same letters, and that no exercise of today asks the locative.
 
 **Differentiation.** Fast learners: why does पठ् take इट् before क्त when कृ does not (the Teacher-Notes
-rule 7.2.10 names roots taught unaccented)? Where does the ष of दृष्ट come from — the श् of दृश्
+rule 7.2.10, above, gives the answer)? Where does the ष of दृष्ट come from — the श् of दृश्
 before a jhal, by a Teacher-Notes rule, 8.2.36, and the ट after it by 8.4.41? Learners who struggle:
 give them the forms table of §15 (1) with the -त column filled; they write only the -तवत् and the
 present participle.
@@ -1532,8 +1537,8 @@ v3.c04.l02 (भोः before a voiced consonant → भो, ✓); v3.c04.l03 (8.
 
 > A clean typographic diagram, two colours plus grey, monochrome-safe, Noto Sans Devanagari. Centre:
 > one root box, "गम्". Two arrows leave it. The upper arrow carries a card "क्त", its "क्" lit in the
-> accent colour; it ends at the word "गतः" and the caption "done · किया हुआ". The lower arrow carries a
-> card "शतृ", its "श्" and "ऋ" greyed as markers; it ends at "गच्छन्" and the caption "doing · करता
+> accent colour; it ends at the word "गतः" and the caption "done: the past — गतः, gone · गया हुआ". The lower arrow carries a
+> card "शतृ", its "श्" and "ऋ" greyed as markers; it ends at "गच्छन्" and the caption "doing: the present — गच्छन्, going · जाता
 > हुआ". Behind the lit "क्", three small doors in a row, each with a short label: "no guṇa — कृत",
 > "the nasal gone — गत", "व् → उ — उक्त". Footer: "क्तः शतृ — done and doing".
 
@@ -1566,7 +1571,7 @@ the cue, not the English spelling.
 - **00:10** Before that k, the nasal of gam drops: gata [gɐt̪ɐ], "gone" — and with its ending, gataḥ
   [gɐt̪ɐh].
 - **00:22** For "doing", the affix śatṛ [ɕɐt̪r̩] stands in place of the present: take gacchanti
-  [gɐt͡ɕt͡ɕʰɐn̪t̪i], drop its i, and you have gacchan [gɐt͡ɕt͡ɕʰɐn̪], "going".
+  [gɐt͡ɕt͡ɕʰɐn̪t̪i], drop its i — gacchant- [gɐt͡ɕt͡ɕʰɐn̪t̪] — and its nominative is gacchan [gɐt͡ɕt͡ɕʰɐn̪], "going".
 - **00:38** kta and śatṛ [kt̪ɐ ɕɐt̪r̩]: done, and doing.
 
 ## 26. Reel Script
@@ -1636,7 +1641,7 @@ the cue, not the English spelling.
   3.1.91, 3.2.84; Teacher Notes 7.2.10, 6.1.108, 7.4.40, 7.4.46, 8.2.36, 8.4.41, 6.4.24, 8.4.55, 6.1.73,
   6.1.97, 3.2.126, 3.4.70, 8.2.52 (looked up by script at drafting: all present, texts as printed); the
   seven bracket lines against the fact base's table; the Kāśikā lines of §22 at their line numbers,
-  with their corrections (re-read at drafting: 3.3.14's quoted words stand at lines 20599–20604), and
+  with their corrections (3.3.14's quoted words stand within lines 20599–20606, as the fact base's table records them), and
   the line on 3.2.126 at 19135–19137; Whitney §§444, 447, 584, 802, 952, 954, 959, 960, 961, 962,
   re-read at drafting (§952 and §960 quoted with their own ellipses; Whitney's own *māṁ* with ṁ is kept
   in the §5 callout as his spelling; §960's *gatavatī* "she has gone"); the eight headwords against Apte

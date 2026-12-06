@@ -21,9 +21,9 @@ first lesson takes कृत "done" and गत "gone" apart: an affix after a ro
 a kṛt (3.1.93); the niṣṭhā क्त and क्तवतु give the past participles (3.2.102, 1.1.26), and the क् of क्त
 decides the root's shape — no guṇa in कृत [1.1.5], the nasal of गम् gone in गत [6.4.37], व् → उ in उक्त
 [6.1.15, with 8.2.30]. Volume 3's R2 frame, मया कृतम्, is built, beside रामो वनं गतः and स कार्यं कृतवान्;
-the present participles in -अत् and -मान stand in place of laṭ (3.2.124), and the 1.x "future
+the present participles in -अत् and -मान stand in place of laṭ (3.2.124, when the participle agrees with a word not in the nominative), and the 1.x "future
 participle" of शप् + य is corrected by the participle inventory card. The second lesson builds the
-absolutive, -त्वा for the earlier of two actions with one doer (3.4.21) and -य in a compound not headed by नञ्, as after a prefix (7.1.37,
+absolutive, -त्वा for the earlier of two actions with one doer (3.4.21) and -य in a compound headed by an avyaya other than नञ्, as after a prefix (7.1.37,
 6.4.38, 6.1.71); the infinitive -तुम् for the purpose of another action (3.3.10); and the agent
 in -तृ — the k-marker's three jobs side by side, कृत्वा / कर्तुम्, गत्वा / गन्तुम्, उक्त्वा / वक्तुम्. Volume 3's R5
 card closes, and the 1.x lesson on the gerund and the infinitive is restored with two of its lines
@@ -90,7 +90,7 @@ By the end of this chapter the learner can:
 Ledger: 565 → 573 → 580 → 586 → 591 → 591 (26 ledger-new; the participles, absolutives, infinitives
 and agent nouns of owned verbs, the transparent taddhitas and the compounds of owned members never
 count; वृद्धः, आकर्णयति, दैवम्, स्वभावः and युद्धम् count once as lexicalised words). Tools added: 7 · 9 ·
-15 · 11 · 0 — 131 in the toolbox after the chapter (89 + 42). Cells drilled: 18 · 19 · 14 · 14 · 0.
+15 · 11 · 0 — 131 in the toolbox after the chapter (89 + 42). Cells drilled: 18 · 19 · 14 · 15 · 0.
 
 ## Assets manifest
 

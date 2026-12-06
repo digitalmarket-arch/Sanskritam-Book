@@ -75,7 +75,7 @@ rules like any other.
 | 4 | Give the vigraha of compounds of the four kinds and name the kind, and give the two readings of इन्द्रशत्रुः with their meanings. | चारों प्रकार के समासों का विग्रह देकर प्रकार बताएँ, और इन्द्रशत्रुः के दोनों अर्थ विग्रह सहित दें। |
 
 Objective 1 is built in §6, §8 Steps 1, 2 and 4, §13 and §15 (1), and tested in §18 (exercise 1,
-whose items 6–7 are the -राज kind) and §19 (Q1–Q3, Q6); objective 2 in §8 Step 3, §13 and §15 (4),
+whose items 6–7 are the -राज kind and item 9 the -सख kind) and §19 (Q1–Q3, Q6); objective 2 in §8 Step 3, §13 and §15 (4),
 tested in §18 (exercise 2) and §19 (Q4); objective 3 in §8 Steps 2–4 and §13, tested in §18
 (exercise 3) and §19 (Q5); objective 4 in §5, §8 Steps 5–6 and §15 (2)–(3), tested in §18 (exercise
 4) and §19 (Q7, Q8, Q10). Q9 checks a headword of §14.
@@ -119,7 +119,9 @@ and today that rule becomes yours.
 <details><summary>उत्तराणि · Station 0 key</summary>
 
 **Item 1.** एकता · गुरुत्वम् · बालत्वम् · धनवान् · श्रीमान् · बली — as lesson 3's taddhita table
-[its §15 (1)] prints them. Score /6: one point per word. Forms only: no rule is asked — the
+[its §15 (1)] prints them. Score /6: one point per word. The key prints the masculine; any ✓ nominative
+singular of lesson 3's tables scores, as in lesson 3's exercise-1 key — for the -वत् and -मत् words the
+feminine and the neuter too, lesson 1's -तवत् cells: धनवती, धनवत्; श्रीमती, श्रीमत्. Forms only: no rule is asked — the
 nominatives in -वान्, -मान् and -ई are read off lesson 3's table, whose cells are yours, and the
 rules that shape them are scored nowhere. A slip sends you to lesson 3 §15 (1).
 
@@ -128,18 +130,19 @@ rules that shape them are scored nowhere. A slip sends you to lesson 3 §15 (1).
 | Step | String | Sūtra | What happens |
 |---|---|---|---|
 | 0 | आ + गम् + क्त्वा | 3.4.21 समानकर्तृकयोः पूर्वकाले [Q] | the earlier of two actions with one doer: क्त्वा |
-| 1 | आ + गम् + ल्यप् | 7.1.37 समासेऽनञ्पूर्वे क्त्वो ल्यप् [D] · marked: आ + गम् make a compound — today's rule | in a compound whose first member is not नञ्, क्त्वा → ल्यप् |
+| 1 | आ + गम् + ल्यप् | 7.1.37 समासेऽनञ्पूर्वे क्त्वो ल्यप् [D] · marked: आ + गम् make a compound — today's rule | in a compound whose first member is an avyaya other than नञ्, क्त्वा → ल्यप् |
 | 2 | आ + गम् + य | 1.3.8 [B] · 1.3.3 [B] · 1.3.9 [B] | ल् and प् are markers |
 | 3 | आ + ग + य, or आ + गम् + य | 6.4.38 वा ल्यपि [D] | before ल्यप् the nasal loss of 6.4.37 is optional; for a root in म्, either |
-| 4 | आ + ग + त् + य, the first route; आ + गम् + य, the second: no तुक् | 6.1.71 ह्रस्वस्य पिति कृति तुक् [D] · 1.1.46 [D] · labelled: ल्यप् counts as a kṛt, as क्त्वा did (1.1.56, c06.l03) | after a short vowel, before a p-marked kṛt, the augment तुक् at the end of ग; its उ and क् markers; on the second route गम् ends in म्, not a short vowel: no तुक् |
-| 5 | आगत्य + सुँ → आगत्य; आगम्य + सुँ → आगम्य | 1.1.40 [D] · 2.4.82 [D] | an avyaya: the ending after it is deleted |
+| 4 | आ + ग + त् + य, the first route; आ + गम् + य, the second: no तुक् | 6.1.71 ह्रस्वस्य पिति कृति तुक् [D] · 1.1.46 [D] · labelled: ल्यप् counts as a kṛt, as क्त्वा did (1.1.56, c06.l03) | after a short vowel, before a p-marked kṛt, the augment तुक् at the end of ग; its क् a marker, its उ only for pronunciation; on the second route गम् ends in म्, not a short vowel: no तुक् |
+| 5 | आगत्य + सुँ → आगत्य; आगम्य + सुँ → आगम्य | marked: the word is a nominal base — 1.2.46, today's rule · 1.1.40 [D] · 2.4.82 [D] | an avyaya: the ending after it is deleted |
 | 6 | **आगत्य** or **आगम्य** | — | joined; the key accepts either route |
 
 Score /6: one point for each of steps 0–5 with its sūtra, the last line counted with step 5. Either
 route scores: आगत्य or आगम्य. The D rules — 7.1.37, 6.4.38, 6.1.71, 1.1.46, 1.1.40 and 2.4.82 — may
-be named by their gist ("ल्यप् for क्त्वा in a compound not headed by नञ्"); 3.4.21 [Q] and 1.3.8,
+be named by their gist ("ल्यप् for क्त्वा in a compound headed by an avyaya other than नञ्"); 3.4.21 [Q] and 1.3.8,
 1.3.3, 1.3.9 [B] by number or gist. Step 1's marked line scores as a marked line, "आ + गम् make a
-compound": its rule's number, 2.2.18, is not required — the rule is a tool from today on (§8 Step 5).
+compound": its rule's number, 2.2.18, is not required — the rule is a tool from today on (§8 Step 5);
+so does step 5's marked line, "the word is a nominal base", without 1.2.46's number.
 Step 4's labelled line scores with its label. A slip sends you to v4.c04.l02 §8 Step 3.
 
 **The prompts.** (1) राजन् is a pada before भिस्, and the न् at the end of a nominal base that is a
@@ -160,12 +163,12 @@ Step 5, where 2.2.18 makes आ + गम् a compound; v4.c02.l01 by prompt 1 �
 ऐतिहासिकः सन्दर्भः — where today's rules stand in the grammar, and two old commentaries on the
 compound.
 
-Most of today's eleven tools stand in Book 2 of the Aṣṭādhyāyī. 2.1.3 opens a heading that runs to
+Five of today's eleven tools stand in Book 2 of the Aṣṭādhyāyī. 2.1.3 opens a heading that runs to
 the rule before 2.2.38; 2.1.4, the next rule, opens a second heading inside it; and under both come
 the rules of the kinds — the tatpuruṣa section, which 2.1.22 names (a card line today), with 2.2.18
 and 2.2.19 near its end, and after it Volume 3's two quoted rules, 2.2.24 for the bahuvrīhi and
 2.2.29 for the dvandva. 2.4.71 stands in the last quarter of Book 2, eleven rules before c02.l01's
-2.4.82. The rest stand where their operations belong: 1.2.46 in Book 1, beside 1.2.45, the card rule
+2.4.82. The other six stand where their operations belong: 1.2.46 in Book 1, beside 1.2.45, the card rule
 of c02.l01; 1.1.64, a definition, also in Book 1; 3.2.97 among the kṛt rules of Book 3, under the
 heading भूते "in past time"; 6.4.143 in Book 6, under c02.l03's heading अङ्गस्य; 5.4.91 near the end
 of Book 5, among the affixes that come at a compound's end; and 6.3.46 in the third quarter of Book 6.
@@ -234,7 +237,7 @@ tradition's tatpuruṣa, his possessive its bahuvrīhi (v3.c05.l04 §5), and the
 the Vedic accent: on the last syllable of the tatpuruṣa, on the first member of the bahuvrīhi.
 According to Pāṇini the same, in two card rules (§8 Step 6). The two accounts pick out the same
 forms. The quiz asks Whitney's as FACT, Pāṇini's only "According to Pāṇini …", and of the accent
-only the meaning; no accent mark is printed in this course before Volume 5.
+only the meaning; no accent mark is printed in this lesson, and accent is Volume 5's.
 
 > **The 1.x glosses, corrected in the open (IR-026).** The 1.x book printed: 'With one accent →
 > "May Indra's slayer prosper" (Tatpuruṣa) / With different accent → "May the slayer of Indra
@@ -251,7 +254,7 @@ only the meaning; no accent mark is printed in this course before Volume 5.
 the gloss.
 
 > राज्ञः पुरुषो राजपुरुषः। पदद्वयमेकः शब्दो भवति। (rājñaḥ puruṣo rājapuruṣaḥ. padadvayam ekaḥ śabdo bhavati.)
-> राज्ञः पुरुषः राजपुरुषः। पद-द्वयम् एकः शब्दः भवति। (rājñaḥ puruṣaḥ rājapuruṣaḥ. pada-dvayam ekaḥ śabdaḥ bhavati.)
+> राज्ञः पुरुषः राज-पुरुषः। पद-द्वयम् एकः शब्दः भवति। (rājñaḥ puruṣaḥ rāja-puruṣaḥ. pada-dvayam ekaḥ śabdaḥ bhavati.)
 > "The king's man: राजपुरुषः. Two padas become one word." — राजा का आदमी — राजपुरुषः। दो पद एक शब्द
 > बन जाते हैं।
 
@@ -290,8 +293,9 @@ one.
 **राजन् का न् कहाँ गया?** विभक्ति हट जाने पर भी राजन् पद ही रहता है, क्योंकि हटे हुए प्रत्यय का
 प्रभाव बना रहता है — यह नियम शिक्षक-टिप्पणी में है। और पद के अन्त में प्रातिपदिक का न् गिर जाता है
 — सूत्र 8.2.7, जिसे आपने इसी खण्ड के दूसरे अध्याय में राजा और राजभिः में देखा था। इसलिए राजपुरुषः
-बनता है, \*राजन्पुरुषः नहीं; और जन्मदिनम्, \*जन्मन्दिनम् नहीं। यह सूत्र अष्टाध्यायी के आठवें अध्याय
-का है, इसलिए व्युत्पत्ति में बाकी नियमों के बाद आता है।
+बनता है, \*राजन्पुरुषः नहीं; और जन्मदिनम्, \*जन्मन्दिनम् नहीं। यह सूत्र आठवें अध्याय के दूसरे पाद
+का है, और अष्टाध्यायी के अन्तिम तीन पादों के नियम पहले के सब नियमों के बाद लगते हैं; इसलिए व्युत्पत्ति में
+यह बाद में आता है।
 
 **जलज: जल में जन्मा।** जलज आप पहले खण्ड से जानते हैं — कमल। जले जायते इति जलजम् — "जो जल में जन्म
 लेता है"। यहाँ कृत् प्रत्यय और समास साथ-साथ बनते हैं। जब सप्तमी में कोई शब्द साथ हो — उसे उपपद
@@ -338,7 +342,7 @@ Your three prompts brought these back, with the Hook's:
 | owned form | where owned | its parts | what it raises |
 |---|---|---|---|
 | विद्यालयः | v1.c06.l01; its vigraha, v3.c05.l04 | विद्यायाः आलयः | where did the ending of विद्यायाः go? |
-| राजा · राजभिः · राज्ञा | v4.c02.l01 | राजन् + an ending | 8.2.7 drops a pada-final न् |
+| राजा · राजभिः · राज्ञा | v4.c02.l01 | राजन् + an ending | 8.2.7 drops the pada-final न् of a nominal base |
 | जलज · खग | v1.c03.l02 · v1.c03.l01; upapada on v3.c05.l04's card [◐] | जले जायते इति · "sky-goer" | a kṛt and a compound at once |
 | कपोतानां नृपः | v3.c05.l04, model sentence 2 | the dove-king's title, two words | -राज at a compound's end: this chapter's |
 | सुप्रभातम् | v2.c01.l03; the label प्रादि, v3.c05.l04 | सु + प्रभातम् | the label's kind |
@@ -392,7 +396,7 @@ English: "A word ending in a kṛt or a taddhita, and a compound, are also calle
 प्रातिपदिकम् is carried from 1.2.45, the card rule of c02.l01 that names a meaningful form, neither
 root nor affix, a prātipadika, a nominal base. 1.2.46 adds three more: a word in a kṛt (lessons 1–2:
 कृत, गत्वा), a word in a taddhita (lesson 3: एकता) and a compound. It is the rule that the marked
-lines of lessons 1 and 3 pointed to — "(l04: 1.2.46)" in lesson 1, "(l04: 1.2.46, 2.4.71)" in lesson 3.
+lines of lessons 1–3 pointed to — "(l04: 1.2.46)" in lessons 1 and 2, "(l04: 1.2.46, 2.4.71)" in lesson 3.
 The Kāśikā's examples include कर्ता, a kṛt word of lesson 2, and today's राजपुरुषः.
 
 **4. The endings inside go — D, 2.4.71 सुपो धातुप्रातिपदिकयोः** (supo dhātuprātipadikayoḥ).
@@ -546,7 +550,7 @@ compound is a tatpuruṣa." [REF:ashtadhyayi 2.2.18]; [REF:kashika 2.2.18]
 compounds. सुप्रभातम्, owned since v2.c01.l03, is सु + प्रभातम्, and प्रभातम् "dawn" is itself a word of
 this kind: the label प्रादि that v3.c05.l04 gave सुप्रभातम् is this rule's kind. The gati words, a
 prefix or a particle joined to a verb (Teacher Notes), make compounds such as ऊरीकृत्य "having
-accepted" and स्वीकृत्य "having made one's own" [◐, glossed]: being compounds, they take -य, not -त्वा,
+accepted" and स्वीकृत्य "having made one's own" [◐, glossed]: being compounds whose first member is an avyaya, they take -य, not -त्वा,
 by lesson 2's 7.1.37. And 2.2.18 is the rule that made आ + गम् a compound in lesson 2's आगत्य: the
 marked line of its Step 1.
 
@@ -578,8 +582,8 @@ What is asked is the meaning only: इन्द्रस्य शत्रु�
 
 Now run the tools yourself (§18 exercise 3, at home): जन्मनः दिनम् → जन्मदिनम्, the n-stem first member
 of Step 2 again; पङ्के जायते इति → पङ्कजम्, Step 3 with lesson 2's पङ्कः; महान् राजा → महाराजः, Step
-4's two rules together. Exercises 1 and 2 make the forms the tools now produce: eight genitive
-tatpuruṣas, two of them in -राज, and six compounds in -ज. Exercise 4 files Volume 3's kinds and reads
+4's two rules together. Exercises 1 and 2 make the forms the tools now produce: nine genitive
+tatpuruṣas, two of them in -राज and one in -सख, and six compounds in -ज. Exercise 4 files Volume 3's kinds and reads
 इन्द्रशत्रुः both ways. §16 is a dialogue built from the same tools, read aloud at home in both roles,
 and §17 continues the serial.
 
@@ -600,8 +604,10 @@ word by word, with a breath between; then the compound as one word, with none:
 4. महान् राजा /mɐɦɑːn̪ ɾɑːd͡ʑɑː/ — महाराजः /mɐɦɑːɾɑːd͡ʑɐh/
 5. जन्मनः दिनम् /d͡ʑɐn̪mɐn̪ɐh d̪in̪ɐm/ — जन्मदिनम् /d͡ʑɐn̪mɐd̪in̪ɐm/
 
-The compound is shorter than its vigraha by exactly what the rules removed: the ending of the first
-word in all five, the न् of राजन् and जन्मन् in 1 and 5, the अन् of जन् in 2.
+Between each vigraha and its compound stand the rules of §8: the ending of the first word is deleted
+in all five; the न् of राजन् and जन्मन् drops in 1 and 5; in 2 the root जन्, which the vigraha shows as
+जायते, loses its ṭi अन् before ड; in 3 and 4 टच् gives the final अ, the अन् of राजन् gone before it; and
+in 4 महत् becomes महा.
 
 **Drill 2 — the markers, named and never sounded** (in class, Steps 2–4). Read each line, naming the
 marker and never putting it into the word:
@@ -713,7 +719,7 @@ and model sentences 3–6.
 
 The vigraha's राज्ञः, derived on the spot from the owned tools (§8 Step 2): राजन् + ङस् → bha before
 the vowel-initial ending (1.4.18) → the अ of अन् drops (6.4.134) → राज्न् + अस् → ञ् for न् after ज्
-(8.4.40, owned) → **राज्ञः** (8.2.66, 8.3.15).
+[8.4.40, owned] → **राज्ञः** [8.2.66, 8.3.15].
 
 ### Derivation (b)
 
@@ -778,7 +784,7 @@ of lotus" (Monier-Williams), with lesson 2's पङ्कः; महाराज
 Model sentences 1 and 2 are in §6. Each printed joined, its pause form beneath, then the gloss.
 
 > कपोतानां राजा कपोतराजः। (kapotānāṃ rājā kapotarājaḥ.)
-> कपोतानाम् राजा कपोतराजः। (kapotānām rājā kapotarājaḥ.)
+> कपोतानाम् राजा कपोत-राजः। (kapotānām rājā kapota-rājaḥ.)
 > "The king of the doves: the dove-king." — कबूतरों का राजा — कपोतराजः।
 
 > प्रभाते मन्त्री नृपाय वार्तां कथयति। (prabhāte mantrī nṛpāya vārtāṃ kathayati.)
@@ -786,7 +792,7 @@ Model sentences 1 and 2 are in §6. Each printed joined, its pause form beneath,
 > "At dawn the minister tells the king the news." — सुबह मंत्री राजा को समाचार सुनाता है।
 
 > मम जन्मदिनं श्वः। (mama janmadinaṃ śvaḥ.)
-> मम जन्मदिनम् श्वः। (mama janmadinam śvaḥ.)
+> मम जन्म-दिनम् श्वः। (mama janma-dinam śvaḥ.)
 > "My birthday is tomorrow." — मेरा जन्मदिन कल है।
 
 > स्वस्य भावः स्वभावः। (svasya bhāvaḥ svabhāvaḥ.)
@@ -808,7 +814,7 @@ lines are the same. A daṇḍa ends each.
 
 शब्दावली — Ledger 586 → 591 (5 ledger-new).
 
-Cells drilled: 14 (Ex 1: ग्रामजनः, नृपमन्त्री, देवपूजा, राजपुत्रः, राजगृहम्, मृगराजः, वानरराजः, जलतीरम्; Ex 2: समुद्रजम्, देशजः, गृहजः, नदीजः, अग्निजः, भूमिजः).
+Cells drilled: 15 (Ex 1: ग्रामजनः, नृपमन्त्री, देवपूजा, राजपुत्रः, राजगृहम्, मृगराजः, वानरराजः, जलतीरम्, राजसखः; Ex 2: समुद्रजम्, देशजः, गृहजः, नदीजः, अग्निजः, पर्वतजः).
 
 Tools added: 11 (2.1.3, 2.1.4, 2.4.71, 5.4.91, 1.2.46, 2.2.18, 2.2.19, 3.2.97, 6.4.143, 1.1.64, 6.3.46); toolbox 131.
 
@@ -840,7 +846,7 @@ of लब्ध on lesson 1's card, by the same card rules, and its verb is not 
 
 Ledger arithmetic: none of the five owned before; स्वभावः, a lexicalised tatpuruṣa, and युद्धम्, a
 lexicalised -त of युध्, count once (rules 10 and 18); the compounds of owned members made in the
-exercises count 0 (rule 10) — राजपुरुषः, जन्मदिनम्, कपोतराजः, महाराजः, the fourteen of the cells-drilled
+exercises count 0 (rule 10) — राजपुरुषः, जन्मदिनम्, कपोतराजः, महाराजः, the fifteen of the cells-drilled
 line and the rest; जलज and खग, counted in Volume 1, stay counted.
 
 Review words in sentence dress, no rows: राजा [राज्ञः], पुरुषः [पुरुषो], पदम् [पद-], द्वयम्, एकः, शब्दः,
@@ -851,14 +857,14 @@ Review words in sentence dress, no rows: राजा [राज्ञः], प�
 अहम्, पुस्तकम्, मकरः, समुद्रः [समुद्रस्य, समुद्रे], मध्यम्, गत [गतः], वानरः [वानरस्य, वानराणाम्],
 हृदयम् [हृदये], भयम्, नाम, मुख [मुखम्], यः [यस्य], पृच्छति, मित्रम् [मित्र], किमर्थम्, शीघ्रम्, गच्छति
 [गच्छसि], वदति, चिन्तयति, इदानीम्, ब्रवीति [वक्ष्यामि, वक्ष्यति], जन [जनः], देव [देवस्य], पूजा, गृहम्
-[गृहे], मृगः [मृगाणाम्], तीरम्, नदी [नद्याम्], अग्निः [अग्नौ], भूमि [भूम्याम्], महान्, नील [नीलः, नीलम्],
+[गृहे], मृगः [मृगाणाम्], तीरम्, सखा, नदी [नद्याम्], अग्निः [अग्नौ], पर्वत [पर्वते], महान्, नील [नीलः, नीलम्],
 कमल [कमलम्], सूर्यः, चन्द्र [चन्द्रः], बहु, धनम्, विद्या [विद्यायाः], आलयः, माता, पिता, मातापितरौ,
 शत्रुः, सिंहः, मूषकः, कण्ठः, नीलकण्ठः, विद्यालयः; lesson 2's पङ्कः [पङ्के].
 
 Labels, never vocabulary rows (rules 16, 20, 21): the affix names ङस्, ङि, आम्, सुँ, ड, टच्, क्त्वा,
 ल्यप्, तुक्; the saṃjñā टि; the case-ending list सुप्; the roots जन्, गम्, युध्; the -कार names डकार,
 टकार; every sūtra-internal or commentary form (सह, सुपा, सप्तम्याम्, जनेः, डः, उपपदम्, अतिङ्,
-राजाहस्सखिभ्यः, टेः …; the Kāśikā's उपसरजः, महत्पुत्रः, राजसखः). Display: इन्द्रः "Indra", a god's name,
+राजाहस्सखिभ्यः, टेः …; the Kāśikā's उपसरजः, महत्पुत्रः). Display: इन्द्रः "Indra", a god's name,
 and the glossed words of the verse of §4 [rule 12, rule 5]; भावः [glossed, §13]; रक्तम् "red" [glossed,
 §17]; the gati compounds ऊरीकृत्य, स्वीकृत्य [◐, glossed, §8 Step 5]; स्थूलपृषती [the Mahābhāṣya's,
 §8 Step 6].
@@ -939,10 +945,10 @@ the six of exercise 2 as an adjective of three genders (mfn.): -जः, -जा,
 | गृहजः | गृहे जायते इति | s.v. gṛha-ja: "born in the house" |
 | नदीजः | नद्याम् जायते इति | s.v. nadī-ja: "river-born" |
 | अग्निजः | अग्नौ जायते इति | s.v. agni-ja: "‘fire-born’, produced by or in fire" |
-| भूमिजः | भूम्याम् जायते इति | s.v. bhūmi-ja: "produced from the earth, sprung from the ground" |
+| पर्वतजः | पर्वते जायते इति | s.v. parvata-ja: "‘mountain-born’" |
 
 The vigraha is written in pause form, as v3.c05.l04 wrote every vigraha. In each the upapada is the
-locative and the compound takes the stem: नद्याम् gives नदी-, अग्नौ अग्नि-, भूम्याम् भूमि-.
+locative and the compound takes the stem: नद्याम् gives नदी-, अग्नौ अग्नि-.
 
 ### (5) The tools, by tier
 
@@ -1019,15 +1025,15 @@ its pause form beneath, then the gloss. Audio: 🔊
   "What is the news today?" — आज क्या समाचार है?
 
 — मन्त्री: महाराज, श्वस्तव पुत्रस्य जन्मदिनम्। (mahārāja, śvas tava putrasya janmadinam.)
-  महाराज, श्वः तव पुत्रस्य जन्मदिनम्। (mahārāja, śvaḥ tava putrasya janmadinam.)
+  महा-राज, श्वः तव पुत्रस्य जन्म-दिनम्। (mahā-rāja, śvaḥ tava putrasya janma-dinam.)
   "Great king, tomorrow is your son's birthday." — महाराज, कल आपके पुत्र का जन्मदिन है।
 
 — नृपः: सत्यम्! तस्य जन्मदिने किं करिष्यामः? (satyam! tasya janmadine kiṃ kariṣyāmaḥ?)
-  सत्यम्! तस्य जन्मदिने किम् करिष्यामः? (satyam! tasya janmadine kim kariṣyāmaḥ?)
+  सत्यम्! तस्य जन्म-दिने किम् करिष्यामः? (satyam! tasya janma-dine kim kariṣyāmaḥ?)
   "True! What shall we do on his birthday?" — सच! उसके जन्मदिन पर हम क्या करेंगे?
 
 — मन्त्री: राजपुरुषा ग्रामे भोजनं दास्यन्ति। (rājapuruṣā grāme bhojanaṃ dāsyanti.)
-  राजपुरुषाः ग्रामे भोजनम् दास्यन्ति। (rājapuruṣāḥ grāme bhojanam dāsyanti.)
+  राज-पुरुषाः ग्रामे भोजनम् दास्यन्ति। (rāja-puruṣāḥ grāme bhojanam dāsyanti.)
   "The king's men will give food in the village." — राजा के आदमी गाँव में भोजन देंगे।
 
 — नृपः: भद्रम्। युद्धस्य का वार्ता? (bhadram. yuddhasya kā vārtā?)
@@ -1035,7 +1041,7 @@ its pause form beneath, then the gloss. Audio: 🔊
   "Good. What news of the war?" — अच्छा। युद्ध का क्या समाचार है?
 
 — मन्त्री: युद्धं नास्ति, महाराज। देशे शान्तिरस्ति। (yuddhaṃ nāsti, mahārāja. deśe śāntir asti.)
-  युद्धम् न अस्ति, महाराज। देशे शान्तिः अस्ति। (yuddham na asti, mahārāja. deśe śāntiḥ asti.)
+  युद्धम् न अस्ति, महा-राज। देशे शान्तिः अस्ति। (yuddham na asti, mahā-rāja. deśe śāntiḥ asti.)
   "There is no war, great king. There is peace in the land." — युद्ध नहीं है, महाराज। देश में
   शान्ति है।
 
@@ -1048,11 +1054,11 @@ its pause form beneath, then the gloss. Audio: 🔊
   "He studies at school. His nature is sweet." — वह विद्यालय में पढ़ता है। उसका स्वभाव मधुर है।
 
 — नृपः: अहं तस्य जन्मदिने तस्मै पुस्तकं दास्यामि। (ahaṃ tasya janmadine tasmai pustakaṃ dāsyāmi.)
-  अहम् तस्य जन्मदिने तस्मै पुस्तकम् दास्यामि। (aham tasya janmadine tasmai pustakam dāsyāmi.)
+  अहम् तस्य जन्म-दिने तस्मै पुस्तकम् दास्यामि। (aham tasya janma-dine tasmai pustakam dāsyāmi.)
   "On his birthday I will give him a book." — मैं उसके जन्मदिन पर उसे एक पुस्तक दूँगा।
 
 — मन्त्री: भद्रम्, महाराज! (bhadram, mahārāja!)
-  भद्रम्, महाराज! (bhadram, mahārāja!)
+  भद्रम्, महा-राज! (bhadram, mahā-rāja!)
   "Good, great king!" — अच्छा, महाराज!
 
 Housekeeping. Words owned: अद्य, कः [का, its feminine], तव, पुत्रः [पुत्रस्य], सत्य [सत्यम्, "truly"],
@@ -1134,7 +1140,7 @@ monkey ask? The keys are in §19.
 All keys sit in §19's collapsed key — nothing is answered on this page.
 
 **अभ्यासः 1 · vigraha → compound (objective 1; production, written; items 1–4 in class, 4 minutes —
-two to write, two to mark; items 5–8 homework).** Make the compound of each vigraha, as one word, in
+two to write, two to mark; items 5–9 homework).** Make the compound of each vigraha, as one word, in
 the nominative singular:
 
 | # | vigraha | IAST |
@@ -1147,13 +1153,14 @@ the nominative singular:
 | 6 | मृगाणाम् राजा | mṛgāṇām rājā |
 | 7 | वानराणाम् राजा | vānarāṇām rājā |
 | 8 | जलस्य तीरम् | jalasya tīram |
+| 9 | राज्ञः सखा | rājñaḥ sakhā |
 
 **अभ्यासः 2 · born in X (objective 2; production, written; items 1–2 in class, 2 minutes — one to
 write, one to mark; items 3–6 homework; §15 closed).** Make the compound "born in X", in -ज, in the
 nominative singular, and give its vigraha with जायते:
 
 (1) समुद्रे (samudre) · (2) देशे (deśe) · (3) गृहे (gṛhe) · (4) नद्याम् (nadyām) · (5) अग्नौ (agnau) ·
-(6) भूम्याम् (bhūmyām)
+(6) पर्वते (parvate)
 
 **अभ्यासः 3 · Derive, according to Pāṇini, … (objective 3; production, written; homework, 15
 minutes, the key check included).** The toolbox card (§15) is open.
@@ -1239,16 +1246,15 @@ who has a red face. (b) Why the crocodile goes so fast — किमर्थं
 **Exercise keys.**
 
 1: (1) ग्रामजनः; (2) नृपमन्त्री; (3) देवपूजा; (4) राजपुत्रः [8.2.7]; (5) राजगृहम् [8.2.7; Monier-Williams s.v.
-rāja-gṛha, "a king's house, palace"]; (6) मृगराजः [5.4.91]; (7) वानरराजः [5.4.91]; (8) जलतीरम्. One point
-each: /8. In (2) the compound ends in मन्त्रिन्, and its nominative is मन्त्री, as the headword's. (6) is
+rāja-gṛha, "a king's house, palace"]; (6) मृगराजः [5.4.91]; (7) वानरराजः [5.4.91]; (8) जलतीरम्; (9) राजसखः [5.4.91; lesson 3's 6.4.148: before the अ of टच् the इ of the
+bha base सखि drops — the Kāśikā's own example under 5.4.91]. One point each: /9. In (2) the compound ends in मन्त्रिन्, and its nominative is मन्त्री, as the headword's. (6) is
 Monier-Williams' "‘king of beasts’, a lion", (7) his "‘monkey-king’". A slip sends you to §8 Steps 2
 and 4.
 
 2: (1) समुद्रजम् [समुद्रे जायते इति]; (2) देशजः [देशे जायते इति]; (3) गृहजः [गृहे जायते इति]; (4) नदीजः
-[नद्याम् जायते इति]; (5) अग्निजः [अग्नौ जायते इति]; (6) भूमिजः [भूम्याम् जायते इति] — the masculine or the
+[नद्याम् जायते इति]; (5) अग्निजः [अग्नौ जायते इति]; (6) पर्वतजः [पर्वते जायते इति] — the masculine or the
 neuter accepted, and the feminine -जा too: Monier-Williams prints each as an adjective of three genders;
-the vigraha in each case "X-locative जायते इति", the locative copied from the item. In (6) भूमौ, the
-locative's other form, scores the same. One point each, the compound with its vigraha: /6. A slip
+the vigraha in each case "X-locative जायते इति", the locative copied from the item. One point each, the compound with its vigraha: /6. A slip
 sends you to §8 Step 3 and §15 (4).
 
 3: (1)–(3) in table form; (2) is derivation (b) with पङ्क for जल at every step:
@@ -1300,7 +1306,8 @@ open. (4)–(6): one point each, /3. A slip sends you to §8 Steps 2–4.
 (7) इन्द्रस्य शत्रुः — "Indra's enemy"; (8) इन्द्रः शत्रुः यस्य सः — "he whose enemy is Indra". The joined
 spellings of the vigrahas — नीलं कमलम्, सूर्यश्च चन्द्रश्च, बहु धनं यस्य सः, विद्याया आलयः — score the
 same. In (1) "tatpuruṣa" scores too: the tradition files the karmadhāraya as a kind of tatpuruṣa (§8
-Step 5). In (6) the number of 2.2.18 is not required; the item asks Pāṇini's filing, and Whitney's
+Step 5). In (6) the number of 2.2.18 is not required, and "a tatpuruṣa" scores too, as in (1): 2.2.18 makes the prādi
+compound a tatpuruṣa (§8 Step 5); the item asks Pāṇini's filing, and Whitney's
 own description of su- compounds as descriptives (v3.c05.l04's Teacher Notes) is not what it asks.
 Either analysis of a compound with two readings is accepted where no context decides (the rule settled
 at v3.c05). Score /8: in (1)–(5) one point for the vigraha with the kind; in (7)–(8) one point for the
@@ -1320,7 +1327,7 @@ vigraha with its meaning; (6) one point. A slip sends you to §8 Steps 5–6 and
 > (6.3.46): **महाराजः**. **The kinds:** the karmadhāraya and the dvigu are tatpuruṣas, and so are the
 > upapada and the prādi (2.2.18: सुप्रभातम्); the bahuvrīhi and the dvandva stand apart. **इन्द्रशत्रुः:**
 > tatpuruṣa इन्द्रस्य शत्रुः "Indra's enemy"; bahuvrīhi इन्द्रः शत्रुः यस्य सः "he whose enemy is Indra" —
-> the 1.x book's two glosses said one thing twice. **The ledger:** five new — 591; cells drilled: 14;
+> the 1.x book's two glosses said one thing twice. **The ledger:** five new — 591; cells drilled: 15;
 > tools added: 11; toolbox: 131.
 
 Spaced review (distributed practice helps retention [REF:cepeda2006]):
@@ -1332,7 +1339,7 @@ Spaced review (distributed practice helps retention [REF:cepeda2006]):
 
 गृहकार्यम् — 46 minutes in all.
 
-1. **(4 min)** §18 exercise 1, items 5–8: each compound as one word; then check against the key in
+1. **(4 min)** §18 exercise 1, items 5–9: each compound as one word; then check against the key in
    §19.
 2. **(4 min)** §18 exercise 2, items 3–6, §15 closed: each compound with its vigraha; then the key.
 3. **(15 min)** §18 exercise 3: items 1–3 in table form, four minutes each, the toolbox card open;
@@ -1365,13 +1372,13 @@ card, §15 (2) (3) · 30–34 Step 6: the card lines, the accent card, §15 (3);
 aloud with its audio (4) · 34–37 §6 and §13: model sentences 1–6, each joined, then in its pause form
 (3) · 37–41 exercise 1 items 1–4, two to write and two to mark (4) · 41–43 exercise 2 items 1–2, one
 to write and one to mark (2) · 43–45 §20 read aloud, homework set (2). Sum 9 + 2 + 7 + 5 + 4 + 3 + 4 +
-3 + 4 + 2 + 2 = 45. Homework (§21): exercise 1 items 5–8, exercise 2 items 3–6, exercises 3 and 4, the
+3 + 4 + 2 + 2 = 45. Homework (§21): exercise 1 items 5–9, exercise 2 items 3–6, exercises 3 and 4, the
 §19 quiz, §16, §17 and the vocabulary card. §16 and §17 are not read in class. Drill 3 of §9 runs
 inside Steps 1–4, each sūtra read aloud as it is introduced.
 
 **Station 0, in class.** Item 1 is three minutes for six words, two to write and one to mark: watch
-for बलवान् given for the -इन् word of बल and गुरुता for the -त्व word of गुरु — words of lesson 3 both,
-but not the ones the item asks; they score 0. Item 2 is five minutes, four to write and one to mark:
+for बलवान् given for the -इन् word of बल — a word of lesson 3's table, but not the one the item asks —
+and for गुरुता, a -ता word, given for the -त्व word of गुरु: both score 0. Item 2 is five minutes, four to write and one to mark:
 the slips to watch for are \*आगत्वा, -त्वा after a prefix (lesson 2's §12), the तुक् line missing on
 the first route, and आगम्य marked wrong — both routes score. Step 1's marked line is today's 2.2.18:
 when Step 5 reaches it, point back to the learners' page. Log both scores.
@@ -1387,7 +1394,7 @@ bracket line prints the source of a carried word as the data file gives it):
 
 - **2.2.8 षष्ठी** — the genitive kind: a word in the genitive compounds with another, as in राजपुरुषः,
   जन्मदिनम्, कपोतराजः. The "labelled: the genitive kind" lines.
-- **2.1.57 विशेषणं विशेष्येण बहुलम्** (data file: समानाधिकरणेन, carried from 2.1.49) and **1.2.42 तत्पुरुषः
+- **2.1.57 विशेषणं विशेष्येण बहुलम्** [data file: समानाधिकरणेन, carried from 2.1.49] and **1.2.42 तत्पुरुषः
   समानाधिकरणः कर्मधारयः** — the karmadhāraya, and its name: a tatpuruṣa whose members are in the same
   case. महाराजः's step 0.
 - **2.1.23 द्विगुश्च** — the dvigu, a kind of tatpuruṣa: सप्ताहः.
@@ -1395,9 +1402,9 @@ bracket line prints the source of a carried word as the data file gives it):
 - **2.2.6 नञ्** and **6.3.73 नलोपो नञः** — the negative particle compounds, and its न् drops: अकृत्वा,
   अमृत.
 - **6.3.25 आनङ् ऋतो द्वन्द्वे** — माता- in the dvandva मातापितरौ.
-- **1.4.60 गतिश्च** and **1.4.61 ऊर्यादिच्विडाचश्च** — the gati words: prefixes joined to a verb, and
-  ऊरी and the rest: ऊरीकृत्य, स्वीकृत्य. Apte s.v. urarī notes that the particle "has the force of a
-  gati … urarīkṛtya not urarīkṛtvā" — the -य of 7.1.37, because the gati compounds.
+- **1.4.60 गतिश्च** and **1.4.61 ऊर्यादिच्विडाचश्च** — the gati words: prefixes joined to a verb, and, by
+  1.4.61, ऊरी and the rest [ऊरीकृत्य], words in च्वि [स्वीकृत्य: स्वी is स्व with च्वि] and words in डाच्. Apte s.v. urarī notes that the particle "has the force of a
+  gati … urarīkṛtya not urarīkṛtvā" — the -य of 7.1.37, because the gati, a particle and so an avyaya, compounds.
 - **6.4.144 नस्तद्धिते** — before a taddhita, the ṭi of a bha base in न् drops: कपोतराजन् + अ →
   कपोतराज् + अ; महाराज् + अ. The labelled step 4 of derivation (c) and of exercise 3 (3).
 - **1.1.62 प्रत्ययलोपे प्रत्ययलक्षणम्** — when an affix is deleted, what it causes still happens: राजन्,
@@ -1410,6 +1417,12 @@ bracket line prints the source of a carried word as the data file gives it):
   the ट् of टच्.
 - **6.4.129 भस्य** — the heading of 6.4.143, named in learner text as a heading the volume does not
   teach and the Kāśikā overrides for a ḍ-marked affix (its line on 6.4.143, below); no tool, no count.
+- **The headings replaced by "(further headings: Teacher Notes)"**, by the data file's `ad` field: 1.4.1
+  आकडारात् एका संज्ञा [as the file names the heading] over 2.1.3, 2.1.4, 2.2.18 and 2.2.19; 2.1.11 विभाषा over
+  2.2.18 and 2.2.19; 3.1.3 आद्युदात्तश्च over 3.2.97 and 5.4.91; 4.1.1 ङ्याप्प्रातिपदिकात्, 4.1.82
+  समर्थानां प्रथमाद्वा [the file's वा] and 5.4.68 समासान्ताः over 5.4.91; 6.4.22 असिद्धवदत्राभात् and 6.4.129
+  भस्य over 6.4.143; and 6.3.1 अलुगुत्तरपदे, whose उत्तरपदे "before a second member" stands over 6.3.46 —
+  the "[a second member]" of its English line. None is a tool; none enters a count.
 - **8.2.1 पूर्वत्रासिद्धम्** [preview: c06.l03] — why 8.2.7 stands after the new ending in derivation
   (a) and exercise 3 (1): a rule of 8.2–8.4 counts as not yet applied for the rules before it. Learner
   text says only "a rule of 8.2 acts after every rule before it".
@@ -1420,23 +1433,24 @@ bracket line prints the source of a carried word as the data file gives it):
 **Card rules [K]:** 2.1.22 तत्पुरुषः, 6.1.223 समासस्य, 6.2.1 बहुव्रीहौ प्रकृत्या पूर्वपदम् — the Kāśikā's lines on them are below.
 Never assessed.
 
-**राजसखः** (§8 Step 4, §15 (7)): सखि at a tatpuruṣa's end takes टच्, by 5.4.91; before its अ the base
+**राजसखः** [§8 Step 4, §15 (7)]: सखि at a tatpuruṣa's end takes टच्, by 5.4.91; before its अ the base
 राजसखि is bha (1.4.18), and lesson 3's 6.4.148 यस्येति च drops the final इ before a taddhita:
-राजसख् + अ → राजसखः. The lesson prints it as the Kāśikā's example so that the ledger's "-सख" is
-something the learner can make; no item of the day asks it.
+राजसख् + अ → राजसखः. The lesson prints it as the Kāśikā's example, and exercise 1 (9) has the learner make it, so
+that the ledger's "-सख", promised by v3.c05.l04, is produced and scored (the editor's ruling at drafting).
 
-**भूम्याम्** (exercise 2 (6)) is the locative of भूमि in its two-way cell, ◐ since v3.c02.l03: read in
-the item and copied into the vigraha, never built; भूमौ, the other form, scores the same.
+**पर्वते** [exercise 2 (6)] is the locative of an a-stem, ✓ like every locative of exercise 2. The locative of भूमि, भूम्याम्
+or भूमौ, is a two-way cell, ◐ since v3.c02.l03, and an item that is scored must be ✓: no item of the day
+asks it. Monier-Williams s.v. parvata-ja, mfn.: "‘mountain-born’".
 
-**वार्ता** (editor's decision): the lessons print the Hitopadeśa's वार्ता; both dictionaries print
+**वार्ता** [editor's decision]: the lessons print the Hitopadeśa's वार्ता; both dictionaries print
 वार्त्ता, Monier-Williams s.v. vārttā and Apte s.v. vārttā; every key accepts both.
 
 **Commentary lines behind the lesson** — text of the GRETIL e-text [REF:kashika]; IAST as the e-text
 has it, with the corrections listed (none other is made). Their sense gives the English lines of §8.
 
 - **The Kāśikā on 2.1.3** (line 7660): *kaḍāra-saṃśabdanāt prāg yānita urdhvam anukramiṣyāmaḥ, te
-  samāsasañjñā veditavyāḥ* — read *urdhvam* as *ūrdhvam*. "The rules we list from here on, before the
-  word kaḍāra is spoken, are to be known by the name samāsa."
+  samāsasañjñā veditavyāḥ* — read *urdhvam* as *ūrdhvam*. "Those [compounds] we shall list from here on,
+  before the word kaḍāra is spoken, are to be known by the name samāsa."
 - **On 2.1.4** (lines 7674–7675; 7678): *sup iti vartate / sup iti saha iti supā iti ca trayam
   api adhikṛtaṃ veditavyam / … kaṣṭaṃ śritaḥ kaṣṭaśritaḥ* — no correction. "'sup' continues; 'sup',
   'saha' and 'supā' — all three are to be known as headings."
@@ -1501,7 +1515,7 @@ Paspaśāhnika].
   a bahuvrīhi; if the last is udātta, a tatpuruṣa." Monier-Williams s.v. pṛṣatī: "a dappled cow or mare".
 
 **The 1.x page (IR-026; p. 82).** §5 quotes three lines of the page's "Classic example". The page also
-names the story behind the word, Tvaṣṭṛ's sacrifice; it is not told in learner text, because
+points to the story behind the word, with "(Tvaṣṭṛ to Vṛtra)" and no source; it is not told in learner text, because
 REFERENCES.md cites no locus for it. The page's "after 3,500+ years" is not repeated: no number with a
 source and a method.
 
@@ -1525,19 +1539,19 @@ base drops: lesson 3's 6.4.148.) Why does महत्पुत्रः keep �
 6.3.46 needs the same case.) Learners who struggle: give them the six-step card with the strings of
 राजपुरुषः filled in; they fill in जन्मदिनम्'s.
 
-**Verified pointers (opened at drafting).** v3.c05.l04: model sentence 2, कपोतानां नृपश्चित्रग्रीवः (line
-568); §15 Step 5, the recognition card with जलजम्, खगः, पादपः, lines 795–815; §15 Step 6, the labels,
+**Verified pointers (opened at drafting).** v3.c05.l04: model sentence 2, कपोतानां नृपश्चित्रग्रीवः [line
+568]; §15 Step 5, the recognition card with जलजम्, खगः, पादपः, lines 795–815; §15 Step 6, the labels,
 सुप्रभातम् a प्रादि, lines 819–835; §15 "What waits" (lines 848–853, with "the words that change their
 last member in a compound (-राज, -सख)"); Teacher Notes on सुप्रभातम्, line 1267, and on IR-026 (lines
 1272–1275, 1285–1287). v3.c05.l05 line 731 (the labels row). v1.c03.l02 §13 (lines 401–413: जलज
 "water-born; lotus", "self-assembled") and v1.c03.l01 (खग). v4.c02.l01 §13, derivation (c), राज्ञा
-(lines 660–670), and 8.2.7 (line 467). v4.c03.l03 §15, the anubandha card's ड् row (line 862). v4.c03.l05
+[lines 660–670], and 8.2.7 (line 467). v4.c03.l03 §15, the anubandha card's ड् row (line 862). v4.c03.l05
 §15, the card of the other four lakāras (भविता; "the ड् of डा", line 878) and T12 (करिष्य-, दास्य-,
 वक्ष्य-). v3.c06.l03 (रक्तमुखो नाम वानरः, lines 284, 296). v4.c04.l02 §13 derivation (a) (lines 643–651)
 and §20 (line 1291, the +1-week booking run in §3, identical to the fact base's). Lesson 3, drafted in
-parallel, was not on disk at drafting: §3 item 1 takes its +1-day booking from the chapter fact base's
-table, word for word, and the pointers to its §15 (1), its 6.4.148 and its serial episode 3 follow the
-fact base's lesson-3 block; they must be checked against the lesson when it is on disk.
+parallel, is now on disk and was checked at review: §3 item 1 is identical, character for character, to
+its §20 +1-day booking (line 1348), and its §15 (1), its 6.4.148 and its serial episode 3 (§17) are
+where and what §3, §8 Step 4 and §17 say.
 
 ## 23. AI Image Prompt
 
@@ -1548,18 +1562,18 @@ fact base's lesson-3 block; they must be checked against the lesson when it is o
 > grey box. A large square bracket closes round both cards; inside it the grey box "ङस्" is struck
 > through with a single line, and the final "न्" of "राजन्" is drawn fading to an outline. Under the
 > bracket, the single card "राजपुरुषः". Small captions under each stage: "2.1.4 — two padas", "1.2.46 —
-> one base", "2.4.71 — the inner ending deleted", "8.2.7 — the न् of a pada drops". Right half: the
+> one base", "2.4.71 — the inner ending deleted", "8.2.7 — the न् of a nominal base that is a pada drops". Right half: the
 > root "जन्" with a small affix tile "ड" beside it; the "अन्" of "जन्" boxed and struck, the "ड्" of the
 > tile struck; the result "ज" joined to a card "जल", making "जलजम्". Caption: "3.2.97 · 6.4.143 —
 > born in water". Footer: "compounds as derivations".
 
 **Asset 2 — `planned:assets/worksheets/volume-4/v4c04l04-compounds.pdf` (layout spec)**
 
-> A4 worksheet, portrait. Top: an eight-row table for exercise 1 — vigraha · compound. Middle: a
+> A4 worksheet, portrait. Top: a nine-row table for exercise 1 — vigraha · compound. Middle: a
 > six-row table for exercise 2 — locative · compound · vigraha. Bottom: three four-column derivation
 > frames (Step · String · Sūtra · What happens) with nine empty rows each, for exercise 3 items 1–3; three
 > lines for items 4–6; an eight-row table for exercise 4 — compound · vigraha · kind or meaning; and the
-> score log: Station 0 item 1 /6, item 2 /6, exercise 1 /8, exercise 2 /6, exercise 3 /22, exercise 4 /8,
+> score log: Station 0 item 1 /6, item 2 /6, exercise 1 /9, exercise 2 /6, exercise 3 /22, exercise 4 /8,
 > quiz /10.
 
 ## 24. AI Video Prompt
@@ -1571,7 +1585,7 @@ Lesson video, 45 s, motion graphics, no presenter.
 2. **The ending struck (0:10–0:20):** inside the bracket, the ending of राज्ञः is struck and falls away;
    राजन् + पुरुष remain. Caption: "the inner ending deleted: 2.4.71".
 3. **The न् fading (0:20–0:32):** the न् of राजन् glows, then fades; the cards close up into
-   राजपुरुषः, and its own ending, -ः, slides onto the end. Caption: "a pada's final न् drops: 8.2.7".
+   राजपुरुषः, and its own ending, -ः, slides onto the end. Caption: "the final न् of a nominal base that is a pada drops: 8.2.7".
 4. **The compound's own ending (0:32–0:45):** कपोतानां राजा collapses the same way into कपोतराजन्; a small
    tile टच् snaps on, its ट् and च् fade, the अन् of राजन् fades, and the word ends कपोतराजः. Caption:
    "टच् after -राजन्: 5.4.91". End card: → v4.c04.l05.
@@ -1585,7 +1599,7 @@ Narration for the lesson video (§24): §8 Step 2, then Step 4. Sanskrit terms c
   lets them make one word.
 - **00:10** The whole is a nominal base, and the ending inside it is deleted. What is left is rājan
   and puruṣa.
-- **00:20** But rājan is still a pada, and the n at the end of a pada drops. The new word takes its own
+- **00:20** But rājan is still a pada, and the n at the end of a nominal base that is a pada drops. The new word takes its own
   ending: rājapuruṣaḥ [ɾɑːd͡ʑɐpuɾuʂɐh].
 - **00:32** kapotānāṃ rājā, "the king of the doves", should give kapotarājā. It does not. After rājan at
   a compound's end comes the affix ṭac, which leaves only a: kapotarājaḥ [kɐpoːt̪ɐɾɑːd͡ʑɐh]. Every
@@ -1619,8 +1633,8 @@ Narration for the lesson video (§24): §8 Step 2, then Step 4. Sanskrit terms c
   booking (derive आगत्य). The second was diffed against v4.c04.l02 §20 as it stands on disk (line
   1291): identical, character for character, to the chapter fact base
   (`research/notes/vol4-ch4-derivation-and-compounds.md`, Station 0 table). The first was taken from the
-  fact base's table, verbatim: lesson 3, drafted in parallel, was not on disk at drafting, and the two
-  lessons must be diffed when it is. §20 books six compounds, +1 day, run by v4.c04.l05, and one
+  fact base's table, verbatim, and diffed at review against v4.c04.l03 §20 as it stands on disk (line
+  1348): identical, character for character. §20 books six compounds, +1 day, run by v4.c04.l05, and one
   compound, two readings, +1 week, run by v4.c05.l01, verbatim from the fact base.
 - **Related lessons:** reviews v4.c04.l03 (Station 0 item 1; 4.1.76 over टच्; 6.4.148 in राजसखः; the
   taddhita words of 1.2.46), v4.c04.l02 (Station 0 item 2; 2.2.18, its marked line; 7.1.37 and the gati
@@ -1637,14 +1651,14 @@ Narration for the lesson video (§24): §8 Step 2, then Step 4. Sanskrit terms c
   follows it (1.1.64): the अन् of जन्" · v4.c04.l04 — **समासान्त** · samāsānta · "an affix at a compound's
   end: टच् after -राजन्, by 5.4.91" · v4.c04.l04 — **गति** · gati · "a prefix or particle joined to a verb
   (1.4.60–61), which compounds with a kṛt form of it (2.2.18): ऊरीकृत्य [◐]" · v4.c04.l04. Updated rows:
-  **उपपद** (re-defined: "the word in the locative of a kṛt rule (3.1.92), which compounds with the
-  kṛt-final word (2.2.19): the जल of जलज"; its kind taught v4.c04.l04: 2.2.19, 3.2.97), **प्रादि**
-  (taught v4.c04.l04: 2.2.18), **समास** (+ "a derivation: 2.1.3–4, 1.2.46, 2.4.71; v4.c04.l04"),
-  **प्रातिपदिकम्** (+ 1.2.46). Hindi forms as used in §7: समास, विग्रह, तत्पुरुष, षष्ठी-तत्पुरुष, कर्मधारय,
+  **उपपद** [re-defined: "the word in the locative of a kṛt rule (3.1.92), which compounds with the
+  kṛt-final word (2.2.19): the जल of जलज"; its kind taught v4.c04.l04: 2.2.19, 3.2.97], **प्रादि**
+  [taught v4.c04.l04: 2.2.18], **समास** [+ "a derivation: 2.1.3–4, 1.2.46, 2.4.71; v4.c04.l04"],
+  **प्रातिपदिकम्** [+ 1.2.46]. Hindi forms as used in §7: समास, विग्रह, तत्पुरुष, षष्ठी-तत्पुरुष, कर्मधारय,
   द्विगु, बहुव्रीहि, द्वन्द्व, उपपद, प्रादि, प्रातिपदिक, पद, विभक्ति, प्रत्यय, इत्, लुक्, लोप, टि, समासान्त, कृत्,
   तद्धित, अधिकार, स्वर.
 - **Export notes:** 5 ledger-new — जन्म, मन्त्री, वार्ता, स्वभावः, युद्धम् — **586 → 591**; vocabulary_count
-  5; cells drilled 14; tools added 11 (2.1.3, 2.1.4, 2.4.71, 5.4.91, 1.2.46, 2.2.18, 2.2.19, 3.2.97,
+  5; cells drilled 15; tools added 11 (2.1.3, 2.1.4, 2.4.71, 5.4.91, 1.2.46, 2.2.18, 2.2.19, 3.2.97,
   6.4.143, 1.1.64, 6.3.46 — all D); toolbox 131. Labels, never rows: the affix names and the saṃjñā टि,
   the roots, every sūtra-internal and commentary form. Display: इन्द्रः, the glossed words of the verse,
   भावः, रक्तम्, ऊरीकृत्य, स्वीकृत्य, स्थूलपृषती, उपसरजः, महत्पुत्रः. Joined spellings export as `sandhi_of`
@@ -1665,7 +1679,7 @@ Narration for the lesson video (§24): §8 Step 2, then Step 4. Sanskrit terms c
   drafting: the words match); the two Mahābhāṣya passages at `pmbhassu.htm` lines 170–171 and 157–160
   (re-read), and the verse's syllable count; Whitney §1249, §1267, §1295 (re-read: the quoted words are his,
   hedges included); Monier-Williams s.v. jalaja, jalaruh, paṅkaja, vanaja, samudraja, deśaja, gṛhaja,
-  nadīja, agnija, bhūmija, rājagṛha, mṛgarāja, vānararāja, mahārāja, pṛṣatī, svīkṛ and the five
+  nadīja, agnija, parvataja, rājagṛha, mṛgarāja, vānararāja, mahārāja, pṛṣatī, svīkṛ and the five
   headwords, and Apte s.v. janman, mantrin, vārttā, yuddha, sva (-bhāvaḥ), urarī (re-read); the 1.x p. 82
   lines (re-read from the page image, word for word); `vispancu.htm` line
   5298 (*janma-dinam*); the Hindi of §7, the objectives and every gloss at Pass B; every joined line of
