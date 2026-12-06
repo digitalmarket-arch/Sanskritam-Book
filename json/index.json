@@ -2379,6 +2379,126 @@
       ],
       "path": "curriculum/volume-4/chapter-03/lesson-06-chapter-three-exam.md",
       "json": "json/volume-4/v4.c03.l06.json"
+    },
+    {
+      "id": "v4.c04.l01",
+      "title": {
+        "sa": "क्तः शतृ",
+        "sa_iast": "ktaḥ śatṛ",
+        "hi": "किया हुआ और करता हुआ: कृत् प्रत्यय से बने विशेषण",
+        "en": "Done and Doing: Participles as kṛt Adjectives"
+      },
+      "status": "reviewed",
+      "cefr": "B1",
+      "prerequisites": [
+        "v4.c03.l06"
+      ],
+      "review_of": [
+        "v4.c03.l06",
+        "v4.c03.l05",
+        "v4.c03.l03",
+        "v3.c02.l05",
+        "v1.c02.l03",
+        "v1.c03.l01"
+      ],
+      "path": "curriculum/volume-4/chapter-04/lesson-01-done-and-doing.md",
+      "json": "json/volume-4/v4.c04.l01.json"
+    },
+    {
+      "id": "v4.c04.l02",
+      "title": {
+        "sa": "क्त्वा तुमुन् तृच्",
+        "sa_iast": "ktvā tumun tṛc",
+        "hi": "करके, करने के लिए, करने वाला: पूर्वकालिक कृदन्त, तुमुन् और कर्ता",
+        "en": "Having Done, To Do, the Doer: the Absolutive, the Infinitive and the Agent"
+      },
+      "status": "reviewed",
+      "cefr": "B1",
+      "prerequisites": [
+        "v4.c04.l01"
+      ],
+      "review_of": [
+        "v4.c04.l01",
+        "v4.c03.l06",
+        "v3.c06.l01",
+        "v3.c06.l02",
+        "v2.c05.l03"
+      ],
+      "path": "curriculum/volume-4/chapter-04/lesson-02-having-done-to-do-the-doer.md",
+      "json": "json/volume-4/v4.c04.l02.json"
+    },
+    {
+      "id": "v4.c04.l03",
+      "title": {
+        "sa": "तद्धिताः",
+        "sa_iast": "taddhitāḥ",
+        "hi": "शब्द से शब्द: तद्धित प्रत्यय",
+        "en": "Words from Words: the Secondary Suffixes"
+      },
+      "status": "reviewed",
+      "cefr": "B1",
+      "prerequisites": [
+        "v4.c04.l02"
+      ],
+      "review_of": [
+        "v4.c04.l02",
+        "v4.c04.l01",
+        "v4.c02.l02",
+        "v4.c03.l04",
+        "v1.c02.l05",
+        "v1.c02.l04",
+        "v1.c02.l01",
+        "v3.c02.l03",
+        "v3.c05.l01"
+      ],
+      "path": "curriculum/volume-4/chapter-04/lesson-03-words-from-words.md",
+      "json": "json/volume-4/v4.c04.l03.json"
+    },
+    {
+      "id": "v4.c04.l04",
+      "title": {
+        "sa": "समासः",
+        "sa_iast": "samāsaḥ",
+        "hi": "समास: व्युत्पत्ति के रूप में",
+        "en": "Compounds as Derivations"
+      },
+      "status": "reviewed",
+      "cefr": "B1",
+      "prerequisites": [
+        "v4.c04.l03"
+      ],
+      "review_of": [
+        "v4.c04.l03",
+        "v4.c04.l02",
+        "v4.c02.l01",
+        "v3.c05.l04",
+        "v1.c03.l02"
+      ],
+      "path": "curriculum/volume-4/chapter-04/lesson-04-compounds-as-derivations.md",
+      "json": "json/volume-4/v4.c04.l04.json"
+    },
+    {
+      "id": "v4.c04.l05",
+      "title": {
+        "sa": "चतुर्थपरीक्षा",
+        "sa_iast": "caturthaparīkṣā",
+        "hi": "चौथे अध्याय की परीक्षा",
+        "en": "Chapter 4 Exam"
+      },
+      "status": "reviewed",
+      "cefr": "B1",
+      "prerequisites": [
+        "v4.c04.l04"
+      ],
+      "review_of": [
+        "v4.c04.l01",
+        "v4.c04.l02",
+        "v4.c04.l03",
+        "v4.c04.l04",
+        "v4.c03.l06"
+      ],
+      "path": "curriculum/volume-4/chapter-04/lesson-05-chapter-four-exam.md",
+      "json": "json/volume-4/v4.c04.l05.json"
     }
   ]
 }

@@ -41,12 +41,12 @@ media:
     - "planned:assets/quizzes/volume-4/v4c04l01-quiz.md"
     - "planned:assets/quizzes/volume-4/v4c04l01-quiz-key.md"
 tags: [grammar, panini, krt, participle, kta, ktavatu, shatr, shanac, nishtha, k-marker, hitopadesha, reading, serial, spaced-review]
-status: draft
+status: reviewed
 version: 0.1.0
 authors: [Sanskritam Editorial]
-reviewers: []
+reviewers: ["Editorial review passes A–D, 2026-12-06"]
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-06
 ---
 
 ## 1. Hook

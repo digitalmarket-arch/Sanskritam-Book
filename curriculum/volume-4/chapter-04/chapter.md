@@ -8,9 +8,9 @@ title:
 volume: 4
 chapter: 4
 cefr: B1
-status: draft
+status: reviewed
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-06
 ---
 
 # Chapter 4 — कृत्-तद्धित-समासाः · Derivation & Compounds
@@ -86,7 +86,7 @@ By the end of this chapter the learner can:
 | 2 | v4.c04.l02 | क्त्वा तुमुन् तृच् · Having Done, To Do, the Doer: the Absolutive, the Infinitive and the Agent | grammar | 3.4.21 (Q); 7.1.37, 6.1.71, 3.3.10, 6.4.38, 1.1.40, 1.1.39, 8.3.24, 8.4.58 (D); आगत्य, गत्वा, गन्तुम् derived; the agent in -तृ; R5 closed; the 1.x pp. 106–108 restored and corrected; the old tiger, part 2; स्नाति · शक्नोति · आकर्णयति · लोभः · पङ्कः · आलोचयति · पश्चात् |
 | 3 | v4.c04.l03 | तद्धिताः · Words from Words: the Secondary Suffixes | grammar | 7.2.117 (Q); 4.1.76, 4.1.92, 5.1.119, 5.2.94, 4.1.95, 6.4.148, 5.1.44, 7.3.50, 4.2.114, 1.1.73, 7.1.2, 5.2.115, 8.2.9, 4.1.4 (D); the card (K and Teacher Notes) of -तर, -तम, -मय, -वत्, यावत् … तावत्, -मात्र, -तः, -क; पाणिनीयम्, लौकिकम्, एकता, बलवान् derived; पक्षः · वेदः · शास्त्रम् · व्याकरणम् · पण्डितः · दैवम् |
 | 4 | v4.c04.l04 | समासः · Compounds as Derivations | grammar | 2.1.3, 2.1.4, 2.4.71, 1.2.46, 2.2.18, 2.2.19, 3.2.97, 6.4.143, 1.1.64, 5.4.91, 6.3.46 (D); 2.1.22, 6.1.223, 6.2.1 (K); राजपुरुषः, जलजम्, कपोतराजः, जन्मदिनम्, पङ्कजम्, महाराजः derived; the kinds re-filed; the accent card and the Mahābhāṣya's इन्द्रशत्रुः [IR-026]; जन्म · मन्त्री · वार्ता · स्वभावः · युद्धम् |
-| 5 | v4.c04.l05 | चतुर्थपरीक्षा · Chapter 4 Exam | review | the chapter on one page (the kṛt card, the taddhita table and card, the compound steps and kinds, the toolbox card of 131); five tasks in one 45-minute sitting, task D an unseen Hitopadeśa passage; after it, नयति derived again and the thread verse उद्यमेन हि सिध्यन्ति… re-read for सुप्तस्य |
+| 5 | v4.c04.l05 | चतुर्थपरीक्षा · Chapter 4 Exam | review | the chapter on one page (the kṛt card, the taddhita table and card, the compound steps and kinds, the toolbox card of 131); five tasks in one 45-minute sitting, task D an unseen Hitopadeśa passage; after it, नयति derived again and the thread verse उद्यमेन हि सिध्यन्ति… re-read for सुप्तस्य and मनोरथैः |
 
 Ledger: 565 → 573 → 580 → 586 → 591 → 591 (26 ledger-new; the participles, absolutives, infinitives
 and agent nouns of owned verbs, the transparent taddhitas and the compounds of owned members never
@@ -131,7 +131,7 @@ an infinitive of purpose and two -त forms with the doer in the instrumental (7
 every task at its pass mark, and the §19 quiz (after the sitting) at 7/10. After the sitting,
 unscored, the learner derives नयति again, the Chapter 3 item, and re-reads the Volume 3 thread verse
 उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः…, naming what Chapter 4 adds to it: सुप्तस्य is the -त of स्वप्, with
-samprasāraṇa before the k-marked क्त. Retake after one week, with the alternative sets of the Teacher
+samprasāraṇa before the k-marked क्त, and मनोरथैः is a compound. Retake after one week, with the alternative sets of the Teacher
 Notes; the retake of task D reads an unseen passage of its own (Book 2, kathā 8, the prose after
 2.123). Station 0 chain: l01 runs the Chapter 3 exam's +1-day booking and v4.c03.l05's +1-week booking;
 l02 runs l01's +1-day item and the Chapter 3 exam's +1-week booking; each later lesson runs the lesson

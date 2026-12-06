@@ -4,10 +4,164 @@ All notable changes to the Sanskritam 2.0 curriculum. Format follows
 [Keep a Changelog](https://keepachangelog.com/); versions are project-wide milestones
 (individual lessons also carry their own semver in front matter).
 
-## [Unreleased]
+## [0.22.0] — 2026-12-06
+
+Volume 4 (पाणिनीयम् · The Pāṇinian System), Chapter 4, कृत्-तद्धित-समासाः · Derivation & Compounds,
+is reviewed and shipped: five lessons, 26 ledger-new words, 565 → 591 readable words, 42 tools
+added, 131 in the learner's toolbox. Chapter 3 ran Pāṇini's machine on the verb. This chapter runs
+it on the words made from verbs and from other words: कृत "done" and गत "gone", owned since Volume
+1, the absolutives of Volume 3's R5 card, the -ता and -मत् words read as whole words since Volumes
+1–3, and the compounds whose kinds Volume 3 taught by their vigrahas. According to Pāṇini, an
+affix after a root that is not a verb ending is a kṛt (3.1.93): the niṣṭhā क्त and क्तवतु give the
+past participles (3.2.102, 1.1.26), and the क् of क्त decides the root's shape — no guṇa in कृत, the
+nasal of गम् gone in गत, व् → उ in उक्त; शतृ and शानच् stand in place of laṭ when the participle agrees
+with a word not in the nominative (3.2.124); क्त्वा marks the earlier of two actions with one doer
+(3.4.21), and ल्यप् takes its place in a compound headed by an avyaya other than नञ्, as after a
+prefix (7.1.37); तुमुन् goes after the root that names the purpose of another action (3.3.10); and
+the agent in -तृ, like -तुम्, has no क् and keeps the root's full grade — कृत्वा beside कर्तुम् and
+कर्ता. A taddhita is added after a word (4.1.76), a ñ- or ṇ-marked one with vṛddhi of the first vowel
+(7.2.117), the last vowel of a bha base dropped before it (6.4.148), so that पाणिनीयम्, the volume's
+own name, and लौकिकम् are derived; and a compound is a derivation — two padas made one nominal base,
+the endings inside deleted (2.1.3–4, 1.2.46, 2.4.71), the first member still a pada, as in राजपुरुषः —
+with the upapada जलजम्, the samāsānta of कपोतराजः, महाराजः and राजसखः, and Volume 3's four kinds filed
+as Pāṇini files them. The Hitopadeśa's story of the old tiger and the traveller is read in the
+first two lessons, and a later part of it, unseen, in the exam; one card sets the Mahābhāṣya's
+इन्द्रशत्रुः beside Whitney on compound accent. None of the volume's memorised tables is this
+chapter's: its forms are made by rule. The 1.x book's errors in this territory are corrected in the
+open: IR-024, IR-017's second half, p. 96's line on 8.2.30, the gloss of 7.1.37 and the use of
+3.3.10, and IR-026. The course now has 110 reviewed lessons (91 in Volumes 1–3, 19 in Volume 4). The
+Volume 4 frame stays a draft until the volume's last chapter ships.
 
 ### Added
 
+- **v4.c04, five lessons, reviewed** — every sūtra printed as the Aṣṭādhyāyī data file has it,
+  with its tier (Q, B, D or K, a K card looked up and never assessed; "owned" for a sūtra of Volume
+  3 or of Chapters 1–3 read again) and its bracket line; every derivation a four-column table under
+  the heading "Derive, according to Pāṇini, …", a step that belongs to a later lesson printed as one
+  marked line; every course-written line printed joined, with its pause form beneath, a compound's
+  members hyphenated in the pause form; every commentary line under the source line "text of the
+  GRETIL e-text", but for the few readings Teacher Notes take from ashtadhyayi.com's text of the
+  commentaries, each marked where it stands; every authentic passage printed with the words of its
+  e-text, each printing change listed in Teacher Notes:
+  - क्तः शतृ · Done and Doing: Participles as kṛt Adjectives (grammar): according to Pāṇini, an affix
+    after a root that is not a tiṅ is a kṛt (3.1.93); the niṣṭhā — क्त and क्तवतु, so named by
+    1.1.26 — comes after a root for past time (3.2.102), its क् a marker with three jobs: it stops
+    guṇa (1.1.5, owned), takes away the nasal of गम् and the roots like it (6.4.37) and brings
+    samprasāraṇa, by 6.1.15, to वच्, स्वप् and यज्, with 8.2.30 for the क् of उक्त; कृतम् and गतः derived
+    with the teacher, and उक्तम् and पठितम् by the learner; the two frames of -त — with a verb that
+    takes an object, the -त agreeing with the thing done and the doer in the instrumental (मया पुस्तकं
+    पठितम्, Volume 3's R2, now built); with a verb of motion or with no object, the -त agreeing with the
+    doer (रामो वनं गतः) — and the -तवत् always with the doer (स कार्यं कृतवान्), Whitney's accounts
+    beside them (§§952, 959, 960) and 3.4.72 on the card (K); शतृ and शानच् in place of laṭ when the
+    participle agrees with a word not in the nominative (3.2.124), with a nominative by a further
+    rule — -अत् made from the 3rd plural without its -इ, -मान after a stem in -अ by 7.2.82 (K), ददत् ◐;
+    the participle inventory card, with IR-024, the 1.x "future participle" of शप् + य on p. 105,
+    corrected in the open — the future participle is the future stem with -अत् or -मान by 3.3.14
+    (K): करिष्यन्, करिष्यमाणः — and p. 104's "past passive participle" kept with its condition; IR-017's
+    second half corrected (p. 96: झलां जश् झशि is 8.4.53, beside 8.2.40 on the card, with झष् opened
+    from the fourteen sūtras), and p. 96's lines on 8.2.30; the reading, the first sentence of the
+    Hitopadeśa's story of the old tiger and the traveller (Book 1, kathā 1, the prose after 1.5),
+    with चरन्, promised by v4.c03.l02, in it, 4 glossed of 20 words; headwords व्याघ्रः, वृद्धः,
+    पान्थः, सरः, सुवर्णम्, कङ्कणम्, भाग्यम् and मूर्खः, eight in all (565 → 573); tools added 7; cells
+    drilled 18.
+  - क्त्वा तुमुन् तृच् · Having Done, To Do, the Doer: the Absolutive, the Infinitive and the Agent
+    (grammar): according to Pāṇini, क्त्वा after a root when two actions have one doer, for the
+    earlier one (3.4.21, Q), with the Kāśikā's two counter-examples (two doers; no "earlier") and
+    the same-doer test on a card; the क् of क्त्वा doing what the क् of क्त does (Whitney §991); ल्यप्
+    in its place in a compound whose first member is an avyaya other than नञ्, as the Kāśikā reads
+    7.1.37 — a prefix being such an avyaya — the nasal loss optional before it (6.4.38) and तुक् after
+    a short vowel (6.1.71): आगत्य, or आगम्य, derived with the teacher on both routes, the compound's
+    rule (2.2.18) and the nominal base (1.2.46) marked lines of lesson 4; a word in -त्वा or -य is
+    avyaya (1.1.40); तुमुन् after the root that names the purpose of another action (3.3.10), and
+    -तुम् with इच्छति and शक्नोति by rules in Teacher Notes, avyaya by 1.1.39, in गन्तुम् the म् of गम् becoming the
+    anusvāra by 8.3.24 and then न् by 8.4.58, with यय् opened from the fourteen sūtras; गत्वा and गन्तुम्
+    derived by the learner; the k-marker's three jobs side by side — कृत्वा / कर्तुम्, गत्वा / गन्तुम्,
+    उक्त्वा / वक्तुम्, with दृष्ट्वा / द्रष्टुम् beside them — and the agent noun in -तृ, its root in the
+    full grade as before -तुम्, declined as दाता — कर्ता, गन्ता, वक्ता, द्रष्टा, श्रोता — its rule met
+    unseen in the Volume 4 exam; the kṛt card completed, the -य shapes of verbs not on the learner's
+    list (उपकृत्य, प्रदाय, उपगम्य, उपगत्य) printed ◐; Volume 3's R5 card closed, and the 1.x lesson on
+    the gerund and the infinitive (pp. 106–108) restored with production, its gloss of 7.1.37 and its
+    use of 3.3.10 corrected in the open; the reading, the next sentence of the old tiger's story, 1
+    glossed of 8 words, its आलोचितम् in lesson 1's first frame; headwords स्नाति, शक्नोति, आकर्णयति,
+    लोभः, पङ्कः, आलोचयति and पश्चात्, seven in all (573 → 580), शक्नोति ✓ in laṭ P singular and in its
+    3rd plural शक्नुवन्ति; tools added 9; cells drilled 19.
+  - तद्धिताः · Words from Words: the Secondary Suffixes (grammar): according to Pāṇini, a taddhita is
+    added after a word, a nominal base, not after a root (4.1.76, a heading to the end of Book 5), in a
+    sense its rule names — "the being of" (5.1.119: -ता and -त्व, the -ता feminine by 4.1.4), "who
+    has it" (5.2.94: -मत्/-वत्, its व् by 8.2.9; 5.2.115: -इन्, after a stem in -अ), "known in" (5.1.44:
+    ठञ्, -इक by 7.3.50), "belonging to, taught by", after a vṛddha base (4.2.114 with 1.1.73: छ, -ईय by
+    7.1.2), "descendant of" (4.1.92, 4.1.95; दाशरथिः, shown once); a ñ- or ṇ-marked taddhita gives the
+    first vowel vṛddhi (7.2.117, Q), and a k-marked one too (Teacher Notes), and before a taddhita
+    that begins with a vowel or य् the base is bha and its final इ or अ drops (6.4.148) — so एकता and
+    बलवान् keep their base whole, पक्षी and पाणिनीयम् lose its last vowel, and लौकिक loses it and takes
+    vṛddhi; पाणिनीयम्, "taught by Pāṇini", and लौकिकम् derived with the teacher, and एकता and बलवान् by
+    the learner, बलवान्'s nominative a marked last line of c05.l03 with 8.2.9 inside it; the card of
+    -तर and -तम, ✓ as forms (5.3.57, 5.3.55, K), and of the pair यावत् … तावत्, ✓ (5.2.39, K), which
+    Volume 3 left to this chapter, with -मय, -वत् "like", -मात्र, -तः and -क read (◐), and Hitopadeśa
+    1.14, three -वत् words of likeness, read on it; the marker box and the bha box; दैवम्, a vṛddhi
+    taddhita of the owned देव by the vārttika देवाद्यञञौ, a headword for its sense "fate", with its
+    source line, Hitopadeśa 0.31; headwords पक्षः, वेदः, शास्त्रम्, व्याकरणम्, पण्डितः and दैवम्, six in
+    all (580 → 586); tools added 15; cells drilled 14.
+  - समासः · Compounds as Derivations (grammar): according to Pāṇini, a compound is a derivation —
+    under the heading 2.1.3, a pada with a case ending compounds with another (2.1.4), the whole is a
+    nominal base (1.2.46), and the endings inside are deleted (2.4.71), the first member keeping a
+    pada's rules, so that 8.2.7 drops the न् of राजन् in राजपुरुषः — with Whitney's account of the
+    first member beside it (§1249); the upapada जलजम्, owned since Volume 1: ड after जन् with a
+    locative (3.2.97), the ṭi dropped before the ḍ-marked affix (6.4.143; the ṭi, 1.1.64), the
+    compound by 2.2.19; the samāsānta टच् after -राजन् and -सखि, by 5.4.91, and महा- for महत्, by 6.3.46:
+    कपोतराजः, राजसखः, महाराजः; राजपुरुषः, जलजम् and कपोतराजः derived with the teacher, and जन्मदिनम्,
+    पङ्कजम् and महाराजः by the learner; Volume 3's four kinds filed as Pāṇini files them — the
+    karmadhāraya and the dvigu kinds of tatpuruṣa, and so the upapada and the prādi (2.2.18, the rule
+    that makes आ + गम् a compound in lesson 2's आगत्य), the bahuvrīhi and the dvandva apart; one card on
+    compound accent (6.1.223, 6.2.1, K), on which the Mahābhāṣya's verse on इन्द्रशत्रुः, a word that
+    harmed the sacrificer through a fault of accent, and its स्थूलपृषती stand beside Whitney (§§1267,
+    1295), and the 1.x glosses of इन्द्रशत्रु, which say one thing twice (p. 82; IR-026), are corrected
+    in the open: इन्द्रस्य शत्रुः "Indra's enemy" against इन्द्रः शत्रुः यस्य सः "he whose enemy is Indra",
+    only the meaning asked; headwords जन्म, मन्त्री, वार्ता, स्वभावः and युद्धम्, five in all (586 →
+    591); tools added 11; cells drilled 15.
+  - चतुर्थपरीक्षा · Chapter 4 Exam (review): five tasks in one closed-book 45-minute sitting
+    (duration 45, 2 minutes of them for instructions; 94 marks) — A (6 minutes, 30 marks), the -त,
+    the -तवत् and the present participle of ten owned verbs; B (7, 20), six pairs of sentences joined
+    with an absolutive, four -तुम् forms and four agent nouns; C (12, 18), three derivations, one from
+    each of lessons 2–4 — आगत्य, or गत्वा where the examiner's lot has drawn it; लौकिकम्; जलजम् — with
+    the toolbox card of 131 open, on a sheet that prints task C's three items above it, handed out at
+    minute 15 with the rest of the booklet, when the leaf of tasks A and B is collected, and taken
+    back when task C ends; D (11, 12), an unseen Hitopadeśa passage, a later part of the old tiger's
+    story, the trap sprung (Book 1, kathā 1, the prose after 1.16), with nine glosses and six
+    questions on who did what, and what first; E (7, 14), a day in six sentences, with two absolutive
+    chains, an infinitive of purpose and two -त forms with the doer in the instrumental — with
+    Station 0, about ten minutes, before the sitting and outside it, so that the room time is about
+    55 minutes. Pass: every task at its pass mark and the §19 quiz at 7/10. The chapter on one page
+    (§15): the kṛt card with the participle inventory, the k-marker card, the taddhita table with its
+    card and its two boxes, the compound's steps with the kinds and the accent card, the chapter's
+    derivations, the toolbox card — 131 tools in number order, each with its text and the English line
+    its lesson printed, and no bracket line — and the paradigm ledger. The retake sets use no item of
+    their tasks' remediation exercises, and D′ reads an unseen passage of its own, Hitopadeśa Book 2,
+    kathā 8, the prose after 2.123, past the part Chapter 3's retake read. After the sitting,
+    unscored, नयति, the Chapter 3 item, is derived again, and the thread verse उद्यमेन हि सिध्यन्ति… is
+    re-read for सुप्तस्य, the -त of स्वप्, and मनोरथैः, a compound; the first Station 0 items of v4.c05.l01
+    and v4.c05.l02 are booked. The ledger stays at 591.
+
+  No Hindi parallel prints in this chapter, as the fact base's decision 2 settled before drafting.
+  Vocabulary counts 8 · 7 · 6 · 5 · 0; cells drilled 18 · 19 · 14 · 15 · 0; tools added 7 · 9 · 15 ·
+  11 · 0. Self-study minutes: 57 · 53 · 55 · 56 · 40. JSON exports of the five lessons are added (110
+  lessons in `json/index.json`).
+- GLOSSARY: कृत्, निष्ठा, शतृ · शानच् — with 3.2.124's condition —, तुमुन्, तृच्, तुक्, तद्धित, वृद्ध,
+  मतुप्, टि, समासान्त and गति, twelve rows in all, added at the review; six rows updated with the
+  chapter's senses — अव्यय, by 1.1.40 and 1.1.39; समास, a derivation by 2.1.3–4, 1.2.46 and 2.4.71;
+  क्त्वा · ल्यप्, its formation, 7.1.37 as the Kāśikā reads it; उपपद, re-defined: the word in the
+  locative of a kṛt rule, the जल of जलज, not "a verb-noun as the second member"; प्रादि; and
+  प्रातिपदिकम्, by 1.2.46. At release, the row टि is given its first lesson, v4.c03.l01, which
+  taught the ṭi of 3.4.79, and a row is added for सम्प्रसारण (samprasāraṇa), the k-marker's third job,
+  first taught in v4.c03.l03 and a Hindi term of lessons 1, 2 and 5.
+- `research/notes/vol4-plan.md` §7.6: the corrections the Chapter 4 review made to the plan — three
+  of the fact base's thirteen rows amended (the exam's minutes, A 6, B 7, C 12, D 11, E 7; the reason
+  स्नाता is not printed; शक्नुवन्ति ✓); the Kāśikā corrections of the fact base's table 0.E entered in
+  §4.6's spelling list; four rows from Pass D — the -य of a prefixed verb not on the learner's list
+  ◐, झष् and यय् opened, the -सख samāsānta ✓, N3b cited at line 365; three rows entered at release
+  for points that later chapters must follow — 7.1.37 as the Kāśikā reads it, the plan's text amended
+  on the -ईयस् comparatives and -इष्ठ superlatives, and the ✓ sets at the exit of Chapter 4, ददत् ◐
+  and the -इन् words in the nominative singular only; and the rules the review settled, six in all.
 - **Research: the v4.c04 fact base** (`research/notes/vol4-ch4-derivation-and-compounds.md`),
   verified before drafting by three checkers with every finding challenged, and the chapter frame
   `curriculum/volume-4/chapter-04/chapter.md` (draft). Volume 4, Chapter 4 — कृत्-तद्धित-समासाः ·
@@ -25,6 +179,132 @@ All notable changes to the Sanskritam 2.0 curriculum. Format follows
   line numbers; a Whitney quotation that was about the infinitive. Ten editor's decisions are
   recorded in its §7; by the first, a ✓ form printed in a lesson's table is scored as a form
   whatever rule makes it, and a K rule is never asked. The Volume 4 plan's §7.6 gains 13 rows.
+- **v4.c04, first drafts of all five lessons** (`curriculum/volume-4/chapter-04/`), from the
+  verified fact base: lessons 1–4 (commit eeecca9) and the Chapter 4 exam, lesson 5 (commit
+  10de48e). They were not recorded here when they were committed; they were reviewed with the
+  chapter and are described above as shipped.
+
+### Changed
+
+- **The Volume 4 frame** (`curriculum/volume-4/volume.md`): still `draft`, until the volume's
+  last chapter ships. "Chapter 4, as delivered", added at the review with its review date, now
+  states what the chapter delivered as the lessons now print it: the five lessons with their tiers,
+  the derivations made with the teacher and the tools by lesson (7 · 9 · 15 · 11 · 0, 131 in the
+  toolbox, each lesson's listed), the card rules, the ledger at 591, the two readings opened from the
+  fourteen sūtras, the derivations the learner can now do and what is ✓ — शक्नुवन्ति among it, ददत् and
+  the -य of verbs not owned ◐ —, the 1.x errors corrected in the open, the authentic passages, the
+  exam's leaf and its sheet, and the thread verse read for सुप्तस्य and मनोरथैः. The exit figure 591 is
+  reached.
+- **The Chapter 4 frame** (`curriculum/volume-4/chapter-04/chapter.md`): `reviewed`. Its overview,
+  goals, can-do list, lessons table and assessment paragraph, brought into line at the review, agree
+  with the lessons as reviewed: 3.2.124 with its condition, 7.1.37 as the Kāśikā reads it, the
+  compounds in -सख, the 1.x corrections in full, the exam's minutes, its leaf and its sheet, task D's
+  passage "a later part" of the story, and the commentary source naming the readings taken from
+  ashtadhyayi.com's text; at release, its lessons table and assessment paragraph name मनोरथैः, a
+  compound, beside सुप्तस्य, as lesson 5 §17 reads the thread verse for both.
+- STYLE_GUIDE §8: 591 reached.
+- ROADMAP: Chapter 4 reviewed; Volume 4's counts; the status log; the preservation-map row for the
+  1.x lesson on the gerund and the infinitive (pp. 106–108), which v4.c04.l02 carries. README: the
+  counts.
+
+### Fixed
+
+- **v4.c04 review (passes A–D on the first drafts, 2026-12-04 → 2026-12-06 — Pass A on lessons 1–4
+  first, then Pass A on the exam, drafted after them, with Passes B, C and D — every finding checked
+  by an evidence verifier and every blocker or major one also by an independent skeptic, each
+  reviewer returning a coverage record; Pass C run three more times on the chapter as reviewed):**
+  106 findings confirmed (2 blockers, 35 major, 69 minor), 12 rejected, and 1 disputed between its
+  verifiers and adjudicated. Pass A, lesson by lesson, 77 — lesson 1: 19, lesson 2: 14, lesson 3: 15,
+  lesson 4: 17, lesson 5: 12; Pass B 10; Pass C 11; Pass D 8. The editor applied them in three steps:
+  Pass A on lessons 1–4, 271 fixes, all clean (commit 3ef9742); then Pass A on the exam with Passes B,
+  C and D, 217 fixes, with 9 found already made, 17 fixes of four findings and 2 of a fifth superseded
+  by the fix applied for the same problem, and 2 held (commit 9dccf08); then the six findings held —
+  five whose fixes collided with a fix already applied, and one disputed — each adjudicated against
+  the text as it then stood, with 12 fixes (commit d2c80fa, whose message counts seven). The two
+  blockers, both of lesson 3's quiz: Q1 offered "a verb ending" as a wrong option, where 5.3.56 तिङश्च
+  lets a taddhita follow a finite verb, as the editor had ruled; and Q9's wrong option "a god" is a
+  recorded meaning of the neuter दैवम् in both dictionaries the lesson cites — both are now options no
+  rule or dictionary makes true. The majors, in groups. The editor's rulings the drafts had not yet
+  followed: the -य shapes of verbs not on the learner's list — उपकृत्य, प्रदाय, उपगम्य, उपगत्य — are ◐ in
+  lesson 2 and wherever the chapter uses them, the fact base's retake C′ (1) asking प्रविश्य, as the
+  exam's draft already did; शक्नुवन्ति is
+  ✓; मृत is explained, not made; lesson 4's exercise 1 gains राजसखः, the -सख samāsānta ✓; S0-fe's key
+  accepts every ✓ nominative singular; the exam's drill no longer says aloud दृष्टः and लौकिकम्,
+  answers of tasks A and C — seven words now, अष्ट carrying ष्ट and कौतुकम् the औ; retake B′1 (4) no
+  longer shares its sentence and its absolutive with lesson 2's exercise 1 (3), task B's remediation
+  exercise. Grammar and sources: 3.2.124 is stated with its condition wherever it is stated; 7.1.37 is
+  stated as the Kāśikā reads it — the compound's first member an avyaya other than नञ् — in its English
+  line, the Hindi, derivation (a) and the box that corrects the 1.x gloss; तुक् has one marker, क्, and
+  the उ of तुमुन् is there to say the name; with -तम the group stands in the genitive or the locative,
+  the ablative only with -तर; "तल् has no marker" is corrected — vṛddhi comes with a ञ्, ण् or क्
+  marker; lesson 3's exercise 1 key accepts the senses Monier-Williams gives पात्रता and पात्रत्वम्; the
+  Kāśikā's pada-end example under 8.2.30 is वाक् itself; "सरः is your first s-stem headword" and "most of today's eleven
+  tools stand in Book 2" were false and are corrected; lesson 4's exercise 2 no longer requires the ◐
+  locative भूम्याम्. Load: the class plans of lessons 1–4, whose slots could not hold what was put in
+  them, are re-cut to what each slot holds, the overflow sent home (self-study 50 · 48 · 47 · 46 · 40
+  → 57 · 53 · 55 · 56 · 40, lesson 3's last three minutes added at the post-fix verification); task
+  C's three derivations get 12 minutes, the sitting re-cut to A 6, B 7, C 12, D 11, E 7. The exam: the
+  pages a learner holds while a task is open no longer work out its items — tasks A and B stand on a
+  leaf of their own, collected at minute 15, when the rest of the booklet and the sheet of task C's
+  three items above the card are handed out; retake C′ (1) gains the step that blocks guṇa; task D's
+  question (6) and its key agree; task A's key no longer credits bare stems; lesson 3's objective 2
+  and exercise 2 ask "according to Pāṇini". Coherence: GLOSSARY.md gains the chapter's twelve rows and
+  six updates, the false row उपपद among them. Among the minor findings: the volume frame gains
+  "Chapter 4, as delivered" and the plan's §7.6 four rows; Whitney is cited only for what each section
+  says (§282a for the instrumental doer, §968f for the infinitive, §943 for the agent noun); 3.4.72's
+  English line says "for the doer as well"; 1.1.39's English line names the word, not the affix; the
+  headings behind "(further headings: Teacher Notes)" are named in every teaching lesson's Teacher
+  Notes; the pause lines of lesson 4 are hyphenated; parentheses after Devanagari words that held a
+  number or a note are moved into square brackets; the quotations of Apte and Monier-Williams are
+  verbatim, with their homograph numbers; Citragrīva's flock is "the doves", as v3.c06.l02 names it.
+  The twelve rejected findings: six because Pass A on lessons 1–4 had already made the change, the
+  reviewers of the second set having read the drafts (lesson 4's cells drilled; lesson 3's Q1 option
+  (c), a claimed blocker; the राजसखः item; शक्नुवन्ति ✓; "five of today's eleven tools"; objective 4's
+  four card verbs); four as defensible as written ("Secondary Suffixes", the plan's own title and the
+  promises' wording; the Kāśikā's next lines under 5.1.115, which the second witness confirms;
+  लोष्ट्रवत् "like a clod", the e-text's word; the three absolutives of the e-text's chain under
+  3.4.21); and two of Pass A on lessons 3 and 4 (5.4.29's कन् named for बालकः and कुटुम्बकम्, the
+  tradition reading its list as open; राजपुरुषः called the Kāśikā's own example, as it is).
+  A post-fix verification re-read every changed file against the drafts (commit 10de48e), hunk by
+  hunk, in six jobs — one per lesson, and one for the chapter frame, the fact base, the volume frame,
+  GLOSSARY.md and the plan — each told which second-round fixes sat within two lines of a first-round
+  edit (24 of them): 49 follow-ups confirmed (5 major, 44 minor; 4 of them, left without a verdict,
+  adjudicated against the text) and 5 claimed defects refuted; 118 fixes applied, 3 found already
+  made and 9 superseded by the same change found in another job (commit ae1c6ff), then 8 for the four
+  adjudicated (commit 2d45820). The majors: lesson 2's six pointers to Teacher Notes that named no
+  heading; lesson 3's 4.1.95, read in no slot; lesson 4's Station 0 item 2, which named one marked
+  line of lesson 2's derivation (a), where it has two; the exam's booklet, whose task D page, in hand
+  during tasks A and B, worked out items of both; and the fact base's end-of-chapter ledger, brought
+  into line with the rulings (the -य of verbs not owned ◐, शक्नुवन्ति ✓, ददत् ◐; N3b's उपगम्य L). One
+  quiz option's text was changed on purpose: lesson 2's Q10 (c), "the king of the doves", its key and
+  spread unchanged. The editor's own corrections outside the passes: the rulings on the drafters'
+  questions, given after the drafts and before the review, which several drafts did not yet follow
+  and the review enforced; the S0-fg booking printed in pause form, its items after "·", at drafting
+  (commit 6f827dd); the application in three steps and the adjudication of the six held findings,
+  one fix merged by hand.
+
+  Pass C, second, third and fourth rounds (2026-12-06), on the chapter as reviewed, each with the
+  fact base's whole 24-item checklist and the citation-bearing hunks of the review's diff, refuted
+  findings not re-raised: 21 findings confirmed (2 major, 19 minor) and 1 rejected; 84 fixes (commits
+  47a446c, 0213081, 3734117). The second round's major: "Monier-Williams has only a-snātṛ" was false —
+  it lists snātṛ as a pointer to a-snātṛ "not fond of bathing" and has the -तृ noun "one who bathes, a
+  bather" only with a prefix, pra-snātṛ; the decision not to print स्नाता stands, and lesson 2 now
+  says that the opened dictionaries give it no meaning of its own. The third round's: lesson 2 §13 had
+  supported "वदति takes the person spoken to in the accusative" with a Hitopadeśa line whose gloss
+  reversed who speaks to whom — in the story the lord of the frogs is the speaker, and the e-text's
+  accusative is a slip — and now rests on Apte s.v. vad. Among the minors: the readings taken from
+  ashtadhyayi.com's text marked where they stand and worded as finished text, with no GRETIL line
+  cited; task D's passage "a later part" of the old tiger's story, not "the next part"; श्रेष्ठ the
+  superlative of प्रशस्य, and the -ईयस् comparatives and -इष्ठ superlatives named so; Monier-Williams's
+  abbreviation mark kept inside quotations; fifteen fact-base dictionary quotations made verbatim; the
+  Pañcatantra cited by book and story in learner text. The fourth round confirmed no blocker and no
+  major finding, and the citations rounds of the chapter end there (plan §7.6: a round is repeated
+  until one returns no blocker or major finding). The GRETIL e-texts could not be opened in the
+  review's session: every commentary line and passage was checked against the fact base's copies,
+  verified against the e-texts on 2026-11-18, the commentary lines also against ashtadhyayi.com's
+  text of the commentaries, the second witness, and the Hitopadeśa passages against the DCS text; the
+  GRETIL line numbers of the two Kāśikā readings taken from the second witness alone
+  stay an open item of the verification log.
 
 ## [0.21.0] — 2026-11-18
 

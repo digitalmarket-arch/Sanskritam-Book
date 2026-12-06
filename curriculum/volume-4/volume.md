@@ -10,7 +10,7 @@ cefr: "B1 → B2"
 chapters: 6
 status: draft
 created: 2026-11-10
-updated: 2026-11-18
+updated: 2026-12-06
 ---
 
 # Volume 4 — पाणिनीयम् · The Pāṇinian System
@@ -205,51 +205,60 @@ exam's +1-day item and lesson 5's +1-week item; v4.c04.l02 runs the exam's +1-we
 **Chapter 4, as delivered** (reviewed 2026-12-06). Five lessons: the participles as kṛt adjectives —
 kṛt (3.1.93), the niṣṭhā क्त and क्तवतु for past time (3.2.102, 1.1.26), शतृ and शानच् in place of
 laṭ (3.2.124) when the participle agrees with a word not in the nominative (with a nominative, by a
-further rule), and the k-marker's jobs (1.1.5, owned; 6.4.37, 6.1.15) with 8.2.30, D — with the two
-frames of -त, मया पुस्तकं पठितम् and रामो वनं गतः, Volume 3's R2 built and the participle inventory
-card; the absolutive, the infinitive and the -तृ agent noun (3.4.21, Q; 7.1.37, 6.1.71, 3.3.10,
-6.4.38, 1.1.40, 1.1.39, 8.3.24, 8.4.58, D), with the k-marker's three jobs side by side — कृत्वा /
-कर्तुम्, गत्वा / गन्तुम्, उक्त्वा / वक्तुम् — and Volume 3's R5 card closed; the taddhitas (7.2.117, Q;
-4.1.76, 4.1.92, 5.1.119, 5.2.94, 4.1.95, 6.4.148, 5.1.44, 7.3.50, 4.2.114, 1.1.73, 7.1.2, 5.2.115,
-8.2.9, 4.1.4, D), with the card of -तर, -तम, -मय, -वत्, यावत् … तावत्, -मात्र, -तः and -क; the compound
-as a derivation (2.1.3, 2.1.4, 2.4.71, 1.2.46, 2.2.18, 2.2.19, 3.2.97, 6.4.143, 1.1.64, 5.4.91,
-6.3.46, D), with Volume 3's four kinds filed as Pāṇini files them and one card on compound accent;
-and the Chapter 4 exam, one 45-minute sitting with Station 0 (about ten minutes) outside it, a room
-time of about 55 minutes, and the toolbox card open for task C only, after which नयति is derived again
-and the thread verse उद्यमेन हि सिध्यन्ति… re-read for सुप्तस्य, the -त of स्वप्. The card rules (K),
-looked up and never assessed: 3.4.72, 7.2.82, 8.2.40, 8.4.53 and 3.3.14 in lesson 1; 5.3.57, 5.3.55,
-4.3.143, 5.1.115 and 5.2.39 in lesson 3; 2.1.22, 6.1.223 and 6.2.1 in lesson 4. The toolbox after
-Chapter 4 holds 131 tools: 7 added in lesson 1, 9 in lesson 2, 15 in lesson 3, 11 in lesson 4 and
-none in the exam, whose card prints all 131 in number order with no bracket line. The ledger stands
-at 591 (26 ledger-new: 565 → 573 → 580 → 586 → 591 → 591): the participles, absolutives,
-infinitives and agent nouns of owned verbs, the transparent taddhitas and the compounds of owned
-members never count, and वृद्धः, आकर्णयति, दैवम्, स्वभावः and युद्धम् count once as lexicalised words.
-Two more readings are opened from the fourteen sūtras: झष् in lesson 1, for 8.2.40 on the card, and
-यय् in lesson 2, for 8.4.58. The derivations the learner can now do, in table form, according to
-Pāṇini: कृतम्, गतः, उक्तम्, पठितम्; आगत्य, गत्वा, गन्तुम्; पाणिनीयम्, लौकिकम्, एकता, बलवान्; राजपुरुषः,
-जलजम्, कपोतराजः, जन्मदिनम्, पङ्कजम्, महाराजः. What the learner produces is what the ledgers mark ✓:
-the -त form in every cell and the -तवत् nominatives of the verbs on the kṛt card; the present
-participle's masculine nominative singular and plural and locative singular (ददत् ◐) and every cell
-of -मान/-आन; the -त्वा, -य, -तुम् and -तृ forms of the card, the -तृ in T5's ✓ cells, except the -य
-shapes of verbs not on the learner's list, which are ◐; the -ता/-त्व words of the taddhita table in
-every cell, the nominatives of the -मत्/-वत् words, the nominative singular of the -इन् words, the
--तर/-तम forms and the pair यावत् … तावत्; the genitive tatpuruṣa from its vigraha, the -ज upapada on an
-owned locative noun, the -राज and -सख compounds by 5.4.91, महा- by 6.3.46, and the vigraha of the
-four kinds as Volume 3 made them. The 1.x errors are corrected in the open, each quoted from the
-page image: IR-024 (p. 105: शप् + य called a "future participle"), beside p. 104's participle card,
-whose "past passive participle" is kept with its condition; p. 96's line on 8.2.30; IR-017's second
-half (p. 96: झलां जश् झशि numbered 8.2.39 — it is 8.4.53, and 8.2.39 is झलां जशोऽन्ते); the gloss of
-7.1.37 and the use of 3.3.10 (pp. 106–107), the 1.x lesson of pp. 106–108 restored with production;
-and IR-026 (p. 82: two glosses of इन्द्रशत्रु that say one thing twice), beside the Mahābhāṣya's
-इन्द्रशत्रुः and Whitney. The authentic passages keep their e-texts' words, each printing change
-listed in Teacher Notes: in lessons 1 and 2, the first two sentences of the Hitopadeśa's story of
-the old tiger and the traveller (Book 1, kathā 1, the prose after 1.5), 4 glossed of 20 words and 1
-of 8; in the exam, unseen, a later part, the trap sprung (the prose after 1.16), 9 of 45; and in
-its retake a passage of its own, Book 2, kathā 8, the prose after 2.123, past the part Chapter 3's
-retake read, 4 of 22. The serial runs from the crocodile's visit to the open sea,
-where he resolves to tell the truth (Chapter 4, episodes 1–4). Station 0 leaves the chapter as
-booked: v4.c05.l01 runs the exam's +1-day item and lesson 4's +1-week item; v4.c05.l02 runs the
-exam's +1-week item.
+further rule), and the k-marker's jobs (1.1.5, owned; 6.4.37, 6.1.15) with 8.2.30, D — with कृतम् and
+गतः derived, the two frames of -त, मया पुस्तकं पठितम् and रामो वनं गतः, Volume 3's R2 built, the
+participle inventory card and IR-024 corrected; the absolutive, the infinitive and the -तृ agent noun
+(3.4.21, Q; 7.1.37, 6.1.71, 3.3.10, 6.4.38, 1.1.40, 1.1.39, 8.3.24, 8.4.58, D) — -त्वा for the earlier of
+two actions with one doer, -य in a compound headed by an avyaya other than नञ्, as after a prefix, and
+-तुम् after the root that names the purpose — with आगत्य derived, the k-marker's three jobs side by
+side — कृत्वा / कर्तुम्, गत्वा / गन्तुम्, उक्त्वा / वक्तुम् — and Volume 3's R5 card closed; the taddhitas
+(7.2.117, Q; 4.1.76, 4.1.92, 5.1.119, 5.2.94, 4.1.95, 6.4.148, 5.1.44, 7.3.50, 4.2.114, 1.1.73, 7.1.2,
+5.2.115, 8.2.9, 4.1.4, D), with पाणिनीयम् and लौकिकम् derived and the card of -तर, -तम, -मय, -वत्,
+यावत् … तावत्, -मात्र, -तः and -क; the compound as a derivation (2.1.3, 2.1.4, 2.4.71, 1.2.46, 2.2.18,
+2.2.19, 3.2.97, 6.4.143, 1.1.64, 5.4.91, 6.3.46, D), with राजपुरुषः, जलजम् and कपोतराजः derived, the
+compounds in -राज and -सख by 5.4.91, Volume 3's four kinds filed as Pāṇini files them, one card on
+compound accent and IR-026 corrected; and the Chapter 4 exam, one 45-minute sitting with Station 0
+(about ten minutes) outside it, a room time of about 55 minutes, and the toolbox card open for task C
+only — a sheet that prints task C's three items above the card, handed out at minute 15 with the rest
+of the booklet, when the leaf of tasks A and B, the only leaf in hand until then, is collected —
+after which नयति is derived again and the thread verse उद्यमेन हि सिध्यन्ति… re-read for सुप्तस्य, the -त
+of स्वप्, and मनोरथैः, a compound. The card rules (K) of the chapter, looked up and never assessed:
+3.4.72, 7.2.82, 8.2.40, 8.4.53 and 3.3.14 in lesson 1; 5.3.57, 5.3.55, 4.3.143, 5.1.115 and 5.2.39 in
+lesson 3; 2.1.22, 6.1.223 and 6.2.1 in lesson 4. The toolbox
+after Chapter 4 holds 131 tools: 7 added in lesson 1 (3.1.93, 3.2.102, 1.1.26, 3.2.124, 6.4.37, 8.2.30,
+6.1.15), 9 in lesson 2 (3.4.21; 7.1.37, 6.1.71, 3.3.10, 6.4.38, 1.1.40, 1.1.39, 8.3.24, 8.4.58), 15 in
+lesson 3 (7.2.117; 4.1.76, 4.1.92, 5.1.119, 5.2.94, 4.1.95, 6.4.148, 5.1.44, 7.3.50, 4.2.114, 1.1.73,
+7.1.2, 5.2.115, 8.2.9, 4.1.4), 11 in lesson 4 (2.1.3, 2.1.4, 2.4.71, 5.4.91, 1.2.46, 2.2.18, 2.2.19,
+3.2.97, 6.4.143, 1.1.64, 6.3.46) and none in the exam, whose card prints all 131 in number order with
+no bracket line. The ledger stands at 591 (26 ledger-new: 565 → 573 → 580 → 586 → 591 → 591): the
+participles, absolutives, infinitives and agent nouns of owned verbs, the transparent taddhitas and
+the compounds of owned members never count, and वृद्धः, आकर्णयति, दैवम्, स्वभावः and युद्धम् count once as
+lexicalised words. Two more readings are opened from the fourteen sūtras: झष् in lesson 1, for 8.2.40
+on the card, and यय् in lesson 2, for 8.4.58. The derivations the learner can now do, in table form,
+according to Pāṇini: कृतम्, गतः, उक्तम्, पठितम्; आगत्य, गत्वा, गन्तुम्; पाणिनीयम्, लौकिकम्, एकता,
+बलवान्; राजपुरुषः, जलजम्, कपोतराजः, जन्मदिनम्, पङ्कजम्, महाराजः. What the learner produces is what the
+ledgers mark ✓: the -त form in every cell and the -तवत् nominatives of the verbs on the kṛt card; the
+present participle's masculine nominative singular and plural and locative singular (ददत् ◐) and
+every cell of -मान/-आन; the -त्वा, -य, -तुम् and -तृ forms of the card, the -तृ in T5's ✓ cells, except
+the -य shapes of verbs not on the learner's list, which are ◐; स्नाति, आकर्णयति and आलोचयति in laṭ P, शक्नोति in laṭ P singular and its 3rd
+plural शक्नुवन्ति; the -ता/-त्व words of the taddhita table in every cell, the nominatives of the
+-मत्/-वत् words, the nominative singular of the -इन् words, the -तर/-तम forms and the pair यावत् …
+तावत्; the genitive tatpuruṣa from its vigraha, the -ज upapada on an owned locative noun, the -राज and
+-सख compounds by 5.4.91, महा- by 6.3.46, and the vigraha of the four kinds as Volume 3 made them. The
+1.x errors are corrected in the open, each quoted from the page image: IR-024 (p. 105: शप् + य called
+a "future participle"), beside p. 104's participle card, whose "past passive participle" is kept with
+its condition; p. 96's line on 8.2.30; IR-017's second half (p. 96: झलां जश् झशि numbered 8.2.39 — it
+is 8.4.53, and 8.2.39 is झलां जशोऽन्ते); the gloss of 7.1.37 and the use of 3.3.10 (pp. 106–107), the
+1.x lesson of pp. 106–108 restored with production; and IR-026 (p. 82: two glosses of इन्द्रशत्रु that
+say one thing twice), beside the Mahābhāṣya's इन्द्रशत्रुः and Whitney. The authentic passages keep
+their e-texts' words, each printing change listed in Teacher Notes: in lessons 1 and 2, the first two
+sentences of the Hitopadeśa's story of the old tiger and the traveller (Book 1, kathā 1, the prose
+after 1.5), 4 glossed of 20 words and 1 of 8; in the exam, unseen, a later part, the trap sprung (the
+prose after 1.16), 9 of 45; and in its retake a passage of its own, Book 2, kathā 8, the prose after
+2.123, past the part Chapter 3's retake read, 4 of 22. The serial runs from the crocodile's visit to
+the open sea, where he resolves to tell the truth (Chapter 4, episodes 1–4). Station 0 leaves the
+chapter as booked: v4.c05.l01 runs the exam's +1-day item and lesson 4's +1-week item; v4.c05.l02
+runs the exam's +1-week item.
 
 ## Entry and exit
 

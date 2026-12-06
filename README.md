@@ -86,6 +86,6 @@ reviewed; Volume 2 (Words & Sentences) is content-complete — 30 lessons, all r
 (2026-11-01). Both volumes went through an independent error sweep on 2026-11-10
 (0.12.1). Volume 3 (Core Grammar) is content-complete — 30 lessons, all reviewed (0.18.0,
 2026-11-10). That makes 91 reviewed lessons in Volumes 1–3. Volume 4 (The Pāṇinian System)
-is planned in full and under way: Chapters 1–3 of 6 are reviewed (14 lessons; 0.19.0, 2026-11-13,
-0.20.0, 2026-11-17, and 0.21.0, 2026-11-18), which brings the course to 105 reviewed lessons.
-Chapter status: [ROADMAP.md](ROADMAP.md); history: [CHANGELOG.md](CHANGELOG.md).
+is planned in full and under way: Chapters 1–4 of 6 are reviewed (19 lessons; 0.19.0, 2026-11-13,
+0.20.0, 2026-11-17, 0.21.0, 2026-11-18, and 0.22.0, 2026-12-06), which brings the course to 110
+reviewed lessons. Chapter status: [ROADMAP.md](ROADMAP.md); history: [CHANGELOG.md](CHANGELOG.md).

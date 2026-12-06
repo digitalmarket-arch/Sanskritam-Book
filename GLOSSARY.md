@@ -172,9 +172,10 @@ Rows are not strictly sorted (later additions were appended); search by IAST or 
 | तद्धित | taddhita | a secondary affix, after a word (4.1.76, to the end of Book 5) | तद्धित प्रत्यय | v4.c04.l03 |
 | वृद्ध | vṛddha | a word whose first vowel is a vṛddhi vowel (1.1.73): पाणिनि; as a word, वृद्धः "old", a ledger headword of v4.c04.l01 | वृद्ध | v4.c04.l03 |
 | मतुप् | matup | the taddhita -मत्/-वत्, "who has it" (5.2.94, 8.2.9) | मतुप् | v4.c04.l03 |
-| टि | ṭi | the last vowel with what follows it (1.1.64): the अन् of जन् | टि | v4.c04.l04 |
+| टि | ṭi | the last vowel with what follows it (1.1.64): the अ of the ātmanepada ending त, which becomes ए by 3.4.79 — लभते [v4.c03.l01, the rule in Teacher Notes there]; the अन् of जन्, dropped before the ḍ-marked ड by 6.4.143, with 1.1.64 a tool from v4.c04.l04 | टि | v4.c03.l01 |
 | समासान्त | samāsānta | an affix at a compound's end: टच् after -राजन् and -सखि, by 5.4.91: कपोतराजः, राजसखः | समासान्त प्रत्यय | v4.c04.l04 |
 | गति | gati | a prefix or particle joined to a verb, so named by rules in Teacher Notes (v4.c04.l04), which compounds with a kṛt form of it (2.2.18): ऊरीकृत्य [◐] | गति | v4.c04.l04 |
+| सम्प्रसारण | samprasāraṇa | a semivowel replaced by its matching vowel, the vowel after it then merging into it (a rule in Teacher Notes): र् → ऋ in पृच्छति, before a ṅ-marked class sign (6.1.16, v4.c03.l03); व् → उ in उक्त and सुप्त, before a k-marked affix (6.1.15) — the k-marker's third job (v4.c04.l01) | सम्प्रसारण | v4.c03.l03 |
 
 ## Course meta-vocabulary
 

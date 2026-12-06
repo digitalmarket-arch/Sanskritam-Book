@@ -41,10 +41,10 @@ media:
     - "planned:assets/quizzes/volume-4/v4c04l05-quiz-key.md"
 tags: [review, exam, krt, participle, absolutive, infinitive, agent-noun, taddhita, samasa, derivation,
        toolbox-card, hitopadesha, unseen-reading, spiral, spaced-review]
-status: draft
+status: reviewed
 version: 0.1.0
 authors: [Sanskritam Editorial]
-reviewers: []
+reviewers: ["Editorial review passes A–D, 2026-12-06"]
 created: 2026-12-06
 updated: 2026-12-06
 ---

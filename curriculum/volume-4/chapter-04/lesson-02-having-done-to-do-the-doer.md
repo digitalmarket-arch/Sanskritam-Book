@@ -41,12 +41,12 @@ media:
     - "planned:assets/quizzes/volume-4/v4c04l02-quiz.md"
     - "planned:assets/quizzes/volume-4/v4c04l02-quiz-key.md"
 tags: [grammar, panini, krt, absolutive, ktva, lyap, tumun, infinitive, agent-noun, k-marker, avyaya, hitopadesha, reading, serial, spaced-review]
-status: draft
+status: reviewed
 version: 0.1.0
 authors: [Sanskritam Editorial]
-reviewers: []
+reviewers: ["Editorial review passes A–D, 2026-12-06"]
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-06
 ---
 
 ## 1. Hook
@@ -1541,8 +1541,8 @@ it, you find its doer, you never build it") and §15 (2), the card's five forms;
 (the class card and the substitute-stem card); v3.c05.l03 §4 (1.1.37); v4.c02.l01 (2.4.82 and नमः).
 Lesson 1, drafted in parallel, was opened at the end of this drafting: its §20 +1-day booking, §15 (1)
 forms table, §15 (2) kṛt card ("Lesson 2 adds four columns … and the rows of its own new verbs"),
-§15 (3) k-marker card, §12 mistakes 3–4 and §17 episode 1 are as this lesson points to them; pointers
-to it must be re-checked if it changes at review.
+§15 (3) k-marker card, §12 mistakes 3–4 and §17 episode 1 are as this lesson points to them; the
+pointers hold against lesson 1 as reviewed (checked again at release).
 
 ## 23. AI Image Prompt
 
@@ -1622,8 +1622,8 @@ Narration for the lesson video (§24): §8 Steps 1 and 5. Sanskrit terms carry I
   identical, character for character, to the chapter fact base
   (`research/notes/vol4-ch4-derivation-and-compounds.md`, Station 0 table). The first was taken from
   the fact base's table and then diffed against v4.c04.l01 §20, drafted in parallel and on disk at
-  the end of this drafting: identical, character for character; the two lessons must be diffed again
-  if either changes at review. §20 books six joins, +1 day, run by v4.c04.l03, and "derive आगत्य",
+  the end of this drafting: identical, character for character; diffed again at review and at release,
+  against both lessons as reviewed: identical. §20 books six joins, +1 day, run by v4.c04.l03, and "derive आगत्य",
   +1 week, run by v4.c04.l04, verbatim from the fact base.
 - **Related lessons:** reviews v4.c04.l01 (Station 0 item 1; the k-marker card; the -त forms; the
   first frame of -त in the reading; the serial's episode 1), v4.c03.l06 (Station 0 item 2), v3.c06.l01

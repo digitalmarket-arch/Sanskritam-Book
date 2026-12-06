@@ -40,12 +40,12 @@ media:
     - "planned:assets/quizzes/volume-4/v4c04l03-quiz.md"
     - "planned:assets/quizzes/volume-4/v4c04l03-quiz-key.md"
 tags: [grammar, panini, taddhita, vrddhi, bha, matup, ini, abstract-nouns, comparative, yavat-tavat, hitopadesha, serial, spaced-review]
-status: draft
+status: reviewed
 version: 0.1.0
 authors: [Sanskritam Editorial]
-reviewers: []
+reviewers: ["Editorial review passes A–D, 2026-12-06"]
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-06
 ---
 
 ## 1. Hook
@@ -1672,8 +1672,8 @@ reads the cue, not the English spelling.
 - **Station 0 chain:** §3 runs v4.c04.l02's +1-day booking (six joins) and v4.c04.l01's +1-week booking
   (derive उक्तम्). Both were taken from the chapter fact base's Station 0 table
   (`research/notes/vol4-ch4-derivation-and-compounds.md`) and diffed against the two lessons' §20 as they
-  stand on disk at drafting: identical, character for character; the three files must be diffed again
-  if any changes at review. §20 books six new words (+1 day, run by v4.c04.l04) and "derive पाणिनीयम्"
+  stand on disk at drafting: identical, character for character; diffed again at review and at release,
+  against the three lessons as reviewed: identical. §20 books six new words (+1 day, run by v4.c04.l04) and "derive पाणिनीयम्"
   (+1 week, run by v4.c04.l05), verbatim from the fact base.
 - **Related lessons:** reviews v4.c04.l02 (Station 0 item 1; the kṛt affix after a root beside the
   taddhita after a word; ज्ञातुम् on its card; the serial's episode 2), v4.c04.l01 (Station 0 item 2;

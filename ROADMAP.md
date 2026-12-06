@@ -76,7 +76,7 @@ planned chapter exit reached).
 | 1 | माहेश्वराणि सूत्राणि — The Fourteen Sūtras | 4 | ✅ reviewed |
 | 2 | अष्टाध्यायीप्रवेशः — Inside the Aṣṭādhyāyī | 4 | ✅ reviewed |
 | 3 | धातुः तिङ्विस्तारश्च — Roots & the Full Verb | 6 | ✅ reviewed |
-| 4 | कृत्-तद्धित-समासाः — Derivation & Compounds | 5 | ⬜ |
+| 4 | कृत्-तद्धित-समासाः — Derivation & Compounds | 5 | ✅ reviewed |
 | 5 | प्रयोगाः विभक्तिविस्तारश्च — Voices & Case in Depth | 5 | ⬜ |
 | 6 | सूत्रपाठः — Reading Real Sūtras | 4 | ⬜ |
 
@@ -95,8 +95,8 @@ the Pañcatantra 4 frame story; in Chapter 6 the Kāśikā on the sūtras read a
 Laghusiddhāntakaumudī's prakriyā of बभूव), and what is left to Volume 5. Its last task is
 the learner deriving भू → भवति, in task C of v4.c06.l04. Volume frame:
 `curriculum/volume-4/volume.md`.
-**Under way 2026-11-18:** Chapters 1–3 of 6 are reviewed — 14 of 28 lessons, 57 of 119
-ledger-new words, 565 readable words (the first three planned chapter exits reached), 89 tools in
+**Under way 2026-12-06:** Chapters 1–4 of 6 are reviewed — 19 of 28 lessons, 83 of 119
+ledger-new words, 591 readable words (the first four planned chapter exits reached), 131 tools in
 the learner's toolbox.
 
 ## Volume 5 — साहित्यम् · Literature & Mastery (B2 → C1)
@@ -451,6 +451,51 @@ The book PDF is built per volume only when every chapter is ✅ (see `build/READ
   कृत्-तद्धित-समासाः — Derivation & Compounds (planned in the Volume 4 plan's §4.4: five lessons —
   the participles as kṛt adjectives; the absolutive, the infinitive and the agent noun; the
   taddhitas; the compound as a derivation; the Chapter 4 exam — 565 → 591; no fact base yet).
+- **2026-12-06** — **v4.c04 कृत्-तद्धित-समासाः complete and reviewed (0.22.0)**: four grammar lessons
+  and the Chapter 4 exam. The participles taken apart, according to Pāṇini, into a root and a kṛt, an
+  affix after a root that is not a tiṅ (3.1.93): the niṣṭhā क्त and क्तवतु for past time (3.2.102,
+  1.1.26), whose क् stops guṇa (1.1.5), takes away a root's nasal by 6.4.37, as in गत, and brings
+  samprasāraṇa by 6.1.15, as in उक्त, its क् by 8.2.30 — कृतम् and गतः derived, and Volume 3's R2
+  frame, मया कृतम्, built beside रामो वनं गतः; शतृ and शानच् in place of laṭ when the participle
+  agrees with a word not in the nominative (3.2.124), and the participle inventory card; the
+  absolutive — -त्वा for the earlier of two actions with one doer (3.4.21), -य in a compound headed
+  by an avyaya other than नञ्, as after a prefix (7.1.37, with 6.4.38 and the augment तुक् of 6.1.71)
+  — the infinitive -तुम् after the root that names the purpose (3.3.10), and the agent noun in -तृ,
+  the k-marker's three jobs side by side in कृत्वा / कर्तुम्, गत्वा / गन्तुम्, उक्त्वा / वक्तुम्,
+  with आगत्य derived and Volume 3's R5 card closed; the taddhitas, an affix after a word (4.1.76),
+  with vṛddhi of the first vowel before a ñ- or ṇ-marked one (7.2.117) and the last vowel of a bha
+  base dropped (6.4.148), with पाणिनीयम् and लौकिकम् derived, and -तर, -तम and यावत् … तावत् on a
+  card; the compound as a derivation — two padas, one nominal base, the endings inside deleted
+  (2.1.3–4, 1.2.46, 2.4.71), the first member still a pada (राजपुरुषः), the upapada जलजम्, by 3.2.97,
+  6.4.143 and 2.2.19, the samāsānta of 5.4.91, with 6.3.46, in कपोतराजः, महाराजः and राजसखः — with
+  Volume 3's four kinds filed as Pāṇini files them and one card on compound accent; the Chapter 4
+  exam, five tasks in one closed-book 45-minute sitting with the toolbox card of 131 open for task C
+  only, among them three derivations and an unseen Hitopadeśa passage, a later part of the old
+  tiger's story. The 1.x book's errors in this territory (IR-024: शप् + य called a "future
+  participle", p. 105; IR-017's second half: झलां जश् झशि numbered 8.2.39, p. 96; p. 96's line on
+  8.2.30; the gloss of 7.1.37 and the use of 3.3.10, pp. 106–107; IR-026: the two glosses of
+  इन्द्रशत्रु that say one thing twice, p. 82) are quoted from the page images and corrected in the
+  open, and the 1.x lesson on the gerund and the infinitive is restored with production. Fact base
+  verified before drafting (96 confirmed findings, 2 of them blocking: 3.3.10's English line had the
+  purpose backwards, and a course-written joined line kept a visarga before a voiced consonant);
+  review passes A–D, Pass A lesson by lesson, on lessons 1–4 first and then on the exam with Passes
+  B, C and D (106 findings confirmed, 2 of them blocking — two wrong options of lesson 3's quiz that
+  a rule or a dictionary makes right — and 35 major, among them editor's rulings the drafts had not
+  yet followed, class slots that could not hold what was put in them, 7.1.37 stated without the
+  Kāśikā's reading of its condition, text said before the sitting and pages in hand during it that
+  worked out items of the exam, and a retake item taken from the exercise its task sends the learner
+  to; applied in three steps, 271, 217 and 12 fixes, the last for the six findings held and
+  adjudicated); post-fix verification of every changed file in six jobs (49 follow-ups confirmed, 5
+  of them major; 126 fixes); three more citation rounds on the chapter as reviewed (21 findings
+  confirmed, 2 of them major — Monier-Williams said to have only a-snātṛ, and a Hitopadeśa line whose
+  gloss reversed who speaks to whom; 84 fixes), the fourth with no blocker or major finding, after
+  which the chapter's citation rounds end. 26 ledger-new (591 cumulative, the fourth planned Volume 4
+  exit); 131 tools in the learner's toolbox; 110 reviewed lessons (91 in Volumes 1–3, 19 in Volume
+  4), validator green, exports current. Next: v4.c05 प्रयोगाः विभक्तिविस्तारश्च — Voices & Case in
+  Depth (planned in the Volume 4 plan's §4.5: five lessons — the passive and the impersonal; the
+  causative and the case of the one made to act; the consonant stems as one system, with the
+  numerals; the kāraka map and the locative absolute; the Chapter 5 exam — 591 → 617; no fact base
+  yet).
 
 ## Content preservation map (from the 1.x curriculum)
 
@@ -475,7 +520,7 @@ Verified-correct 1.x material and where it lands in 2.0:
 | tad/idam/numeral paradigms (pp.111–113, 125–127) | v3.c02 (numeral nom./acc.); v3.c05.l02 (tad/idam) — तद् in three genders re-derived as the model table in §15, सः and सा from one stem and every other cell from त-, the key cells of इदम्, the 1.x errors listed with their corrections in §22; v4.c05 (numeral system) |
 | Upasarga list (p.115) | v3.c05.l03 — the tradition's twenty-two (1.4.58 as the Kāśikā gives it) on the reference card of §15, beside Whitney's nineteen; the 1.x errors (अति and उप printed twice, नि and अपि left out) listed with their corrections in §22 |
 | rājan aṅga/pada/bha example (pp.97–99) | v4.c02.l01 — the example carried: राजन् sorted before twelve endings into strong, pada and bha in §18 exercise 3, by the rule of §8 Step 4 and the three boxes of §15, aṅga before every affix (1.4.13), with राजभिः by 8.2.7 and राज्ञा by 6.4.134 derived in §13, राजा read, and the whole paradigm shown as display from Whitney §424 (its cells ✓ in v4.c05.l03); the 1.x errors of the rājan card (p.98: 1.4.18 glossed with "sibilant + vowel", the "3rd-7th cases", राजा called pada and राजानम् aṅga) listed with their corrections in §8 Step 4, quoted from the page image |
-| Gerund/infinitive lesson (pp.106–108) | v4.c04 |
+| Gerund/infinitive lesson (pp.106–108) | v4.c04.l02 — the lesson carried and restored with production: the absolutive -त्वा / -य and the infinitive -तुम् in §8 Steps 1–4, on the kṛt card of §15 (2) and in §18 exercises 1–3, six of its forms of कृ and गम् — कृत्वा, गत्वा, आगत्य, उपगम्य [◐], कर्तुम्, गन्तुम् — cells of the card, and its gloss of 3.4.21, "For two acts with the same agent, the earlier one takes ktvā" (p.106), kept in §4; the agent noun in -तृ, which the 1.x lesson does not have, set beside the infinitive in §8 Steps 5–6 and §18 exercise 4; the 1.x errors of the lesson, quoted from the page images, listed with their corrections: the gloss of 7.1.37, "After a prefix (other than नञ्), क्त्वा becomes ल्यप्" (p.106), in §8 Step 3 — the sūtra says a compound whose first member is not नञ्, which the Kāśikā reads as an avyaya other than नञ्; the use of 3.3.10 (p.107) made exact in §8 Step 4 — तुमुन् goes after the root that names the purpose, सः वेदं पठितुम् आगच्छति is 3.3.10's own kind, and रामः ग्रामं गन्तुम् इच्छति rests on another rule; three claims of pp.106–107 with no count, method or source behind them quoted only in Teacher Notes, the Kāśikā's own chain of absolutives under 3.4.21 standing in §4 in the place of the last |
 | Meta-rules 8.2.1/1.1.56/1.4.2 (pp.115–117) | v4.c06 |
 | "Read a Real Sūtra" (pp.130–134) | v4.c06 (expanded to a chapter) |
 | Composition formula (pp.130–131) | v5.c05 |

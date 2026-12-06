@@ -444,5 +444,5 @@ the 2026-10 deep audit, which removed eight double counts); Volume 3, as planned
 `research/notes/vol3-plan.md` §3 — 387 · 411 · 439 · 460 · 488 · 508 (all six reached, at
 the reviews of v3.c01, v3.c02, v3.c03, v3.c04, v3.c05 and v3.c06; Volume 3 is complete at
 508); Volume 4, as planned in `research/notes/vol4-plan.md` §3 — 521 · 537 · 565 ·
-591 · 617 · 627 (119 new headwords, 508 → 627; 521, 537 and 565 reached, at the reviews of
-v4.c01, v4.c02 and v4.c03; the rest are planned figures until their chapters ship).
+591 · 617 · 627 (119 new headwords, 508 → 627; 521, 537, 565 and 591 reached, at the reviews
+of v4.c01, v4.c02, v4.c03 and v4.c04; the rest are planned figures until their chapters ship).
