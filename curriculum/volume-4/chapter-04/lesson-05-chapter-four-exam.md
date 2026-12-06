@@ -189,7 +189,7 @@ rule before 2.2.38. The rules that reshape a base or the affix after it — 6.4.
 of 8.2–8.4 — 8.2.7, 8.2.9, 8.2.30, 8.3.24, 8.4.58 — act after every rule before them, last in every
 table.
 
-Task D's passage is the next part of the story that lessons 1 and 2 began.
+Task D's passage is a later part of the story that lessons 1 and 2 began.
 
 > **[HISTORY · इतिहासः]** The Hitopadeśa, the book of fables task D's passage comes from, is dated c.
 > 9th–12th century CE on the scholarly estimate. [REF:hitopadesha]
@@ -1138,7 +1138,7 @@ joins, sentences of your own; C is a derivation written with the card; D is read
 | A participles | the -त, the -तवत् and the present participle of ten verbs | 6 min | 30 | 22/30 |
 | B absolutive, infinitive, agent | B1 six joins; B2 four -तुम् forms; B3 four agent nouns | 7 min | 20 | 15/20 |
 | C derivations | one form from each of lessons 2–4, derived in table form — card open | 12 min | 18 | 13/18 |
-| D an unseen passage | the old tiger's story, the next part: nine glosses, six questions | 11 min | 12 | 8/12 |
+| D an unseen passage | the old tiger's story, a later part: nine glosses, six questions | 11 min | 12 | 8/12 |
 | E a day in six sentences | two absolutive chains, a -तुम् of purpose, two -त forms with the doer in the instrumental, one of your own | 7 min | 14 | 10/14 |
 
 Instructions and the hand-out take the remaining 2 minutes (2 + 6 + 7 + 12 + 11 + 7 = 45). The marks
@@ -1727,7 +1727,7 @@ ending masculine:
 | 5 | (one word) | 2.2.19 उपपदमतिङ् [D] · 1.2.46 [D] | the upapada compounds with the kṛt-final word, before any ending of its own; the compound is a prātipadika |
 | 6 | वन + ज | 2.4.71 [D] | the ending inside, ङि, is deleted |
 | 7 | वनज + सुँ → वनजस् → वनजरुँ → वनजः | 8.2.66 [D] · 8.3.15 [D] | the masculine nominative singular: स् → रुँ → visarga |
-| 8 | **वनजः** | — | joined: "forest-born, sylvan, wild" [REF:monierwilliams1899 s.v. vana-ja] |
+| 8 | **वनजः** | — | joined: "f˚-born, sylvan, wild" (f˚: forest) [REF:monierwilliams1899 s.v. vana-ja] |
 
 Six marks: steps 1, 2 (the string; its rule is in Teacher Notes), 3, 5, 6 and 7. Scoring of all three
 as C.
@@ -1793,8 +1793,8 @@ and prints no number — but for 1.1.56, which §19's key to task C (1) prints a
   in ashtadhyayi.com's text), says so under 1.1.56: the kit-ness of क्त्वा passes to ल्यप्.
 
 **The passage of task D, N3b — the printing changes.** Hitopadeśa 1, kathā 1, the prose after 1.16
-(`hitop_u.htm`, line 365), to the traveller's thought; the next part of the story whose first two
-sentences lessons 1 and 2 read (line 315). The IAST line is the e-text's, its hyphens and punctuation
+(`hitop_u.htm`, line 365), to the traveller's thought; a later part of the story whose first two
+sentences lessons 1 and 2 read (line 315); verses 1.6–1.16 and the prose around them stand between the two. The IAST line is the e-text's, its hyphens and punctuation
 kept. The Devanagari drops the hyphens, prints the course's daṇḍa for the e-text's "|", prints the dash
 after *avadat* as the spaced dash of a speech frame, and prints the e-text's final dash — where the
 traveller's thought, a verse, begins — as a daṇḍa. No comma follows अहह: the e-text has none. Nothing

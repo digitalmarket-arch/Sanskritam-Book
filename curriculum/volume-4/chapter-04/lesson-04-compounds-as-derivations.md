@@ -934,19 +934,20 @@ TRADITION and FACT side by side. The two rules are card lines (§8 Step 6); no a
 ### (4) The -ज list [read after exercise 2]
 
 Each -ज word of the lesson, with its vigraha and its sense in Monier-Williams, which prints each of
-the six of exercise 2 as an adjective of three genders (mfn.): -जः, -जा, -जम्.
+the six of exercise 2 as an adjective of three genders (mfn.): -जः, -जा, -जम्. Monier-Williams shortens a word
+already given under the headword to its first letter and ˚: f˚ is "forest", r˚ "river", m˚ "mountain".
 
 | -ज word | vigraha | Monier-Williams |
 |---|---|---|
 | जलजम् | जले जायते इति | s.v. jala-ja: "produced or born or living or growing in water"; n., = jala-ruh, "a day-lotus" |
 | पङ्कजम् | पङ्के जायते इति | s.v. paṅka-ja: "‘mud-born’, a species of lotus" |
-| वनजः | वने जायते इति | s.v. vana-ja: "forest-born, sylvan, wild" |
+| वनजः | वने जायते इति | s.v. vana-ja: "f˚-born, sylvan, wild" |
 | समुद्रजः | समुद्रे जायते इति | s.v. sam-udra-ja: "produced or found in the sea", with the Pañcatantra among its sources |
 | देशजः | देशे जायते इति | s.v. deśa-ja: "‘country born’, native" |
 | गृहजः | गृहे जायते इति | s.v. gṛha-ja: "born in the house" |
-| नदीजः | नद्याम् जायते इति | s.v. nadī-ja: "river-born" |
+| नदीजः | नद्याम् जायते इति | s.v. nadī-ja: "r˚-born" |
 | अग्निजः | अग्नौ जायते इति | s.v. agni-ja: "‘fire-born’, produced by or in fire" |
-| पर्वतजः | पर्वते जायते इति | s.v. parvata-ja: "‘mountain-born’" |
+| पर्वतजः | पर्वते जायते इति | s.v. parvata-ja: "‘m˚-born’" |
 
 The vigraha is written in pause form, as v3.c05.l04's exercises and keys wrote theirs. In each the upapada is the
 locative and the compound takes the stem: नद्याम् gives नदी-, अग्नौ अग्नि-.
@@ -1248,7 +1249,7 @@ who has a red face. (b) Why the crocodile goes so fast — किमर्थं
 1: (1) ग्रामजनः; (2) नृपमन्त्री; (3) देवपूजा; (4) राजपुत्रः [8.2.7]; (5) राजगृहम् [8.2.7; Monier-Williams s.v.
 rāja-gṛha, "a king's house, palace"]; (6) मृगराजः [5.4.91]; (7) वानरराजः [5.4.91]; (8) जलतीरम्; (9) राजसखः [5.4.91; lesson 3's 6.4.148: before the अ of टच् the final इ of the
 bha base राजसखि drops — the Kāśikā's own example under 5.4.91]. One point each: /9. In (2) the compound ends in मन्त्रिन्, and its nominative is मन्त्री, as the headword's. (6) is
-Monier-Williams' "‘king of beasts’, a lion", (7) his "‘monkey-king’". A slip sends you to §8 Steps 2
+Monier-Williams' "‘king of beasts’, a lion", (7) his "‘m˚-king’" (m˚: monkey). A slip sends you to §8 Steps 2
 and 4.
 
 2: (1) समुद्रजम् [समुद्रे जायते इति]; (2) देशजः [देशे जायते इति]; (3) गृहजः [गृहे जायते इति]; (4) नदीजः
@@ -1443,7 +1444,7 @@ that the ledger's "-सख", promised by v3.c05.l04, is produced and scored (the
 
 **पर्वते** [exercise 2 (6)] is the locative of an a-stem, ✓ like every locative of exercise 2. The locative of भूमि, भूम्याम्
 or भूमौ, is a two-way cell, ◐ since v3.c02.l03, and an item that is scored must be ✓: no item of the day
-asks it. Monier-Williams s.v. parvata-ja, mfn.: "‘mountain-born’".
+asks it. Monier-Williams s.v. parvata-ja, mfn.: "‘m˚-born’" (m˚: mountain).
 
 **वार्ता** [editor's decision]: the lessons print the Hitopadeśa's वार्ता; both dictionaries print
 वार्त्ता, Monier-Williams s.v. vārttā and Apte s.v. vārttā; every key accepts both.

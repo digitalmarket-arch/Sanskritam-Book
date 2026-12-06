@@ -244,7 +244,7 @@ and IR-026 (p. 82: two glosses of इन्द्रशत्रु that say one
 इन्द्रशत्रुः and Whitney. The authentic passages keep their e-texts' words, each printing change
 listed in Teacher Notes: in lessons 1 and 2, the first two sentences of the Hitopadeśa's story of
 the old tiger and the traveller (Book 1, kathā 1, the prose after 1.5), 4 glossed of 20 words and 1
-of 8; in the exam, unseen, its next part, the trap sprung (the prose after 1.16), 9 of 45; and in
+of 8; in the exam, unseen, a later part, the trap sprung (the prose after 1.16), 9 of 45; and in
 its retake a passage of its own, Book 2, kathā 8, the prose after 2.123, past the part Chapter 3's
 retake read, 4 of 22. The serial runs from the crocodile's visit to the open sea,
 where he resolves to tell the truth (Chapter 4, episodes 1–4). Station 0 leaves the chapter as

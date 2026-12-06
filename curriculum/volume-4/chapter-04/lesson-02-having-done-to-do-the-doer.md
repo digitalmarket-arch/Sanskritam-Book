@@ -792,7 +792,7 @@ track).
 | लोभः | lobhaḥ | /loːbʱɐh/ | greed | लोभ, लालच | ledger-new — m., a-stem — Apte s.v. lobhaḥ "1 Covetousness, avarice, greed, cupidity … 2 Desire for, longing after … kaṃkaṇasya tu lobhena H. 1. 5"; MW "covetousness, cupidity, avarice" |
 | पङ्कः | paṅkaḥ | /pɐŋkɐh/ | mud, mire | कीचड़ | ledger-new — m. [MW m. n.], a-stem — MW "m. n. … mud, mire"; Apte s.v. paṅkaḥ, -kaṃ "1 Mud, clay, mire" |
 | आलोचयति | ālocayati | /ɑːloːt͡ɕɐjɐt̪i/ | considers, reflects | विचार करता है | ledger-new — verb, आ + लोच्, stem आलोचय- [class 10]; a prefixed lemma (rule 9); ✓ laṭ P; आलोच्य, आलोचित on the card — Apte s.v. āloc "1 Ā., 10 U. 1 To see, perceive. 2 To consider, reflect, think"; MW "Caus. P. Ā. -locayati … to consider, reflect, MBh.; … Hit." |
-| पश्चात् | paścāt | /pɐɕt͡ɕɑːt̪/ | afterwards; after, behind [+ gen. or abl.] | बाद में, पीछे | ledger-new — indeclinable — MW "afterwards … (pleonast. after tatas or an ind.p.) … (as a prep. with abl. or gen.) after, behind"; Apte "ind. (Used by itself or with gen. or abl.)" |
+| पश्चात् | paścāt | /pɐɕt͡ɕɑːt̪/ | afterwards; after, behind [+ gen. or abl.] | बाद में, पीछे | ledger-new — indeclinable — MW "afterwards … (pleonast. after tatas or an ind.p.; …) … (as a prep. with abl. or gen.) after, behind"; Apte "ind. (Used by itself or with gen. or abl.)" |
 
 Four notes. **स्नाति** is class 2, like याति: no sign, the endings straight on the root — स्नाति,
 स्नान्ति. Its -तृ is not on the card: the opened dictionaries give it no meaning of its own. **शक्नोति**

@@ -36,7 +36,7 @@ pada (राजपुरुषः); the upapada जलज, owned since Volume 1 
 कपोतराजः, महाराजः and राजसखः [5.4.91, 6.3.46]; the kinds as Pāṇini files them; and one card on compound accent,
 where the Mahābhāṣya's इन्द्रशत्रुः stands beside Whitney and the 1.x book's two identical glosses are
 corrected. The fifth lesson is the Chapter 4 exam. The Hitopadeśa's story of the old tiger and the
-traveller is read in the first two lessons and its next part, the trap sprung, unseen, in the exam; the serial "the monkey
+traveller is read in the first two lessons and a later part of it, the trap sprung, unseen, in the exam; the serial "the monkey
 and the crocodile, continued" takes the two friends out to sea. Every quoted sūtra is printed as the
 data file gives it; every commentary line is "text of the GRETIL e-text", but for the few readings that Teacher
 Notes of lessons 1, 2 and 5 take from ashtadhyayi.com's text of the commentaries, each marked where it stands.
@@ -124,7 +124,7 @@ collected and the rest of the booklet is handed out, and taken back when task C 
 present participle of ten owned verbs (6 min; 30 marks, pass 22). **B** — six pairs of sentences
 joined with an absolutive, four -तुम् forms and four agent nouns (in -तृ; 7 min; 20, pass 15). **C** —
 three derivations, one each from lessons 2–4 (आगत्य, or गत्वा in its place; लौकिकम्; जलजम्), with the card
-open (12 min; 18, pass 13). **D** — an unseen Hitopadeśa passage, the next part of the old tiger's story
+open (12 min; 18, pass 13). **D** — an unseen Hitopadeśa passage, a later part of the old tiger's story
 (Book 1, kathā 1, the prose after 1.16), printed joined with nine glosses, and six questions on who did
 what, and what first (11 min; 12, pass 8). **E** — a day in six sentences, with two absolutive chains,
 an infinitive of purpose and two -त forms with the doer in the instrumental (7 min; 14, pass 10). Pass:

@@ -1016,7 +1016,7 @@ Chapters 1–3's eighty-nine are on the card of v4.c03.l06 §15; lessons 1 and 2
 
 **Previewed:** the cells of -मत्/-वत्/-इन् beyond the nominative, c05.l03; the compound's steps,
 1.2.46 and 2.4.71, lesson 4. **Deferred:** the apatya system beyond one display; the -ईयस्/-इष्ठ
-comparatives; the gender suffixes beyond -आ/-ई — all to Volume 5 reading. **Payoff:** Volume 1's
+comparatives and superlatives; the gender suffixes beyond -आ/-ई — all to Volume 5 reading. **Payoff:** Volume 1's
 लौकिक, एकता, ममता and Volumes 2–3's पक्षी, सुखी, श्रीमान्, धीमान् are derived or derivable; v3.c06.l04's
 पात्रता and पात्रत्व are made by 5.1.119; v3.c05.l03's यावत् … तावत् is taught; the -तः of v1.c02.l06
 has its suffix story; पाणिनीयम्, the volume's name, derives itself.
@@ -1034,7 +1034,7 @@ has its suffix story; पाणिनीयम्, the volume's name, derives it
 | -इक, -ईय words [लौकिक, पाणिनीय]: derived, not coined | ◐ [the pattern] |
 | -मय, -वत् "like", -मात्र, -तः, -क [the four owned -तः words and बालकः stay yours as words] | ◐ |
 | -इ patronymics [दाशरथिः] | ○ |
-| the -ईयस्/-इष्ठ comparatives [श्रेष्ठ, owned, shown in Teacher Notes] | ○ |
+| the -ईयस् comparatives and -इष्ठ superlatives [श्रेष्ठ, owned, shown in Teacher Notes] | ○ |
 | 5.3.57, 5.3.55, 4.3.143, 5.1.115, 5.2.39 | K [card] |
 
 Every other line stands as at v4.c04.l02.
@@ -1452,7 +1452,7 @@ line prints the source of a carried word or a heading as the data file gives it)
 - **1.3.7 चुटू** — the ट् of टाप् a marker, at an affix's beginning (Teacher Notes since c02). The
   labelled line "a word in -ता is feminine" is stated as Whitney states it of the language (§1237:
   "feminine abstract nouns"); the course opens no rule of Pāṇini's for it.
-- **5.3.60 प्रशस्यस्य श्रः** — the comparative श्रेष्ठ, owned since v3.c02.l03, is -इष्ठ — 5.3.55's
+- **5.3.60 प्रशस्यस्य श्रः** — the superlative श्रेष्ठ "best", owned since v3.c02.l03 (where, with the ablative, it is "better than"), is -इष्ठ — 5.3.55's
   इष्ठन् — on श्र-, put for प्रशस्य: श्र + इष्ठ → श्रेष्ठ. ○: shown here, not in learner text.
 - **6.4.129 भस्य** — the heading over 6.4.148, "of a bha base", behind its "(further headings)"; and
   **6.4.144 नस्तद्धिते**, **6.4.147 ढे लोपोऽकद्र्वाः** — the sources of the तद्धिते and लोपः that 6.4.148
@@ -1566,7 +1566,7 @@ P. 79 sets "व्याकरण → वैयाकरणः = grammarian" und
 suffix story; पाणिनीयम्, the volume's name, derives itself.
 
 **Previews and deferrals.** The cells of -मत्/-वत्/-इन् beyond the nominative: c05.l03. The apatya system
-beyond one display, the -ईयस्/-इष्ठ comparatives and the gender suffixes beyond -आ/-ई: Volume 5 reading.
+beyond one display, the -ईयस्/-इष्ठ comparatives and superlatives, and the gender suffixes beyond -आ/-ई: Volume 5 reading.
 1.2.46 and 2.4.71, marked in every derivation: lesson 4.
 
 **What students find hard.** First, the main risk: vṛddhi on every taddhita, \*ऐकता. Fix: the marker

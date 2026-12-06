@@ -569,13 +569,13 @@ printed worked in any lesson; not in any remediation exercise.
 
 **F-u — retake C′ (2): माला + छ → मालीयम्**: F-i with माला for पाणिनि — 0 माला + ङस् · 1 + छ
 (4.2.114, 1.1.73: its first vowel आ is vṛddhi) · 2 marked (2.4.71) · 3 माला + ईय (7.1.2) · 4 माल् + ईय
-(6.4.148: bha, the final आ drops before ई) · 5 मालीयम् (7.1.24, 6.1.107) · **मालीयम्** ("fit for a
+(6.4.148: bha, the final आ drops before ई) · 5 मालीयम् (7.1.24, 6.1.107) · **मालीयम्** ("fit or destined for a
 garland", Monier-Williams s.v. mālīya 2, citing the commentary on 1.1.73; the Kāśikā's example
 under 4.2.114 and 1.1.73). Not printed worked in any lesson.
 
 **F-v — retake C′ (3): वने जायते इति → वनजः**: F-o with वन for जल, ending masculine: 7 वनज + सुँ →
-वनजः (8.2.66, 8.3.15) · **वनजः** "forest-born" (Monier-Williams s.v. vana-ja, "forest-born, sylvan,
-wild"). Not printed worked in any lesson.
+वनजः (8.2.66, 8.3.15) · **वनजः** "forest-born" (Monier-Williams s.v. vana-ja, "f˚-born, sylvan,
+wild", f˚: forest). Not printed worked in any lesson.
 
 ### 0.G 1.x quotations (`Sanskritam-Curriculum.pdf`, page images)
 
@@ -852,30 +852,30 @@ rule that makes the word ledger-new.
 |---|---|---|---|---|---|---|---|---|
 | l01 | व्याघ्रः | vyāghraḥ | /ʋjɑːgʱɾɐh/ | tiger | बाघ | m., a-stem | ✓ | MW "m. a tiger"; Apte "A tiger" · N3a, N3b (26) |
 | l01 | वृद्धः | vṛddhaḥ | /ʋr̩d̪d̪ʱɐh/ | old; an old man | बूढ़ा, वृद्ध | adj. (m. f. n.), a-stem; the -त of वृध्, lexicalised (rule 18) | ✓ | MW vṛddha 2 "grown up … aged, old", m. "an old man"; Apte "a. [vṛdh-kta] … 3 Old, aged" · N3a (20) |
-| l01 | पान्थः | pānthaḥ | /pɑːn̪t̪ʰɐh/ | traveller | राही, पथिक | m., a-stem | ✓ | MW "m. a wanderer, traveller"; Apte "A traveller, a wayfarer" · N3a, N3b (7) |
-| l01 | सरः | saraḥ | /sɐɾɐh/ | lake | सरोवर, तालाब | n., s-stem (सरस्) | ✓ nom./acc. sg.; other cells ◐ until c05.l03 | MW saras "n. … a lake"; Apte "n. A lake, pond" · N3a, N3b (18) |
-| l01 | सुवर्णम् | suvarṇam | /suʋɐɾɳɐm/ | gold | सोना | n., a-stem | ✓ | MW "(am), n. gold"; Apte s.v. suvarṇa, "--rRaM 1 Gold." · N3a, N3b (10) |
-| l01 | कङ्कणम् | kaṅkaṇam | /kɐŋkɐɳɐm/ | bracelet | कंगन | n. (Apte m. n.), a-stem | ✓ | MW "n. … a bracelet … Hit."; Apte "-ṇaḥ -ṇaṃ A bracelet; … idaṃ suvarṇakaṃkaṇaṃ gṛhyatāṃ H. 1." · N3a, N3b (6) |
+| l01 | पान्थः | pānthaḥ | /pɑːn̪t̪ʰɐh/ | traveller | राही, पथिक | m., a-stem | ✓ | MW "m. … a wanderer, traveller"; Apte "A traveller, a wayfarer" · N3a, N3b (7) |
+| l01 | सरः | saraḥ | /sɐɾɐh/ | lake | सरोवर, तालाब | n., s-stem (सरस्) | ✓ nom./acc. sg.; other cells ◐ until c05.l03 | MW saras "n. … a lake"; Apte "n. … 1 A lake, pond, pool" · N3a, N3b (18) |
+| l01 | सुवर्णम् | suvarṇam | /suʋɐɾɳɐm/ | gold | सोना | n., a-stem | ✓ | MW "(am), n. gold"; Apte s.v. suvarṇa, "-rṇaṃ 1 Gold" · N3a, N3b (10) |
+| l01 | कङ्कणम् | kaṅkaṇam | /kɐŋkɐɳɐm/ | bracelet | कंगन | n. (Apte m. n.), a-stem | ✓ | MW "n. … a bracelet … Hit."; Apte "kaṃkaṇaḥ -ṇaṃ 1 A bracelet; … idaṃ suvarṇakaṃkaṇaṃ gṛhyatāṃ H. 1." · N3a, N3b (6) |
 | l01 | भाग्यम् | bhāgyam | /bʱɑːgjɐm/ | fortune, luck | भाग्य, किस्मत | n., a-stem | ✓ | MW s.v. 3. bhāgya "fate, destiny …, fortune, (esp.) good fortune, luck … (˚gyena ind. luckily, fortunately, Hit.)"; Apte "Fate, destiny, luck, fortune" · N3a (5) |
-| l01 | मूर्खः | mūrkhaḥ | /muːɾkʰɐh/ | fool; foolish | मूर्ख | adj. and m., a-stem | ✓ | MW "stupid, foolish", m. "a fool, blockhead"; Apte "a. Stupid … --rKaH A fool" · Hitopadeśa frequency (20) |
-| l02 | स्नाति | snāti | /sn̪ɑːt̪i/ | bathes | नहाता है | verb, class 2, P. | ✓ laṭ P (singular and plural) and the kṛt forms the card prints (स्नात, स्नात्वा, स्नातुम्) | Apte "2 P. (snāti, snāta) To bathe"; MW "cl. 2 snāti" · N3a, N3b (6) |
-| l02 | शक्नोति | śaknoti | /ɕɐkn̪oːt̪i/ | is able, can | सकता है | verb, class 5, P. | ✓ laṭ P singular (शक्नोमि, शक्नोषि, शक्नोति) and the 3rd plural शक्नुवन्ति (its -उव्-, Teacher Notes, as c03.l03's आप्नुवन्ति), with -तुम्; its dual and 1st and 2nd plural ◐ | Apte "5 P. (śaknoti, śakta) To be able"; MW "cl. 5 P. … be able … vīkṣitum na śaknoti" · Pañcatantra 4 frame (Hit 12) |
+| l01 | मूर्खः | mūrkhaḥ | /muːɾkʰɐh/ | fool; foolish | मूर्ख | adj. and m., a-stem | ✓ | MW "stupid, foolish", m. "a fool, blockhead"; Apte "a. Stupid, dull-headed, foolish, silly. -rkhaḥ 1 A fool, blockhead" · Hitopadeśa frequency (20) |
+| l02 | स्नाति | snāti | /sn̪ɑːt̪i/ | bathes | नहाता है | verb, class 2, P. | ✓ laṭ P (singular and plural) and the kṛt forms the card prints (स्नात, स्नात्वा, स्नातुम्) | Apte "2 P. (snāti, snāta) 1 To bathe"; MW s.v. 1. snā "cl. 2. P. … snā́ti" · N3a, N3b (6) |
+| l02 | शक्नोति | śaknoti | /ɕɐkn̪oːt̪i/ | is able, can | सकता है | verb, class 5, P. | ✓ laṭ P singular (शक्नोमि, शक्नोषि, शक्नोति) and the 3rd plural शक्नुवन्ति (its -उव्-, Teacher Notes, as c03.l03's आप्नुवन्ति), with -तुम्; its dual and 1st and 2nd plural ◐ | Apte "5 P. (śaknoti, śakta) 1 To be able"; MW "cl. 5. P. … be able … vīkṣitum na śaknoti" · Pañcatantra 4 frame (Hit 12) |
 | l02 | आकर्णयति | ākarṇayati | /ɑːkɐɾɳɐjɐt̪i/ | listens, hears | सुनता है | verb, a denominative of कर्णः (stem आकर्णय-), lexicalised (rule 17) | ✓ laṭ P; the absolutive आकर्ण्य | Apte "10 P. (properly a Den. form) To hear, give ear to, listen"; MW "Nom. P. … (ind.p. ā-karṇya) to give ear to, listen to, hear" · the serial (12) |
 | l02 | लोभः | lobhaḥ | /loːbʱɐh/ | greed | लोभ, लालच | m., a-stem | ✓ | Apte "Covetousness, avarice, greed … kaṃkaṇasya tu lobhena H. 1. 5"; MW "covetousness, cupidity, avarice" · N3a, N3b (21) |
-| l02 | पङ्कः | paṅkaḥ | /pɐŋkɐh/ | mud, mire | कीचड़ | m. (MW m. n.), a-stem | ✓ | MW "m. n. … mud, mire"; Apte "-kaH -kaM Mud, clay, mire" · rule 22: Hit 1 after 1.191 (महापङ्के निमग्नः); l02 §13 (4); l04's पङ्कजम्; three times in N3b, reported both ways (11) |
+| l02 | पङ्कः | paṅkaḥ | /pɐŋkɐh/ | mud, mire | कीचड़ | m. (MW m. n.), a-stem | ✓ | MW "m. n. … mud, mire"; Apte s.v. paṅkaḥ, -kaṃ "1 Mud, clay, mire" · rule 22: Hit 1 after 1.191 (महापङ्के निमग्नः); l02 §13 (4); l04's पङ्कजम्; three times in N3b, reported both ways (11) |
 | l02 | आलोचयति | ālocayati | /ɑːloːt͡ɕɐjɐt̪i/ | considers, reflects | विचार करता है | verb, आ + लोच्, stem आलोचय- (class 10) | ✓ laṭ P; आलोच्य, आलोचित | Apte "1 Ā., 10 U. … 2 To consider, reflect"; MW "Caus. P. Ā. -locayati … to consider, reflect, MBh.; … Hit." · N3a (25) |
-| l02 | पश्चात् | paścāt | /pɐɕt͡ɕɑːt̪/ | afterwards; after, behind (+ gen. or abl.) | बाद में, पीछे | indeclinable | ✓ | MW "afterwards … (pleonast. after tatas or an ind.p.) … (as a prep. with abl. or gen.) after, behind"; Apte "ind. (Used by itself or with gen. or abl.)" · the absolutive's partner (25) |
-| l03 | पक्षः | pakṣaḥ | /pɐkʂɐh/ | wing; side | पंख; पक्ष | m., a-stem | ✓ | MW "m. a wing … the flank or side"; Apte "A wing" · the base of पक्षी (owned) (10) |
+| l02 | पश्चात् | paścāt | /pɐɕt͡ɕɑːt̪/ | afterwards; after, behind (+ gen. or abl.) | बाद में, पीछे | indeclinable | ✓ | MW "afterwards … (pleonast. after tatas or an ind.p.; …) … (as a prep. with abl. or gen.) after, behind"; Apte "ind. (Used by itself or with gen. or abl.)" · the absolutive's partner (25) |
+| l03 | पक्षः | pakṣaḥ | /pɐkʂɐh/ | wing; side | पंख; पक्ष | m., a-stem | ✓ | MW "m. … a wing … the flank or side"; Apte "A wing" · the base of पक्षी (owned) (10) |
 | l03 | वेदः | vedaḥ | /ʋeːd̪ɐh/ | knowledge; the Veda | वेद | m., a-stem | ✓ | MW "knowledge … sacred knowledge"; Apte "Knowledge" · 1.x p. 107's वेदं पठितुम् (1) |
-| l03 | शास्त्रम् | śāstram | /ɕɑːst̪ɾɐm/ | teaching, treatise, science | शास्त्र | n., a-stem | ✓ | MW "any book or treatise …; a body of teaching, scripture, science"; Apte "… Any department of knowledge" · the base of व्याकरणशास्त्रम् (26) |
+| l03 | शास्त्रम् | śāstram | /ɕɑːst̪ɾɐm/ | teaching, treatise, science | शास्त्र | n., a-stem | ✓ | MW "any book or treatise …; a body of teaching (in general), scripture, science"; Apte "… Any department of knowledge" · the base of व्याकरणशास्त्रम् (26) |
 | l03 | व्याकरणम् | vyākaraṇam | /ʋjɑːkɐɾɐɳɐm/ | grammar | व्याकरण | n., a-stem | ✓ | MW "grammatical analysis, grammar"; Apte "Grammatical analysis, grammar" · the course's subject (0) |
-| l03 | पण्डितः | paṇḍitaḥ | /pɐɳɖit̪ɐh/ | learned; a scholar | पंडित, विद्वान् | adj. and m., a-stem | ✓ | MW "mfn. learned, wise", "m. a scholar, a learned man"; Apte "a. Learned, wise" · Hit 1.14 (16) |
-| l03 | दैवम् | daivam | /d̪ɐi̯ʋɐm/ | fate, destiny | भाग्य, दैव | n., a-stem; देव + अञ् [the vārttika देवाद्यञञौ], lexicalised (rule 19) | ✓ | MW "n. … destiny, fate, chance"; Apte "Fate, destiny, luck, fortune" · Hit 0.31 (21) |
-| l04 | जन्म | janma | /d͡ʑɐn̪mɐ/ | birth | जन्म | n., n-stem (जन्मन्) | ✓ nom./acc. sg. and as a first member (जन्मदिनम्); other cells ◐ until c05.l03 | MW "n. birth"; Apte "n. Birth" · जन्मदिनम्; Panc 4 frame *janma-dinam* (5298) (12) |
-| l04 | मन्त्री | mantrī | /mɐn̪t̪ɾiː/ | minister | मंत्री | m., in-stem (मन्त्रिन्) | ✓ in the cells पक्षी is ✓ in (v3.c02.l03) | MW "a king's counsellor, minister"; Apte "m. A minister, counsellor" · Hitopadeśa frequency (61) |
+| l03 | पण्डितः | paṇḍitaḥ | /pɐɳɖit̪ɐh/ | learned; a scholar | पंडित, विद्वान् | adj. and m., a-stem | ✓ | MW "mfn. … learned, wise", "m. a scholar, a learned man"; Apte "a. … Learned, wise" · Hit 1.14 (16) |
+| l03 | दैवम् | daivam | /d̪ɐi̯ʋɐm/ | fate, destiny | भाग्य, दैव | n., a-stem; देव + अञ् [the vārttika देवाद्यञञौ], lexicalised (rule 19) | ✓ | MW s.v. 1. daiva "n. … destiny, fate, chance"; Apte "Fate, destiny, luck, fortune" · Hit 0.31 (21) |
+| l04 | जन्म | janma | /d͡ʑɐn̪mɐ/ | birth | जन्म | n., n-stem (जन्मन्) | ✓ nom./acc. sg. and as a first member (जन्मदिनम्); other cells ◐ until c05.l03 | MW "n. birth"; Apte "n. … Birth" · जन्मदिनम्; Panc 4 frame *janma-dinam* (5298) (12) |
+| l04 | मन्त्री | mantrī | /mɐn̪t̪ɾiː/ | minister | मंत्री | m., in-stem (मन्त्रिन्) | ✓ in the cells पक्षी is ✓ in (v3.c02.l03) | MW "a king's counsellor, minister"; Apte "m. 1 A minister, counsellor" · Hitopadeśa frequency (61) |
 | l04 | वार्ता | vārtā | /ʋɑːɾt̪ɑː/ | news, tidings | समाचार, वार्ता | f., ā-stem | ✓ | MW s.v. vārttā "(sometimes pl.) an account of anything that has happened, tidings, report, rumour, news"; Apte s.v. vārttā "2 Tidings, news" — both dictionaries print the entry with tt; the course prints वार्ता as the Hitopadeśa e-text writes it (9 tokens), and every key accepts वार्त्ता too · Hitopadeśa frequency (9) |
 | l04 | स्वभावः | svabhāvaḥ | /sʋɐbʱɑːʋɐh/ | one's own nature | स्वभाव | m., a-stem; स्व + भाव, lexicalised (rule 10) | ✓ | MW "own condition … innate or inherent disposition, nature"; Apte s.v. sva, comp. -bhāvaḥ "own state … natural constitution, innate or peculiar disposition, nature" · Hitopadeśa frequency (19) |
-| l04 | युद्धम् | yuddham | /jud̪d̪ʱɐm/ | battle, war | युद्ध | n., a-stem; the -त of युध्, lexicalised (rule 18) | ✓ | MW "n. battle, fight, war"; Apte "War, battle, fight" · Hitopadeśa frequency (18) |
+| l04 | युद्धम् | yuddham | /jud̪d̪ʱɐm/ | battle, war | युद्ध | n., a-stem; the -त of युध्, lexicalised (rule 18) | ✓ | MW "n. … battle, fight, war"; Apte "War, battle, fight" · Hitopadeśa frequency (18) |
 
 ---
 
@@ -1913,7 +1913,7 @@ derivatives (पात्रता, गुरुत्वम्, धनवान
 | -इक, -ईय words (लौकिक, पाणिनीय): derived, not coined | ◐ (the pattern) |
 | -मय, -वत् "like", -मात्र, -तः, -क | ◐ |
 | -इ patronymics (दाशरथिः) | ○ |
-| the -ईयस्/-इष्ठ comparatives (श्रेष्ठ, owned, shown in Teacher Notes) | ○ |
+| the -ईयस् comparatives and -इष्ठ superlatives (श्रेष्ठ, owned, shown in Teacher Notes) | ○ |
 
 ### §16 Conversation (ten turns; homework)
 
@@ -2053,7 +2053,7 @@ headings behind the bracket lines' "(further headings: Teacher Notes)", by the `
 3.1.3, 4.1.1, 4.1.3, 4.1.82, 4.1.83, 5.1.18, 5.1.19, 6.4.22, 6.4.129, 8.1.16, 8.2.1 · 5.2.136 बलादिभ्यो मतुबन्यतरस्याम्
 (बलवान्, बली: the Kāśikā's own pair) and 5.2.131 सुखादिभ्यश्च (सुखी: इनि only) · 6.1.68 (सुँ gone after the feminine
 -आ, F-k's last line) · the ट् of टाप् a marker (1.3.7, Teacher Notes since c02). **Card rules [K]:**
-5.3.57, 5.3.55, 4.3.143, 5.1.115, 5.2.39 with K40–K44. **Commentary lines:** K23–K39. The comparative
+5.3.57, 5.3.55, 4.3.143, 5.1.115, 5.2.39 with K40–K44. **Commentary lines:** K23–K39. The superlative
 श्रेष्ठ (owned) is -इष्ठ, 5.3.60 ff., shown here and not in learner text.
 
 **Payoff.** लौकिक, एकता, ममता (Volume 1), पक्षी, सुखी, श्रीमान्, धीमान् (Volumes 2–3) are derived or
@@ -2061,7 +2061,7 @@ derivable; पात्रता, पात्रत्व (v3.c06.l04) are made
 -तः of v1.c02.l06 has its suffix story; पाणिनीयम्, the volume's name, derives itself.
 
 **Previews and deferrals.** The cells of -मत्/-वत्/-इन् beyond the nominative: c05.l03. The apatya system
-beyond one display, the -ईयस्/-इष्ठ comparatives, the gender suffixes beyond -आ/-ई: Volume 5 reading.
+beyond one display, the -ईयस्/-इष्ठ comparatives and superlatives, the gender suffixes beyond -आ/-ई: Volume 5 reading.
 
 **Verified pointers.** v3.c06.l04 lines 340–344 (पात्रताम्, "the formation is v4.c04's") and 611;
 v3.c05.l03 lines 567, 660 and 1135 (यावत् … तावत्; -वत्/-मात्र to v4.c04); v1.c02.l06 (the -तः words, the
@@ -2272,8 +2272,8 @@ count 0 (rule 10).
 2. **The kinds** (table 0.D, second part).
 3. **The accent card** (table 0.D, third part), with M1 in its box.
 4. **The -ज list** of Ex 2, each checked in Monier-Williams: समुद्रज ("produced or found in the sea …
-   Pañcat."), देशज ("'country born', native"), गृहज ("born in the house"), नदीज ("river-born"), अग्निज
-   ("'fire-born'"), पर्वतज ("‘mountain-born’"); and जलज, पङ्कज, वनज.
+   Pañcat."), देशज ("'country born', native"), गृहज ("born in the house"), नदीज ("r˚-born", r˚: river), अग्निज
+   ("'fire-born'"), पर्वतज ("‘m˚-born’", m˚: mountain); and जलज, पङ्कज, वनज.
 5. **Paradigm ledger at exit of l04:**
 
 | Item | Status |

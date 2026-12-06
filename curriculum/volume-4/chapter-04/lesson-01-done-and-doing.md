@@ -850,8 +850,8 @@ agent noun — and the rows of its own new verbs. The sources of every column ar
 columns 2–3; the present participle's masculine nominative singular and plural and its locative
 singular (-अत्), and every cell of -मान/-आन, of every verb in column 4 except ददत्, which is ◐.
 ◐: ददत्; every other cell of -अत् and -वत् [c05.l03]; the future participle करिष्यन् [3.3.14, K]
-and the perfect participle [-वांस्, Whitney §802], on the inventory card only. A dash means no form is printed: no
-present participle of ब्रवीति, and none of the -त or -तवत् of पचति and अस्ति — Teacher Notes say why. The
+and the perfect participle [-वांस्, Whitney §802], on the inventory card only. A dash means no form is printed: none of
+the -त or -तवत् of पचति and अस्ति — Teacher Notes say why — and no present participle of ब्रवीति. The
 -त of वदति is उदित, by today's 6.1.15: वद् is one of the "यज् and the rest" — the Kāśikā's own example
 under the rule.
 

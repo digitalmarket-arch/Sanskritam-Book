@@ -3005,7 +3005,7 @@ infinitive of purpose, two -त past participles with the instrumental (7 min).
   taddhita of the owned देवः, lexicalised, rule 19; Hit 21 DCS tokens, rule 22; the
   Introduction's line पूर्वजन्मकृतं कर्म तद्दैवमिति कथ्यते).
 - **Previewed:** the declension of -मत्/-वत्/-इन् beyond the nominative (c05.l03).
-  **Deferred:** the full apatya system and the -ईयस् / -इष्ठ comparatives (श्रेष्ठ, owned, is
+  **Deferred:** the full apatya system and the -ईयस् comparatives and -इष्ठ superlatives (श्रेष्ठ, owned, is
   shown as -इष्ठ in Teacher Notes); the gender-forming suffixes beyond -आ/-ई (Volume 5
   reading).
 - **Payoff:** लौकिक, ममता, एकता — V1 words read "as words" in the first weeks of the course —
