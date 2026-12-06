@@ -716,8 +716,7 @@ Words owned: सः, गृहम्, भोजन [भोजनम्], खा�
 व्याघ्रः, पान्थः, सरः; today's पश्चात्, स्नाति [स्नात्वा], शक्नोति, आकर्णयति [आकर्ण्य], लोभः
 [लोभात्], पङ्कः [पङ्कात्], आलोचयति [आलोचय, its imperative], and the card's वक्ता, गत्वा, आगत्य,
 कर्तुम्. वदति takes the person spoken to in the accusative: Apte s.v. vad gives "address, speak to"
-[REF:apte1890 s.v. vad], and the Hitopadeśa's fourth book has *taṃ maṇḍūka-nātham avadat* "he spoke to the lord of
-the frogs" [REF:hitopadesha 4]. Sentence 2 is the doves' story of v3.c06.l02 in one line: the mouse
+[REF:apte1890 s.v. vad]. Sentence 2 is the doves' story of v3.c06.l02 in one line: the mouse
 came, then cut.
 
 The joins: पश्चात् भोजनम् → पश्चाद्भोजनम्, तत् वचनम् → तद्वचनम् — त् → द् before a voiced sound;
@@ -1661,9 +1660,9 @@ Narration for the lesson video (§24): §8 Steps 1 and 5. Sanskrit terms carry I
   numbers, with their corrections (re-read at drafting: the words match); Whitney §§943, 968, 989,
   990, 991, 992 (re-read: the quoted words are his); the headwords against Apte (s.v. snā, śak,
   ākarṇ, lobhaḥ, paṅkaḥ, āloc, paścāt) and Monier-Williams, and the -तृ stems in Monier-Williams;
-  the reading of §13 against `hitop_u.htm` line 315, and *taṃ maṇḍūka-nātham avadat* at line 3813;
+  the reading of §13 against `hitop_u.htm` line 315; *taṃ maṇḍūka-nātham avadat* (line 3813) is not cited for वदति with the person spoken to: in its story the lord of the frogs is the speaker and the snake, unable to move, answers him (*sarpo brūte*), so the line's accusative *maṇḍūka-nātham* is not the person spoken to;
   the Pañcatantra lines 2030 and 5277–5281 behind the card and the serial; the 1.x pp. 106–107 lines,
-  to be re-read from the page images; यय्, opened in §8 Step 4, against the fourteen sūtras; the
+  re-read from the page images at Pass C (the words match); यय्, opened in §8 Step 4, against the fourteen sūtras; the
   Hindi of §7, the objectives and every gloss at Pass B; every joined line of §6, §13, §16, §17, the
   exercises, the quiz and the keys against the Volume 3 Chapter 4 maps.
 - **Register audit:** FACT ×3 callouts (§5 Whitney §§989, 990, 992, 968; §5 Whitney §943; §15 (1) Whitney §968f) ·

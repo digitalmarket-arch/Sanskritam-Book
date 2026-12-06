@@ -178,8 +178,8 @@ of Book 5, among the affixes that come at a compound's end; and 6.3.46 in the th
 > the endings inside the compound are deleted (2.4.71) — the Kāśikā's own example is राजपुरुषः.
 > [REF:ashtadhyayi 2.1.3]; [REF:kashika 2.4.71]
 
-The Kāśikā reads the heading's limit off a word: it holds "before the word kaḍāra" (*kaḍāra-
-saṃśabdanāt prāg*), the first word of 2.2.38. Its lines are in Teacher Notes; Chapter 6 reads such
+The Kāśikā reads the heading's limit off a word: it holds "before the word kaḍāra"
+(*kaḍāra-saṃśabdanāt prāg*), the first word of 2.2.38. Its lines are in Teacher Notes; Chapter 6 reads such
 lines with you.
 
 In c02.l01 you read, from the first chapter of the Mahābhāṣya, the Paspaśāhnika, its five purposes
@@ -948,7 +948,7 @@ the six of exercise 2 as an adjective of three genders (mfn.): -जः, -जा,
 | अग्निजः | अग्नौ जायते इति | s.v. agni-ja: "‘fire-born’, produced by or in fire" |
 | पर्वतजः | पर्वते जायते इति | s.v. parvata-ja: "‘mountain-born’" |
 
-The vigraha is written in pause form, as v3.c05.l04 wrote every vigraha. In each the upapada is the
+The vigraha is written in pause form, as v3.c05.l04's exercises and keys wrote theirs. In each the upapada is the
 locative and the compound takes the stem: नद्याम् gives नदी-, अग्नौ अग्नि-.
 
 ### (5) The tools, by tier
@@ -1136,7 +1136,7 @@ monkey ask? The keys are in §19.
 
 अभ्यासाः — four exercises; 1, 2 and 3 are production, written (compounds made from their vigraha,
 -ज compounds with their vigraha, derivations in table form), 4 resolves and names. Exercise 1 items
-1–4 are done in class and marked there against the key; the rest is homework (§21, §22). Every Sanskrit vigraha is printed in pause form, as v3.c05.l04 printed every vigraha.
+1–4 are done in class and marked there against the key; the rest is homework (§21, §22). Every Sanskrit vigraha is printed in pause form, as v3.c05.l04's exercises printed theirs.
 All keys sit in §19's collapsed key — nothing is answered on this page.
 
 **अभ्यासः 1 · vigraha → compound (objective 1; production, written; items 1–4 in class, 4 minutes —
@@ -1225,8 +1225,8 @@ peeking mid-quiz.
    "sky-goer, bird", another upapada compound; (b) जलम् is "water", the upapada itself.)
 5. (b) — 6.4.143 with 1.1.64, by their gist: ड is ḍ-marked, and the ṭi of जन् is अन् — §8 Step 3,
    TRADITION. ((a): the ज् stays — it is the ज of जलज; (c) is §12 mistake 5, \*जलजन्.)
-6. (a) — महाराजः, with महा- for महत् and the samāsānta टच्, FACT [REF:monierwilliams1899 s.v. mahā-
-   rāja]. ((b) कपोतराजः is "the king of the doves"; (c) राजपुरुषः is "the king's man".)
+6. (a) — महाराजः, with महा- for महत् and the samāsānta टच्, FACT
+   [REF:monierwilliams1899 s.v. mahā-rāja]. ((b) कपोतराजः is "the king of the doves"; (c) राजपुरुषः is "the king's man".)
 7. (c) — a bahuvrīhi: नीलकण्ठः is not a throat but one who has a blue throat, as v3.c05.l04 taught;
    FACT. ((a): a dvandva would join with "and"; (b): a tatpuruṣa would be the throat itself, "a blue
    throat", which यस्य सः rules out.)

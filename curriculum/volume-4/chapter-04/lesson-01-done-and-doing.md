@@ -1055,7 +1055,7 @@ sentence, written for this dialogue; no source is claimed for any.
 ## 17. Story
 
 कथा — the serial, the monkey and the crocodile, continued: Chapter 4, episode 1, the visit. Our
-retelling, after Pañcatantra 4 (Labdhapraṇāśa), frame story, line 5261 ff. [REF:panchatantra]; told in
+retelling, after Pañcatantra 4 (Labdhapraṇāśa), frame story [REF:panchatantra]; told in
 owned words, with today's participles.
 
 In episode 5 of Chapter 3 (v4.c03.l05 §17) the crocodile promised his wife the monkey's heart, and
@@ -1657,7 +1657,7 @@ the cue, not the English spelling.
   in the §5 callout as his spelling; §960's *gatavatī* "she has gone"); the eight headwords against Apte
   (s.v. vyāghraḥ, vṛddha, pāṃthaḥ, saras, suvarṇa, kaṃkaṇaḥ, bhāgyaṃ, mūrkha) and Monier-Williams, re-read;
   the 1.x pp. 96, 104–105 lines against the page images (as the chapter fact base copied them); the reading,
-  sentence 1, letter for letter against `hitop_u.htm` line 315, and the DCS reading *pānthāḥ*; MW s.v.
+  sentence 1, letter for letter against `hitop_u.htm` line 315, and the DCS reading *pānthāḥ*; the Pañcatantra's line 5261 ff. (`vispancu.htm`, the Book 4 frame) behind §17's episode; MW s.v.
   bhos; the Hindi of §7, the objectives and every gloss at Pass B; every joined line of §6, §13, §16,
   §17, the exercises and the keys against the Volume 3 Chapter 4 maps.
 - **Register audit:** FACT ×3 callouts (§5 Whitney §952; §5 Whitney §960; §15 (2) Whitney §960) ·

@@ -1491,7 +1491,7 @@ Seams: त् → द् before a voiced sound (पश्चाद्भोज�
 than अ (मूषक आगत्य); ओ for अः (व्याघ्रो, पान्थो); m + vowel joined; i + vowel → y + vowel (इच्छसीत्यालोचय:
 इ + इ → ई, then इ + आ → या); त् + स, त् + प written together. निर्गन्तुम्: निर्गच्छति's -तुम्, निस् + गन्तुम्.
 प्राविशत्: the imperfect of प्रविशति (Volume 3). वदति with the person spoken to in the accusative:
-Apte "to speak to", and the Hitopadeśa's *taṃ maṇḍūka-nātham avadat* (line 3813).
+Apte s.v. vad, "address, speak to". Not cited: the Hitopadeśa's *taṃ maṇḍūka-nātham avadat* (line 3813), whose story has the lord of the frogs as the speaker and the snake answering (*sarpo brūte*), so its accusative *maṇḍūka-nātham* is not the person spoken to.
 
 **The reading box.** N3a sentence 2, as table 0.J prints it — joined, pause, IAST, English — with
 one gloss (लोभाकृष्टेन) and the source line "Hitopadeśa 1, kathā 1, the prose after 1.5; text of the
