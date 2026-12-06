@@ -12,14 +12,14 @@ lesson: 3
 lesson_type: grammar
 cefr: B1
 duration_minutes: 45
-self_study_minutes: 47
+self_study_minutes: 52
 prerequisites: [v4.c04.l02]
 review_of: [v4.c04.l02, v4.c04.l01, v4.c02.l02, v4.c03.l04, v1.c02.l05, v1.c02.l04, v1.c02.l01, v3.c02.l03, v3.c05.l01]
 objectives:
   - en: "Make the -ता or -त्व word, the -मत्/-वत् word and the -इन् word of owned bases in the nominative, and say what each means."
     hi: "परिचित शब्दों से -ता या -त्व, -मत्/-वत् और -इन् वाले शब्द प्रथमा में बनाएँ और उनका अर्थ बताएँ।"
-  - en: "Say for twelve derivatives whether the first vowel took vṛddhi, and why."
-    hi: "बारह व्युत्पन्न शब्दों के लिए बताएँ कि पहले स्वर को वृद्धि हुई या नहीं, और क्यों।"
+  - en: "Say for twelve derivatives whether the first vowel took vṛddhi, and, according to Pāṇini, why."
+    hi: "बारह व्युत्पन्न शब्दों के लिए बताएँ कि पहले स्वर को वृद्धि हुई या नहीं, और पाणिनि के अनुसार क्यों।"
   - en: "Derive, according to Pāṇini, पाणिनीयम् and लौकिकम् with the teacher and एकता and बलवान् by yourself."
     hi: "पाणिनि के अनुसार शिक्षक के साथ पाणिनीयम् और लौकिकम् की, और स्वयं एकता और बलवान् की व्युत्पत्ति करें।"
   - en: "Use the card's -तर and -तम forms and the pair यावत् … तावत् in sentences."
@@ -68,7 +68,7 @@ hear.
 | # | Can-do (en) | आप कर सकेंगे (hi) |
 |---|---|---|
 | 1 | Make the -ता or -त्व word, the -मत्/-वत् word and the -इन् word of owned bases in the nominative, and say what each means. | परिचित शब्दों से -ता या -त्व, -मत्/-वत् और -इन् वाले शब्द प्रथमा में बनाएँ और उनका अर्थ बताएँ। |
-| 2 | Say for twelve derivatives whether the first vowel took vṛddhi, and why. | बारह व्युत्पन्न शब्दों के लिए बताएँ कि पहले स्वर को वृद्धि हुई या नहीं, और क्यों। |
+| 2 | Say for twelve derivatives whether the first vowel took vṛddhi, and, according to Pāṇini, why. | बारह व्युत्पन्न शब्दों के लिए बताएँ कि पहले स्वर को वृद्धि हुई या नहीं, और पाणिनि के अनुसार क्यों। |
 | 3 | Derive, according to Pāṇini, पाणिनीयम् and लौकिकम् with the teacher and एकता and बलवान् by yourself. | पाणिनि के अनुसार शिक्षक के साथ पाणिनीयम् और लौकिकम् की, और स्वयं एकता और बलवान् की व्युत्पत्ति करें। |
 | 4 | Use the card's -तर and -तम forms and the pair यावत् … तावत् in sentences. | कार्ड के -तर और -तम रूपों और यावत् … तावत् जोड़ी का वाक्यों में प्रयोग करें। |
 
@@ -155,7 +155,9 @@ by 6.4.37, or by its gist: "the nasal of गम् drops before a k-marked affix
 Score /8: one point for each of steps 0–6, the string and the sūtra together — a labelled step scores
 with its label, a marked line with its lesson — and one point for the गतः step with its rule. Accept
 the marker step merged with step 0, and steps 3 and 4 in one line, as lesson 1 accepted them: a merged
-line scores for each step it holds. D-tier rules by number or gist. A slip sends you to lesson 1 §13,
+line scores for each step it holds. 8.2.30 set before the ending line scores the same: the order rests
+on a rule the course reads in c06.l03, and the word is the same. D-tier rules by number or gist. A slip
+sends you to lesson 1 §13,
 derivations (a) and (b), and §8 Steps 2–3.
 
 **The prompts.** (1) आ ऐ औ — 1.1.1 वृद्धिरादैच् [Q, owned]. (2) It brings vṛddhi of the penultimate
@@ -1157,20 +1159,20 @@ so? The keys are in §19.
 ## 18. Exercises
 
 अभ्यासाः — four exercises; 1, 3 and 4 are production (making words, deriving in table form, completing
-sentences), and 2 is a sort with reasons. Exercise 2 and exercise 1 items 1–4 are done in class and
-marked there against the key; the rest is homework (§21, §22). Every Sanskrit sentence is printed
+sentences), and 2 is a sort with reasons. Exercise 2 is done in class and marked there
+against the key; the rest is homework (§21, §22). Every Sanskrit sentence is printed
 joined, its pause form after it. All keys sit in §19's collapsed key — nothing is answered on this
 page.
 
-**अभ्यासः 1 · make the word (objective 1; items 1–4 in class, 3 minutes — two to write, one to mark;
-items 5–8 homework).** Make the word, nominative singular, and give its meaning: (1) the -ता word of
+**अभ्यासः 1 · make the word (objective 1; production, written; homework, 7 minutes, the key check
+included).** Make the word, nominative singular, and give its meaning: (1) the -ता word of
 मम; (2) the -ता word of पात्र; (3) the -त्व word of पात्र; (4) the -वत् word of गुण; (5) the -मत् word of
 धी ["thought, intellect"]; (6) the -इन् word of पक्ष; (7) the -इन् word of सुख; (8) the -इन् word of
 धन.
 
 **अभ्यासः 2 · two boxes (objective 2; in class, 5 minutes, in pairs — three to write, two to mark; on
 the worksheet).** Sort into two boxes — A: the first vowel took vṛddhi; B: it did not — and for each
-word in A say which vowel became which; for each in B say why nothing happened: एकता, लौकिकम्,
+word in A say which vowel became which; for each in B say, according to Pāṇini, why nothing happened: एकता, लौकिकम्,
 गुरुत्वम्, धनवान्, दैवम्, पक्षी, बालत्वम्, पाणिनीयम्, ममता, श्रीमान्, सुखी, पात्रता.
 
 **अभ्यासः 3 · Derive, according to Pāṇini, … (objective 3; production, written; homework, 12 minutes,
@@ -1307,7 +1309,7 @@ the vowels together. A slip sends you to §8 Step 3 and §15 (3).
 | last | **बलवान्** | marked: the masculine nominative singular, c05.l03, with 8.2.9 [D] among its 8.2 steps | the ending's work on -मत् is c05.l03's; after its rules before 8.2, 8.2.9 turns the म् of मतुप् into व् after a base in अ, and only then does the final त् drop, by c05.l03's rule |
 
 (3) Its first vowel, आ, is a vṛddhi vowel: it is vṛddha (1.1.73), and after a vṛddha base comes छ
-(4.2.114). (4) इक, by 7.3.50. (5) Before a vowel-initial taddhita the base is bha and its final इ drops
+[4.2.114]. (4) इक, by 7.3.50. (5) Before a vowel-initial taddhita the base is bha and its final इ drops
 (6.4.148, with 1.4.18); before -ता, consonant-initial, it is pada (1.4.17). (6) After a base in अ, the
 म् of मतुप् becomes व्, by 8.2.9. D-tier rules by number or gist.
 
@@ -1342,7 +1344,7 @@ are not taught here. A slip sends you to §8 Step 5 and §15 (2).
 > **vṛddhi:** a ñ- or ṇ-marked taddhita gives the first vowel vṛddhi (7.2.117): लोक → लौकिक; a k-marked
 > one too (Teacher Notes); तल्, त्व, मतुप्, इनि, छ carry no such marker: एकता, not \*ऐकता. **bha:**
 > before a taddhita that begins with a vowel or य् the base is bha and loses its final इ or अ
-> (6.4.148): पाणिनीयम्, लौकिकम्; before a consonant it is pada and keeps it: एकता, बलवान्. **The card:**
+> [6.4.148]: पाणिनीयम्, लौकिकम्; before a consonant it is pada and keeps it: एकता, बलवान्. **The card:**
 > प्रियतर, प्रियतम, बलवत्तर; यावत् … तावत्. **The ledger:** six new — 586; cells drilled: 14; tools
 > added: 15; toolbox: 120.
 
@@ -1353,9 +1355,9 @@ Spaced review (distributed practice helps retention [REF:cepeda2006]):
 
 ## 21. Homework
 
-गृहकार्यम् — 47 minutes in all.
+गृहकार्यम् — 52 minutes in all.
 
-1. **(4 min)** §18 exercise 1, items 5–8: the four words with their meanings; then the key in §19.
+1. **(7 min)** §18 exercise 1, items 1–8: the eight words with their meanings; then the key in §19.
 2. **(12 min)** §18 exercise 3: items 1–2 in table form, five minutes each, the toolbox card open;
    items 3–6, two minutes together; then check each against the key.
 3. **(5 min)** §18 exercise 4: the six sentences completed, each joined; then the key.
@@ -1367,6 +1369,8 @@ Spaced review (distributed practice helps retention [REF:cepeda2006]):
 8. **(3 min)** The §9 drills aloud: the two derivations, the table's words, the Q sūtra.
 9. **(4 min, real world)** The vocabulary card: on a card for your wall, the six headwords, each with
    one sentence from §13, §16 or §17, joined.
+10. **(2 min)** §6's second line and §13's source line of दैवम्, each aloud, joined, then in its
+   pause form, with the glosses.
 
 ## 22. Teacher Notes
 
@@ -1377,23 +1381,23 @@ Spaced review (distributed practice helps retention [REF:cepeda2006]):
 लौकिक and तल् beside एकता, and circle the ञ्. Do not answer until 7.2.117 is on the board.
 
 **Timing plan (45 min):** 0–10 Station 0, two items and the prompts (item 1 3, item 2 6, prompts 1) ·
-10–12 the Hook and §2 (2) · 12–18 Steps 1–2: 4.1.76 and §6's first line; the three questions; the
-table, with 4.1.4, 8.2.9 and 5.2.115 on the board (6) · 18–27 Step 3: 7.2.117 read with its
-padaccheda and bracket line; 6.4.148 and bha; derivations (a) and (b) side by side, with the class (9)
-· 27–28 Step 4: derivation (c) shown, not worked — its vṛddhi line and its bha line pointed out (1) · 28–31
-Step 5: the card, read across (3) · 31–35 §6's
-second line and §13's model sentences 1–6, each joined, then in its pause form, with the source line
-of दैवम् read last (4) · 35–40 exercise 2, in pairs, three to write and two to mark (5) · 40–43 exercise 1 items
-1–4, two to write and one to mark (3) · 43–45 §20 read aloud, homework set (2). Sum 10 + 2 + 6 + 9 + 1
-+ 3 + 4 + 5 + 3 + 2 = 45. Homework (§21): exercise 1 items 5–8, exercises 3 and 4, the §19 quiz, §16,
-§17, the Hitopadeśa line of §15 (2), the §9 drills and the vocabulary card. §16 and §17 are not read
-in class.
+10–12 the Hook and §2 (2) · 12–21 Steps 1–2: 4.1.76 and §6's first line; the three questions, with
+5.1.119, 5.2.94 and 4.1.92; the table, with 4.1.4, 8.2.9 and 5.2.115 on the board (9) · 21–31 Step 3:
+7.2.117 read with its padaccheda and bracket line (2); 6.4.148 and bha (1); derivations (a) and (b)
+side by side, with the class, 1.1.73, 4.2.114, 7.1.2, 5.1.44 and 7.3.50 read in them (7) · 31–32 Step
+4: derivation (c) shown, not worked — its vṛddhi line and its bha line pointed out (1) · 32–35 Step 5:
+the card, read across (3) · 35–38 §13's model sentences 1–6, each joined, then in its pause form (3) ·
+38–43 exercise 2, in pairs, three to write and two to mark (5) · 43–45 §20 read aloud, homework set
+(2). Sum 10 + 2 + 9 + 10 + 1 + 3 + 3 + 5 + 2 = 45. Homework (§21): exercise 1, exercises 3 and 4, the
+§19 quiz, §16, §17, the Hitopadeśa line of §15 (2), §6's second line and the source line of दैवम्, the
+§9 drills and the vocabulary card. §16 and §17 are not read in class.
 
 **Station 0, in class.** Item 1 is three minutes for six sentences, two to write and one to mark: watch
 for \*गम्त्वा or \*गन्त्वा for गत्वा, \*दत्वा for दत्त्वा, and प्रविश्य उपविशति left unjoined — अ + उ → ओ,
-प्रविश्योपविशति. Item 2 is six minutes, five to write and one to mark: the slips to watch for are 8.2.30
-set before the nominative's line (it is a rule of 8.2, so it comes last) and the samprasāraṇa step
-without its merge line; for गतः, 6.4.37 named by its gist is enough. Log both scores.
+प्रविश्योपविशति. Item 2 is six minutes, five to write and one to mark: the slip to watch
+for is the samprasāraṇa step without its merge line. 8.2.30 set before the nominative's line scores the
+same — its order rests on 8.2.1, read in c06.l03 — but say why the table sets it last: it is a rule of
+8.2. For गतः, 6.4.37 named by its gist is enough. Log both scores.
 
 **Board work.** Left: the three questions as three columns — "-ness?", "has?", "descendant of?" — with
 the words of the table under each. Middle: the marker box — ञ्/ण् → vṛddhi, no ञ्, ण् or क् → no change — and

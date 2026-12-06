@@ -12,7 +12,7 @@ lesson: 2
 lesson_type: grammar
 cefr: B1
 duration_minutes: 45
-self_study_minutes: 48
+self_study_minutes: 53
 prerequisites: [v4.c04.l01]
 review_of: [v4.c04.l01, v4.c03.l06, v3.c06.l01, v3.c06.l02, v2.c05.l03]
 objectives:
@@ -428,7 +428,7 @@ routes side by side. Work down it one line at a time.
 - **Step 2.** ल् and प् are markers, 1.3.8 for the one at the beginning and 1.3.3 for the one at the
   end, and 1.3.9 drops them: -य.
 - **Step 3.** Before ल्यप् the nasal loss of lesson 1's 6.4.37 is optional for a root in म्
-  (6.4.38): two routes, ग or गम्.
+  [6.4.38]: two routes, ग or गम्.
 - **Step 4.** On the first route ग ends in a short vowel, and ल्यप् is p-marked and counts as a kṛt:
   6.1.71 adds तुक्, and 1.1.46 sets the k-marked augment at the end of ग — ग + त्. On the second
   route गम् ends in म्, not a short vowel: no तुक्.
@@ -633,7 +633,7 @@ stay apart until the म्.
    (6.4.37).
 3. **\*वच्त्वा.** *Fix:* उक्त्वा. *Why:* samprasāraṇa before a k-marked affix (6.1.15).
 4. **\*आगत्वा.** *Fix:* आगत्य. *Why:* after a prefix — in a compound — the absolutive ends in -य
-   (7.1.37).
+   [7.1.37].
 5. **\*कृतुम्.** *Fix:* कर्तुम्. *Why:* तुमुन् has no क्: guṇa (7.3.84).
 6. **\*प्रदत्य.** *Fix:* प्रदाय [◐: a shape of the card; its verb is not on your list]. *Why:* तुक् only after a short vowel (6.1.71).
 
@@ -733,7 +733,7 @@ is before it. Sentence 4 sets सः after पङ्कात्, so that no sea
 *the text — Hitopadeśa 1, kathā 1, the prose after 1.5; text of the GRETIL e-text
 [REF:hitopadesha 1, kathā 1]*
 
-Before you read: lesson 1 read the first sentence. The king of the pigeons tells his flock how,
+Before you read: lesson 1 read the first sentence. The king of the doves tells his flock how,
 wandering in the southern forest, he once saw an old tiger, bathed, kuśa-grass in hand, on the shore
 of a lake, saying: "O travellers! Take this gold bracelet." Here is the next sentence. It is printed
 as the e-text has it, joined (its IAST keeps the e-text's hyphen and punctuation); beneath it the
@@ -790,7 +790,7 @@ track).
 | स्नाति | snāti | /sn̪ɑːt̪i/ | bathes | नहाता है | ledger-new — verb, class 2, P.; ✓ laṭ P, singular and plural, and the kṛt forms the card prints: स्नात, स्नात्वा, स्नातुम् — Apte s.v. snā "2 P. (snāti, snāta) 1 To bathe, perform ablution"; MW s.v. 1. snā "cl. 2. P. … snā́ti", with "inf. snātum" and "ind.p. snātvā́" |
 | शक्नोति | śaknoti | /ɕɐkn̪oːt̪i/ | is able, can | सकता है | ledger-new — verb, class 5, P.; ✓ laṭ P singular — शक्नोमि, शक्नोषि, शक्नोति — and the 3rd plural शक्नुवन्ति [its -उव्-, as in c03.l03's आप्नुवन्ति: Teacher Notes], with -तुम्; its dual and its 1st and 2nd plural ◐ — Apte s.v. śak "5 P. (śaknoti, śakta) 1 To be able, … (usually with an inf. and translateable by ‘can’)"; MW s.v. śak "cl. 5. P. … to be strong or powerful, be able to or capable of" |
 | आकर्णयति | ākarṇayati | /ɑːkɐɾɳɐjɐt̪i/ | listens, hears | सुनता है, कान देता है | ledger-new — verb, a denominative of कर्णः [stem आकर्णय-], lexicalised (rule 17); ✓ laṭ P; the absolutive आकर्ण्य — Apte s.v. ākarṇ "10 P. (properly a Den. form) To hear, give ear to, listen"; MW "Nom. P. … (ind.p. ā-karṇya) to give ear to, listen to, hear" |
-| लोभः | lobhaḥ | /loːbʱɐh/ | greed | लोभ, लालच | ledger-new — m., a-stem — Apte s.v. lobhaḥ "1 Covetousness, avarice, greed, cupidity … 2 Desire for, longing after … kaṅkaṇasya tu lobhena H. 1. 5"; MW "covetousness, cupidity, avarice" |
+| लोभः | lobhaḥ | /loːbʱɐh/ | greed | लोभ, लालच | ledger-new — m., a-stem — Apte s.v. lobhaḥ "1 Covetousness, avarice, greed, cupidity … 2 Desire for, longing after … kaṃkaṇasya tu lobhena H. 1. 5"; MW "covetousness, cupidity, avarice" |
 | पङ्कः | paṅkaḥ | /pɐŋkɐh/ | mud, mire | कीचड़ | ledger-new — m. [MW m. n.], a-stem — MW "m. n. … mud, mire"; Apte s.v. paṅkaḥ, -kaṃ "1 Mud, clay, mire" |
 | आलोचयति | ālocayati | /ɑːloːt͡ɕɐjɐt̪i/ | considers, reflects | विचार करता है | ledger-new — verb, आ + लोच्, stem आलोचय- [class 10]; a prefixed lemma (rule 9); ✓ laṭ P; आलोच्य, आलोचित on the card — Apte s.v. āloc "1 Ā., 10 U. 1 To see, perceive. 2 To consider, reflect, think"; MW "Caus. P. Ā. -locayati … to consider, reflect, MBh.; … Hit." |
 | पश्चात् | paścāt | /pɐɕt͡ɕɑːt̪/ | afterwards; after, behind [+ gen. or abl.] | बाद में, पीछे | ledger-new — indeclinable — MW "afterwards … (pleonast. after tatas or an ind.p.) … (as a prep. with abl. or gen.) after, behind"; Apte "ind. (Used by itself or with gen. or abl.)" |
@@ -1102,8 +1102,7 @@ he cannot go? The keys are in §19.
 
 अभ्यासाः — four exercises, all four production: sentences joined (1), forms written into sentences
 (2), derivations in table form and the k-marker's jobs named (3), agent nouns formed (4). Exercise 1
-items 1–4 and exercise 2 items 1–3 are done in class and marked there against the key; the rest is
-homework (§21, §22). Every Sanskrit sentence is printed joined, its pause form after it. All keys sit
+items 1–4 are done in class and marked there against the key; the rest is homework (§21, §22). Every Sanskrit sentence is printed joined, its pause form after it. All keys sit
 in §19's collapsed key — nothing is answered on this page.
 
 **अभ्यासः 1 · join the two actions (objective 1; items 1–4 in class, 5 minutes, in pairs — three to
@@ -1130,8 +1129,8 @@ prefix:
 (8) मकरो वानरं पश्यति। मकरो हसति। (makaro vānaraṃ paśyati. makaro hasati.) — pause: मकरः वानरम्
 पश्यति। मकरः हसति। (makaraḥ vānaram paśyati. makaraḥ hasati.)
 
-**अभ्यासः 2 · the infinitive (objective 2; items 1–3 in class, 4 minutes — two to write, two to
-mark; items 4–6 homework).** Complete with the -तुम् form of the verb in brackets:
+**अभ्यासः 2 · the infinitive (objective 2; production, written; homework, 7 minutes, the key
+check included).** Complete with the -तुम् form of the verb in brackets:
 
 (1) पान्थः सरः ___ गच्छति। [स्ना] (pānthaḥ saraḥ ___ gacchati.) — pause: पान्थः सरः ___ गच्छति।
 (pānthaḥ saraḥ ___ gacchati.)
@@ -1285,7 +1284,9 @@ The pause forms are the item lines with the form put in. A slip sends you to §8
 the string and the sūtra together — a labelled step scores with its label, a marked line with its
 lesson, as in lesson 1; the joined last line and
 the gloss are not scored. Accept the marker step merged with step 0: a merged line scores for each
-step it holds. D-tier rules by number or by gist (the card is open). (3)–(6): one point each, /4. A
+step it holds. D-tier rules by number or by gist (the card is open). In (2), 8.3.24 and 8.4.58 stand last, as
+rules of the last three quarters do; that order rests on a rule the course reads in c06.l03, so a
+table that sets them before the ending line scores the same — the word is the same. (3)–(6): one point each, /4. A
 slip sends you to §8 Steps 2, 4 and 5.
 
 4: (1) वक्ता; (2) द्रष्टा; (3) श्रोता; (4) गन्ता; (5) वक्तारः; (6) श्रोतारम् — त्वं श्रोतारं पश्यसि।
@@ -1315,11 +1316,11 @@ Spaced review (distributed practice helps retention [REF:cepeda2006]):
 
 ## 21. Homework
 
-गृहकार्यम् — 48 minutes in all.
+गृहकार्यम् — 53 minutes in all.
 
 1. **(5 min)** §18 exercise 1, items 5–8: each joined, the pause form beneath; then check against the
    key in §19.
-2. **(4 min)** §18 exercise 2, items 4–6; then the key.
+2. **(7 min)** §18 exercise 2, items 1–6; then the key.
 3. **(12 min)** §18 exercise 3: items 1–2 in table form, five minutes each, the toolbox card open;
    items 3–6, two minutes together; then check each against the key.
 4. **(5 min)** §18 exercise 4: the six agent nouns; then the key.
@@ -1330,6 +1331,7 @@ Spaced review (distributed practice helps retention [REF:cepeda2006]):
 8. **(3 min)** The §9 drills aloud: the आगत्य table, the threes, the forms in -य.
 9. **(3 min, real world)** The vocabulary card: on a card for your wall, the seven headwords, each
    with one sentence from §13, §16 or §17, joined.
+10. **(2 min)** §6 aloud: its two lines, each joined, then in its pause form, with the gloss.
 
 ## 22. Teacher Notes
 
@@ -1341,15 +1343,14 @@ in one and कर् in the other?" Then write क्त्वा beside गत�
 क्. Do not answer until Step 5.
 
 **Timing plan (45 min):** 0–9 Station 0, two items and the prompts (item 1 3, item 2 5, prompts 1)
-· 9–11 the Hook and §2 (2) · 11–18 Steps 1–3: 3.4.21 read with its padaccheda and case reading;
-7.1.37, 6.4.38 and 6.1.71 with their bracket lines; derivation (a), आगत्य, with the class (7) ·
-18–23 Step 4: 3.3.10; -तुम् with इच्छति and शक्नोति; 1.1.40 and 1.1.39; 8.3.24 and 8.4.58 on the
-board (5) · 23–26 Steps 5–6: the pairs and the agent noun (3) · 26–30 §6's two lines and §13's
-model sentences 1–6, each joined, then in its pause form (4) · 30–35 exercise 1 items 1–4, in pairs,
-three to write and two to mark (5) · 35–39 the reading of §13, read aloud, its gloss and its two
-questions (4) · 39–43 exercise 2 items 1–3, two to write and two to mark (4) · 43–45 §20 read aloud,
-homework set (2). Sum 9 + 2 + 7 + 5 + 3 + 4 + 5 + 4 + 4 + 2 = 45. Homework (§21): exercise 1 items
-5–8, exercise 2 items 4–6, exercises 3 and 4, the §19 quiz, §16, §17, the §9 drills and the
+· 9–11 the Hook and §2 (2) · 11–22 Steps 1–3: 3.4.21 read with its padaccheda and case reading (2);
+7.1.37, 6.4.38 and 6.1.71 with their bracket lines (3); derivation (a), आगत्य, with the class, both
+routes (6) · 22–28 Step 4: 3.3.10; -तुम् with इच्छति and शक्नोति; 1.1.40 and 1.1.39; 8.3.24 and 8.4.58
+on the board (6) · 28–31 Steps 5–6: the pairs and the agent noun (3) · 31–34 §13's model sentences
+1–6, each joined, then in its pause form (3) · 34–39 exercise 1 items 1–4, in pairs, three to write
+and two to mark (5) · 39–43 the reading of §13, read aloud, its gloss and its two questions (4) ·
+43–45 §20 read aloud, homework set (2). Sum 9 + 2 + 11 + 6 + 3 + 3 + 5 + 4 + 2 = 45. Homework (§21):
+exercise 1 items 5–8, exercises 2, 3 and 4, the §19 quiz, §6, §16, §17, the §9 drills and the
 vocabulary card. §16 and §17 are not read in class.
 
 **Station 0, in class.** Item 1 is three minutes for sixteen forms, two to write and one to mark:
@@ -1620,8 +1621,8 @@ Narration for the lesson video (§24): §8 Steps 1 and 5. Sanskrit terms carry I
   -तुम्, naming the purpose of another action (3.3.10); an avyaya (1.1.39)" · v4.c04.l02 — **तृच्** ·
   tṛc · "the agent noun in -तृ, its root in the full grade, as before -तुम्: कर्ता, गन्ता — its rule
   unseen until v4.c06.l04" · v4.c04.l02 — **तुक्** · tuk · "the augment त्, after a short vowel before
-  a p-marked kṛt (6.1.71): आगत्य" · v4.c04.l02. Updated rows: **क्त्वा · ल्यप्** (formation taught
-  v4.c04.l02: 3.4.21, 7.1.37), **अव्यय** (+ 1.1.40, 1.1.39 for -त्वा and -तुम्). Hindi forms as used in
+  a p-marked kṛt (6.1.71): आगत्य" · v4.c04.l02. Updated rows: **क्त्वा · ल्यप्** [formation taught
+  v4.c04.l02: 3.4.21, 7.1.37], **अव्यय** [+ 1.1.40, 1.1.39 for -त्वा and -तुम्]. Hindi forms as used in
   §7: पूर्वकालिक कृदन्त, तुमुन्, कर्ता, कृत्, उपसर्ग, समास, अव्यय, इत्, गुण, सम्प्रसारण, आगम, नञ्.
 - **Export notes:** 7 ledger-new — स्नाति, शक्नोति, आकर्णयति, लोभः, पङ्कः, आलोचयति, पश्चात् — **573 →
   580**; vocabulary_count 7; cells drilled 19; tools added 9 (3.4.21 Q; 7.1.37, 6.1.71, 3.3.10, 6.4.38,

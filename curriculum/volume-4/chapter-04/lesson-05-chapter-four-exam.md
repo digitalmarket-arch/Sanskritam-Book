@@ -11,7 +11,7 @@ chapter: 4
 lesson: 5
 lesson_type: review
 cefr: B1
-duration_minutes: 45  # the sitting alone (2 min of instructions, then A 7, B 8, C 10, D 11, E 7); Station 0 (§3, about 10 min) runs before it and outside its 45, so the room time is about 55 min
+duration_minutes: 45  # the sitting alone (2 min of instructions, then A 6, B 7, C 12, D 11, E 7); Station 0 (§3, about 10 min) runs before it and outside its 45, so the room time is about 55 min
 self_study_minutes: 40  # 15 before the sitting (§15 (1)–(4) from memory 8, the toolbox card's rows for lessons 2–4 read once 3, §16 aloud with §13's three model sentences 4) and 25 after it (the §19 quiz 7, the check against the keys 6, the §17 spiral 4, one remediation exercise 5, the real-world task 3)
 prerequisites: [v4.c04.l04]
 review_of: [v4.c04.l01, v4.c04.l02, v4.c04.l03, v4.c04.l04, v4.c03.l06]
@@ -317,11 +317,11 @@ in the pause form: राज-पुरुषः.
 आज के पाँच कार्य:
 
 - **कार्य A — कृदन्त:** दस क्रियाओं के -त, -तवत् और वर्तमान कृदन्त रूप, पुल्लिंग, प्रथमा, एकवचन में —
-  सात मिनट।
+  छह मिनट।
 - **कार्य B — पूर्वकालिक कृदन्त, तुमुन् और कर्ता:** छह वाक्य-जोड़ों को एक-एक वाक्य में जोड़ना, चार
-  -तुम् रूप और चार कर्ता-शब्द — आठ मिनट।
+  -तुम् रूप और चार कर्ता-शब्द — सात मिनट।
 - **कार्य C — व्युत्पत्ति:** पाठ 2, 3 और 4 से एक-एक रूप, पाणिनि के अनुसार, तालिका में, सूत्र-कार्ड
-  खुला रखकर — दस मिनट।
+  खुला रखकर — बारह मिनट।
 - **कार्य D — अनदेखा अंश:** हितोपदेश में बूढ़े बाघ और राही की कथा का अगला भाग, हाशिये में नौ
   टिप्पणियाँ, और छह प्रश्न — ग्यारह मिनट।
 - **कार्य E — मेरा एक दिन:** अपने दिन के छह वाक्य — दो वाक्यों में दो-दो पूर्वकालिक कृदन्त, एक में
@@ -330,7 +330,7 @@ in the pause form: राज-पुरुषः.
 सबसे पहले दो मिनट निर्देश।
 
 सूत्रों की सूची [toolbox card] — एक सौ इकतीस सूत्र, संख्या के क्रम में, हर एक अपने पाठ और एक
-अंग्रेज़ी पंक्ति के साथ — केवल कार्य C में आपके पास रहती है: सत्रहवें मिनट पर मिलती है और
+अंग्रेज़ी पंक्ति के साथ — केवल कार्य C में आपके पास रहती है: पन्द्रहवें मिनट पर मिलती है और
 सत्ताईसवें मिनट पर वापस ले ली जाती है। बाक़ी सब कार्यों में किताब बन्द है: कृत्-कार्ड, तद्धित-तालिका
 और समास के छह चरण आपकी स्मृति में हैं।
 
@@ -464,14 +464,13 @@ item 3). The tracks of lessons 1–4 are the models: 🔊
 1. लब्धः /lɐbd̪ʱɐh/ — the lips close for ब and open on a breathy ध at the teeth: no vowel between.
 2. लब्धवान् /lɐbd̪ʱɐʋɑːn̪/ — the same ब्ध, then व with the lower lip at the upper teeth.
 3. अष्ट /ɐʂʈɐ/ — "eight": the tongue curls back for ष and stays curled for ट.
-4. दृष्टः /d̪r̩ʂʈɐh/ — the same ष्ट after the syllabic ऋ: do not let the tongue flatten to a dental त.
-5. कृत्वा /kr̩t̪ʋɑː/ — त at the teeth, then the lips come close for व, with no vowel between.
+4. श्रेष्ठः /ɕɾeːʂʈʰɐh/ — "best": ष, then ठ with the tongue still curled back and a breath after it: do not let it flatten to a dental थ.
+5. कृत्वा /kr̩t̪ʋɑː/ — त at the teeth, then the lower lip comes up to the upper teeth for व, lips unrounded, with no vowel between.
 6. उक्त्वा /ukt̪ʋɑː/ — three consonants in one breath: क, त, व.
 7. दैवम् /d̪ɐi̯ʋɐm/ — ऐ, the vṛddhi of ए: two vowels in one syllable, /ɐi̯/, not a long ए.
-8. लौकिकम् /lɐu̯kikɐm/ — औ, the vṛddhi of ओ: /ɐu̯/, not a long ओ.
+8. कौतुकम् /kɐu̯t̪ukɐm/ — "curiosity": औ, two vowels in one syllable, /ɐu̯/, not a long ओ.
 
-Say 7 and 8 beside the words they come from: देव — दैवम्, लोक — लौकिकम्. The vowel you hear change is
-the first vowel.
+Say 7 beside the word it comes from: देव — दैवम्. The vowel you hear change is the first vowel.
 
 ## 10. IPA
 
@@ -479,8 +478,8 @@ No new values — spot-checks on known symbols.
 
 **The title:** चतुर्थपरीक्षा /t͡ɕɐt̪uɾt̪ʰɐpɐɾiːkʂɑː/ — one word, read whole.
 
-**The drill's eight:** लब्धः /lɐbd̪ʱɐh/ · लब्धवान् /lɐbd̪ʱɐʋɑːn̪/ · अष्ट /ɐʂʈɐ/ · दृष्टः /d̪r̩ʂʈɐh/ ·
-कृत्वा /kr̩t̪ʋɑː/ · उक्त्वा /ukt̪ʋɑː/ · दैवम् /d̪ɐi̯ʋɐm/ · लौकिकम् /lɐu̯kikɐm/.
+**The drill's eight:** लब्धः /lɐbd̪ʱɐh/ · लब्धवान् /lɐbd̪ʱɐʋɑːn̪/ · अष्ट /ɐʂʈɐ/ · श्रेष्ठः /ɕɾeːʂʈʰɐh/ ·
+कृत्वा /kr̩t̪ʋɑː/ · उक्त्वा /ukt̪ʋɑː/ · दैवम् /d̪ɐi̯ʋɐm/ · कौतुकम् /kɐu̯t̪ukɐm/.
 
 **Lines of §16, joined:** कृत्वेति /kr̩t̪ʋeːt̪i/ · कस्तद्धितः /kɐst̪ɐd̪d̪ʱit̪ɐh/ · वृद्धिर्नास्ति
 /ʋr̩d̪d̪ʱiɾn̪ɑːst̪i/ · शीघ्रमागच्छ /ɕiːgʱɾɐmɑːgɐt͡ɕt͡ɕʰɐ/.
@@ -505,7 +504,7 @@ sound first, then the dot.
 - **Task E (pen):** choose your verbs from the card first; write each sentence joined; then one pause
   form beneath one of them.
 
-For the lines you read aloud: in दृष्टः the tip stays curled from ष through ट; in कृत्वा it stays at the
+For the lines you read aloud: in अष्ट the tip stays curled from ष through ट; in कृत्वा it stays at the
 teeth for त. Say the two one after the other.
 
 ## 12. Common Mistakes
@@ -550,7 +549,7 @@ printed here, and none of the retake sets' items.
 - **लभते** → लब्धः · लब्धवान् · लभमानः — the ब्ध a shape the card prints, its rules [K] never asked; a
   middle verb with its stem in -अ: -मान.
 
-One mark a form, each in the masculine nominative singular, as the card gives it.
+One mark a form, each in the masculine nominative singular: the -त with its ending, लब्धः, where the card prints the stem लब्ध.
 
 ### Task B's kind — two actions joined, a -तुम्, a doer
 
@@ -642,8 +641,8 @@ Tools added: 0 (toolbox 131).
 The chapter in one table: 565 entering (Chapter 3's exit) + 26 ledger-new = **591**, Chapter 4's exit;
 chain 565 → 573 → 580 → 586 → 591 → 591 (the exam adds none). vocabulary_count across the chapter is
 8 · 7 · 6 · 5 · 0; tools added 7 · 9 · 15 · 11 · 0, 131 in the toolbox with Chapters 1–3's
-eighty-nine; cells drilled 18 · 19 · 14 · 15 · 0, lesson 4's figure counting the राजसखः item that the
-editor's ruling adds to its exercise 1. Five of the twenty-six count once as lexicalised words:
+eighty-nine; cells drilled 18 · 19 · 14 · 15 · 0, lesson 4's figure counting the राजसखः item of its
+exercise 1. Five of the twenty-six count once as lexicalised words:
 वृद्धः and युद्धम्, -त forms (rule 18); दैवम्, a taddhita (rule 19); स्वभावः, a compound (rule 10);
 आकर्णयति, a denominative (rule 17). Every participle, absolutive, infinitive and agent noun of an owned
 verb, every transparent taddhita of an owned base and every compound of owned members counts 0 (rules
@@ -673,7 +672,7 @@ c05.l04's]; task D's glossed words, and the two forms its margin names; the thre
 k-marker card, the taddhita table with its card and its two boxes, the compound's steps with the kinds
 and the accent card, and the chapter's derivations; then the toolbox card and the paradigm ledger.
 Blocks (1)–(4) are the page you fill from memory before the sitting (§8 Step 5). Block (6) is the card
-the booklet prints on a loose sheet: it is in your hands during task C only.
+printed on the loose sheet with task C's three items: it is in your hands during task C only.
 
 Every rule on this page is Pāṇini's analysis as lessons 1–4 printed it — TRADITION, attributed — and
 is asked only in the frame "according to Pāṇini". The forms themselves are FACT, each checked against
@@ -684,7 +683,7 @@ Whitney, Apte or Monier-Williams in its lesson (§5). Each table stands as its l
 
 Lesson 1 printed the first four columns, and lesson 2 the rest (l02 §15 (2)). A dash means no form is
 printed: the card holds only forms checked in Whitney, Apte, Monier-Williams or an e-text the course
-has opened. Three cells of column 6 are marked ◐ here, as the editor's ruling on lesson 2's card makes
+has opened. Three cells of column 6 are marked ◐ here, as lesson 2's card marks
 them.
 
 | Verb [owned] | -त [क्त] | -तवत् m. sg. | present participle m. sg. [✓ cells] | -त्वा | -य [with a prefix] | -तुम् | -तृ, nom. sg. |
@@ -841,7 +840,7 @@ is what you produce, and no accent mark is printed:
 | | tatpuruṣa | bahuvrīhi |
 |---|---|---|
 | According to Pāṇini | accented on its last syllable — 6.1.223 समासस्य [K] | keeps the first member's own accent — 6.2.1 बहुव्रीहौ प्रकृत्या पूर्वपदम् [K] |
-| The Mahābhāṣya | इन्द्रशत्रुः, with the wrong accent, "harms the sacrificer" [the verse of §4] | स्थूलपृषती: "if the first member keeps its accent, a bahuvrīhi; if it is accented at the end, a tatpuruṣa" |
+| The Mahābhāṣya | इन्द्रशत्रुः, with the wrong accent, "harms the sacrificer" [the verse of lesson 4 §4] | स्थूलपृषती: "if the first member keeps its accent, a bahuvrīhi; if it is accented at the end, a tatpuruṣa" |
 | Whitney (FACT, the Vedic accent) | with an ordinary noun as last member, "regularly and usually accented on the final syllable" (§1267) | "oftenest … the natural accent of its prior member" (§1295) |
 | इन्द्रशत्रुः | इन्द्रस्य शत्रुः — "Indra's enemy" | इन्द्रः शत्रुः यस्य सः — "he whose enemy is Indra" |
 
@@ -1000,7 +999,7 @@ line. According to Pāṇini, as the lessons read him with the Kāśikā [REF:as
 
 The tier is the lesson's: Q quoted, recognised by its gist; B a step of the भवति derivation; D the
 authority for one step, never recalled by number — so the card is in your hands for task C, from
-minute 17 to minute 27. Not on the card: the rules owned since Volume 3 (6.1.77, 6.1.78, 6.1.87,
+minute 15 to minute 27. Not on the card: the rules owned since Volume 3 (6.1.77, 6.1.78, 6.1.87,
 6.1.88, 6.1.101 among them), named from memory; the chapter's card rules [K], looked up in their
 lessons and never assessed; and the rules of Teacher Notes, written in a derivation as a labelled step,
 in words.
@@ -1009,7 +1008,7 @@ in words.
 
 | Item | Status |
 |---|---|
-| -त (every cell), the -तवत् nominatives, -अत् (m. nom. sg. and pl., loc. sg.), -मान/-आन (every cell): the card's verbs | ✓ |
+| -त [every cell], the -तवत् nominatives, -अत् [m. nom. sg. and pl., loc. sg.], -मान/-आन [every cell]: the card's verbs | ✓ |
 | the two frames of -त; the -तवत् frame | ✓ |
 | -त्वा; -य and -त्य of the owned verbs and the headwords (आगत्य or आगम्य, प्रविश्य, आलोच्य, आकर्ण्य); -तुम् of purpose, and with इच्छति and शक्नोति; -तृ in T5's ✓ cells | ✓ |
 | स्नाति, आकर्णयति, आलोचयति in laṭ P; शक्नोति in laṭ P singular, and its 3rd plural शक्नुवन्ति | ✓ |
@@ -1124,25 +1123,26 @@ is.
 
 अभ्यासाः — the five exam tasks, one 45-minute sitting, closed-book (no notes, no lesson open, none of
 the tables of §15 (1)–(5)): 2 minutes of instructions and the hand-out of the booklet, then the five
-tasks in this order. The booklet prints every task, and, on a sheet of its own, the toolbox card of
-§15 (6): it is handed out at minute 17, when task C begins, and collected at minute 27, when task C
-ends. Every task scores against §19's key. Production: A, B and E are written production — forms,
+tasks in this order. The booklet prints tasks A, B, D and E and task C's three empty frames;
+a sheet of its own prints task C's three items above the toolbox card of §15 (6): it is handed out at minute 15, when task C begins, and collected at minute 27, when task C
+ends. Tasks A and B stand on a leaf of their own, torn off and collected when the sheet is handed
+out. Every task scores against §19's key. Production: A, B and E are written production — forms,
 joins, sentences of your own; C is a derivation written with the card; D is reading.
 
 | Task | Content | Time | Marks | Pass |
 |---|---|---|---|---|
-| A participles | the -त, the -तवत् and the present participle of ten verbs | 7 min | 30 | 22/30 |
-| B absolutive, infinitive, agent | B1 six joins; B2 four -तुम् forms; B3 four agent nouns | 8 min | 20 | 15/20 |
-| C derivations | one form from each of lessons 2–4, derived in table form — card open | 10 min | 18 | 13/18 |
+| A participles | the -त, the -तवत् and the present participle of ten verbs | 6 min | 30 | 22/30 |
+| B absolutive, infinitive, agent | B1 six joins; B2 four -तुम् forms; B3 four agent nouns | 7 min | 20 | 15/20 |
+| C derivations | one form from each of lessons 2–4, derived in table form — card open | 12 min | 18 | 13/18 |
 | D an unseen passage | the old tiger's story, the next part: nine glosses, six questions | 11 min | 12 | 8/12 |
 | E a day in six sentences | two absolutive chains, a -तुम् of purpose, two -त forms with the doer in the instrumental, one of your own | 7 min | 14 | 10/14 |
 
-Instructions and the hand-out take the remaining 2 minutes (2 + 7 + 8 + 10 + 11 + 7 = 45). The marks
+Instructions and the hand-out take the remaining 2 minutes (2 + 6 + 7 + 12 + 11 + 7 = 45). The marks
 weight the forms, A and B (50 of 94), over the derivations, C (18), the reading, D (12), and free
 production, E (14). Nothing in tasks A–E repeats an item of today's Station 0, and §13 prints none of
 these items.
 
-**कार्यम् A · participles (7 min; 30 marks; pass 22).** For each verb write the -त form, the -तवत् form
+**कार्यम् A · participles (6 min; 30 marks; pass 22).** For each verb write the -त form, the -तवत् form
 and the present participle, each in the masculine nominative singular:
 
 (1) करोति · (2) गच्छति · (3) पठति · (4) पश्यति · (5) तिष्ठति · (6) जयति · (7) त्यजति · (8) शृणोति ·
@@ -1150,7 +1150,7 @@ and the present participle, each in the masculine nominative singular:
 
 One mark for each form: thirty.
 
-**कार्यम् B · absolutive, infinitive, agent (8 min; 20 marks; pass 15).**
+**कार्यम् B · absolutive, infinitive, agent (7 min; 20 marks; pass 15).**
 
 *B1 (12 marks).* Join each pair into one sentence, making the first verb an absolutive — -त्वा, or -य
 after a prefix. Write the new sentence joined. Two marks each: the absolutive, and the joined sentence.
@@ -1183,12 +1183,12 @@ plural.
 
 One mark for each form of B2 and B3.
 
-**कार्यम् C · derivations (10 min; 18 marks; pass 13; the toolbox card open).** Derive, according to
+**कार्यम् C · derivations (12 min; 18 marks; pass 13; the toolbox card open).** Derive, according to
 Pāṇini, in table form — Step · String · Sūtra; the gloss in "What happens" is optional — each step with
 its sūtra, the number read off the card:
 
 - (1) आ + गम् + क्त्वा → आगत्य — or, where the examiner's lot has drawn it, गम् + क्त्वा → गत्वा: the
-  booklet prints the one drawn
+  task C sheet prints the one drawn
 - (2) लोक + ठञ् → लौकिकम्
 - (3) जले जायते इति → जलजम्
 
@@ -1222,8 +1222,8 @@ its verb not on your list.
 
 (1) What does the tiger tell the traveller to do before he takes the bracelet? (2) Why does the
 traveller go into the lake? (3) What happens as soon as he enters it? (4) What does the tiger do first
-— see the traveller, or speak? (5) What does the tiger say he will do? (6) After saying it, what does
-the tiger do, and what happens to the traveller?
+— see the traveller, or speak? (5) What does the tiger say he will do? (6) After the tiger has said it,
+what happens to the traveller, and what does he then do?
 
 Two marks each.
 
@@ -1274,23 +1274,23 @@ no task's item.
    लिखितः is masculine, and पत्रम् is neuter; (c) लिखितवान् agrees with the doer and needs it in the
    nominative: अहं पत्रं लिखितवान्.
 2. (a) — TRADITION, framed "According to Pāṇini": the क् is a marker (1.3.8, 1.3.9), and before a
-   k-marked affix guṇa and vṛddhi do not apply (1.1.5): कृतः, कृत्वा (l01 §15 (3); l02 §15 (1); §15 (2)
-   here). (b): a marker is no part of the word — there is no क in कृतः; (c): the sign of the future is
+   k-marked affix guṇa and vṛddhi do not apply (1.1.5): कृतः, कृत्वा [l01 §15 (3); l02 §15 (1); §15 (2)
+   here]. (b): a marker is no part of the word — there is no क in कृतः; (c): the sign of the future is
    स्य [c03.l05], and क्त and क्त्वा are kṛt affixes, the sign of no lakāra.
 3. (c) — गतः, FACT: गम् is a verb of motion, so the -त agrees with the doer, रामः, masculine (l01 §8
    Step 4) [REF:whitney1889 §952]. (a) गतम् is neuter: it does not agree with रामः; (b) गन्तुम् "to go"
    names what an action would be for, not that he went.
 4. (c) — TRADITION, framed "According to Pāṇini": तुमुन् has no क्, so 6.4.37, which needs a k- or
-   ṅ-marked affix, does not apply; the nasal stays, and 8.3.24 and 8.4.58 write it न् before त् (l02
-   §8 Steps 4–5; its exercise 3 (2)). (a): the heading भविष्यति gives तुमुन् its time, not its nasal;
+   ṅ-marked affix, does not apply; the nasal stays, and 8.3.24 and 8.4.58 write it न् before त् [l02
+   §8 Steps 4–5; its exercise 3 (2)]. (a): the heading भविष्यति gives तुमुन् its time, not its nasal;
    (b): गन्तुम् has no prefix.
 5. (b) — स्नात्वा, FACT: the gerund, "having bathed" [REF:whitney1889 §989]. (a) स्नातुम् is the -तुम्,
    "to bathe"; (c) स्नातः is the -त, "bathed".
 6. (a) — TRADITION, framed "According to Pāṇini": before a ñ- or ṇ-marked taddhita the first vowel
-   takes vṛddhi (7.2.117), and ठञ् carries ञ् (l03 §8 Step 3; §15 (3) here, the marker box). (b): लोक is
+   takes vṛddhi (7.2.117), and ठञ् carries ञ् [l03 §8 Step 3; §15 (3) here, the marker box]. (b): लोक is
    not vṛddha — its first vowel, ओ, is no vṛddhi vowel; it is पाणिनि that is vṛddha (1.1.73); (c): तल्,
    मतुप्, इनि and छ bring none — एकता, धनवान्.
-7. (b) — धनवान्, FACT: "he has wealth" — the -वत् word of धन, after a base in अ (l03 §15 (1)). (a)
+7. (b) — धनवान्, FACT: "he has wealth" — the -वत् word of धन, after a base in अ [l03 §15 (1)]. (a)
    धनम् is the base itself, "wealth"; (c) धनस्य is its genitive, "of wealth".
 8. (c) — TRADITION, framed "According to Pāṇini": inside the compound राजन् is still a pada, its
    ending deleted, and the न् at the end of a nominal base that is a pada drops (8.2.7; l04 §8 Step 2;
@@ -1321,8 +1321,8 @@ A — the -त, the -तवत् and the present participle, each masculine nom
 | (9) नयति | नीतः | नीतवान् | नयन् |
 | (10) मन्यते | मतः | मतवान् | मन्यमानः |
 
-Scoring: one mark per form. **30 marks, pass 22.** Forms only: no rule is asked. The -त written as the
-card prints it, without its ending — कृत, गत — scores the same. For (1), करोति is ubhayapada: कुर्वन्
+Scoring: one mark per form. **30 marks, pass 22.** Forms only: no rule is asked. The -त scores with its ending, as the
+task asks — कृतः, गतः; the card's कृत, गत are stems, and a stem alone does not score. For (1), करोति is ubhayapada: कुर्वन्
 and कुर्वाणः both score. No वच्, which has no present participle on the card; no -यमान passive form.
 
 B — B1, the joins, each joined, its pause form after it:
@@ -1345,8 +1345,8 @@ B3: (1) गन्ता · (2) द्रष्टा · (3) प्रवेष�
 
 Scoring: B1 two marks per join — the absolutive (1), the sentence joined, its seams Volume 3's (1);
 B2 and B3 one mark per form. **20 marks, pass 15.** In B1 a sentence whose words are in another
-correct order scores, its seams right. The joins: -अः before a voiced sound → ओ (वानरो वृक्षम्, पान्थो
-ग्रामम्); म् written together with the vowel after it (वृक्षमागत्य, मार्गमालोच्य); म् → ं before a
+correct order scores, its seams right. The joins: -अः before a voiced sound → ओ [वानरो वृक्षम्, पान्थो
+ग्रामम्]; म् written together with the vowel after it (वृक्षमागत्य, मार्गमालोच्य); म् → ं before a
 consonant; the visarga of छात्रः and गुरुः kept before प.
 
 C — the three derivations. Six marks each, **18 marks, pass 13.** A step scores when its string and its
@@ -1447,8 +1447,8 @@ D — the passage, in its pause form, and its translation:
    quoted.
 5. Pull him out (उत्थापयामि) — one mark for "pull you out", one for the Sanskrit quoted,
    अतस्त्वामहमुत्थापयामि, or for "out of the deep mud", where he has fallen.
-6. He seizes the traveller — the traveller is seized by that tiger, तेन व्याघ्रेण धृतः (one mark); and
-   the traveller thinks, अचिन्तयत् (one mark). "He comes up slowly" is accepted and not required:
+6. The traveller is seized by that tiger, or the tiger seizes him — तेन व्याघ्रेण धृतः [one mark]; and
+   the traveller thinks, अचिन्तयत् [one mark]. "The tiger comes up slowly" is accepted and not required:
    उपगम्य, named in the margin, is not scored.
 
 **12 marks, pass 8.** The answer may be in English or in the passage's words. गृहाण and उपगम्य are asked
@@ -1473,7 +1473,7 @@ two — the -त agreeing with the thing done 1, the doer in the instrumental 1;
 pause form one, matching its joined line. **14 marks, pass 10.** Only the ✓ forms of the kṛt card
 score: an absolutive, a -तुम् or a -त that the card does not print, or a ◐ cell — उपकृत्य, प्रदाय,
 उपगम्य, उपगत्य — scores 0 for its form, the rest of its sentence still scoring. आगत्य and आगम्य both
-score. A sentence joined across a daṇḍa, a comma or a "?" loses its seam mark only.
+score. Task E has no seam mark: a sentence joined across a daṇḍa, a comma or a "?" loses no mark, unless it is the sentence written in pause form, whose mark needs the two lines to match.
 
 **§17, the spiral (unscored)**
 
@@ -1498,8 +1498,8 @@ The steps are those of Chapter 3; nothing in Chapter 4 changes them. The card of
 
 1. सुप्तस्य is the -त of स्वप् — स्वपिति, a verb you own — in the genitive singular masculine, agreeing
    with सिंहस्य: "of a sleeping lion". A -त of a verb with no object agrees with the doer, lesson 1's
-   second frame. According to Pāṇini, the क् of क्त brings samprasāraṇa: व् → उ (6.1.15, by number or
-   gist), as in उक्त — the third job on lesson 1's k-marker card, whose -त forms there are उक्त and
+   second frame. According to Pāṇini, the क् of क्त brings samprasāraṇa: व् → उ [6.1.15, by number or
+   gist], as in उक्त — the third job on lesson 1's k-marker card, whose -त forms there are उक्त and
    सुप्त.
 2. मनोरथैः is a compound, मनस् + रथ, "wish", in the instrumental plural: two padas made one nominal base
    (1.2.46), the ending inside deleted (2.4.71). Its first member is an s-stem, whose cells are c05.l03's;
@@ -1518,7 +1518,7 @@ The steps are those of Chapter 3; nothing in Chapter 4 changes them. The card of
 > गम् and its kind (6.4.37), brings samprasāraṇa to वच् [6.1.15]: कृत, गत, उक्त. **Two frames:** मया
 > पुस्तकं पठितम्; रामो वनं गतः; and -तवत्, always with the doer. **Having done, to do:** क्त्वा for the
 > earlier of two actions with one doer (3.4.21); -य after a prefix, in a compound headed by an avyaya other than नञ्
-> (7.1.37), with तुक् after a short vowel (6.1.71): आगत्य, or आगम्य [6.4.38]; -तुम् after a root that
+> [7.1.37], with तुक् after a short vowel (6.1.71): आगत्य, or आगम्य [6.4.38]; -तुम् after a root that
 > names the purpose of another action (3.3.10); the doer in -तृ, declined as दाता. **Words from words:**
 > a taddhita after a word (4.1.76); vṛddhi of the first vowel before a ñ- or ṇ-marked one (7.2.117):
 > लौकिक, not एकता; a bha base loses its final इ or अ [6.4.148]: पाणिनीयम्. **Compounds:** two padas,
@@ -1569,26 +1569,31 @@ Tomorrow, before anything else: the +1-day item of §20. It runs as Station 0 of
 
 अध्यापकटिप्पणी
 
-**Format and timing (the sitting, 45 min):** 0–2 instructions and hand-out → 2–9 A → 9–17 B → 17–27 C
-(the toolbox card handed out at 17, collected at 27) → 27–38 D → 38–45 E. Sum 2 + 7 + 8 + 10 + 11 + 7 =
+**Format and timing (the sitting, 45 min):** 0–2 instructions and hand-out → 2–8 A → 8–15 B → 15–27 C
+(the toolbox card handed out at 15, collected at 27) → 27–38 D → 38–45 E. Sum 2 + 6 + 7 + 12 + 11 + 7 =
 45. Station 0 (§3: item 1 four minutes, item 2 five, the prompts one) runs before the sitting and
-outside it: book about 55 minutes of room time. The minutes of A and D are each one fewer than the
-plan's shape (A 8, D 12), to fit the two minutes of instructions inside the 45, as the Chapter 1–3 exams
-did; the plan's §7.6 records the change. The quiz, the check, the spiral, the remediation exercise and
+outside it: book about 55 minutes of room time. The minutes differ from the plan's shape (A 8, B 8,
+C 10, D 12): the two minutes of instructions sit inside the 45, as in the Chapter 1–3 exams, and task C
+has twelve, four for each derivation with the card open — the time lesson 4's exercise 3 gives one at
+home — so A has six for its thirty forms and B seven for its six joins and eight forms; the plan's §7.6
+records the change. The quiz, the check, the spiral, the remediation exercise and
 the real-world task are §21's 25 minutes "after". Never hand out the booklet before the sitting: tear
 the Station 0 slip from its front and hand out the slip alone, and collect the slips before the sitting
 opens.
 
 **The lot for task C (1).** Before the sitting the examiner draws task C (1) by lot — आ + गम् + क्त्वा →
-आगत्य, or गम् + क्त्वा → गत्वा — and the booklet prints the one drawn. C (2) and C (3) have no
+आगत्य, or गम् + क्त्वा → गत्वा — and the task C sheet prints the one drawn. C (2) and C (3) have no
 alternative: lesson 3's other derivation with the teacher, पाणिनीयम्, is Station 0's item 2 today, and
 lesson 4's first, राजपुरुषः, is the first compound of its item 1; a task uses no item of its own
 Station 0. If the lot has drawn गत्वा, say Station 0's prompt 2 with the first and the third job only —
 कृत्वा, उक्त्वा — so that the second, the nasal gone in गत्वा, is not said aloud minutes before task C
 asks it.
 
-**The booklet** prints every task as §18 sets it out and §23 lays it out; the toolbox card is a loose
-sheet. No kṛt card, no taddhita table, no compound steps: none of the tables of §15 (1)–(5).
+**The booklet** prints tasks A, B, D and E as §18 sets them out and §23 lays them out, and task C's
+three empty frames; task C's three items print on the loose sheet above the toolbox card. Tasks A and B
+stand on a leaf of their own, torn off and collected when the sheet is handed out, so that no line of
+task C is in the hands of a learner who can still write in task B: B1 (3) asks आगत्य, the form C (1)
+names when the lot draws it. No kṛt card, no taddhita table, no compound steps: none of the tables of §15 (1)–(5).
 
 **The exam guard.**
 
@@ -1596,7 +1601,7 @@ sheet. No kṛt card, no taddhita table, no compound steps: none of the tables o
   compounds — राजपुरुषः, जन्मदिनम्, कपोतराजः, महाराजः, सिंहमूषकौ, नीलकण्ठः — are asked nowhere else (quiz
   Q8 asks राजपुत्रः, not राजपुरुषः); S0-ff's पाणिनीयम् is not task C (2), which is लौकिकम्, nor C′ (2),
   which is मालीयम्, derived by the same rules from a base of its own.
-- No text read before the sitting works out an item of it: §16's two questions are about कृत्वा and
+- No text read before the sitting works out an item of it: §9's drill says no form that a task or a retake asks the learner to make — श्रेष्ठः in place of दृष्टः, कौतुकम् in place of लौकिकम्; §16's two questions are about कृत्वा and
   एकता, which no task asks; §13's model for task C is एकता, a derivation of neither C nor C′, and its
   models for task E use absolutives and a -तुम् — स्नात्वा, आकर्ण्य, वक्तुम् — that no item of B or B′
   asks; §12 names each fix and leaves its working to the lesson; N3b is printed nowhere before §18, and
@@ -1611,7 +1616,7 @@ sheet. No kṛt card, no taddhita table, no compound steps: none of the tables o
 
 | Task | Pass | Below the mark → remediation, then a retake of that task after one week | The item for §21 item 7 |
 |---|---|---|---|
-| A (30) | 22 | l01 §15 (1)–(2), the forms table and the kṛt card; then l01 §18 exercises 1 and 2 | l01 exercise 1, items 1–4, again, the card covered; then exercise 2 |
+| A (30) | 22 | l01 §15 (1)–(2), the forms table and the kṛt card; then l01 §18 exercises 1 and 2 | l01 exercise 1, items 1–4, again, the card covered, with each verb's present participle added |
 | B (20) | 15 | l02 §18 exercise 1 (B1), exercise 2 (B2), exercise 4 (B3); l02 §15 (2)–(4) | the exercise of your weakest part, again |
 | C (18) | 13 | C1: l02 §18 exercise 3; C2: l03 §18 exercise 3; C3: l04 §18 exercise 3 (2) | the derivation of your weakest item's address, in table form, the card open |
 | D (12) | 8 | l01 §13, the reading box, and §18 exercise 4; l02 §13, the reading box | l01 exercise 4 again, the reading read aloud first |
@@ -1638,7 +1643,7 @@ the form and the joined sentence:
 - (1) बालिका मालां गृह्णाति। बालिका नृत्यति। (bālikā mālāṃ gṛhṇāti. bālikā nṛtyati.)
 - (2) गुरुः श्लोकं शृणोति। गुरुर्हसति। (guruḥ ślokaṃ śṛṇoti. gurur hasati.)
 - (3) नृपो नगरमागच्छति। नृपः सभां प्रविशति। (nṛpo nagaram āgacchati. nṛpaḥ sabhāṃ praviśati.)
-- (4) मकरो जलं प्रविशति। मकरः स्वपिति। (makaro jalaṃ praviśati. makaraḥ svapiti.)
+- (4) मकरो वानरस्य कथां शृणोति। मकरः स्वपिति। (makaro vānarasya kathāṃ śṛṇoti. makaraḥ svapiti.)
 - (5) पिता पुत्राय धनं ददाति। पिता गच्छति। (pitā putrāya dhanaṃ dadāti. pitā gacchati.)
 - (6) वानरो मकरं पश्यति। वानरो वृक्षं गच्छति। (vānaro makaraṃ paśyati. vānaro vṛkṣaṃ gacchati.)
 
@@ -1647,30 +1652,32 @@ B′2 (4): the -तुम् form — (1) माता भोजनं ___ ग�
 "the givers", nominative plural · (2) त्वं ___ पश्यसि — "the doer", accusative singular · (3) "the
 goers", nominative plural · (4) अहं ___ पश्यामि — "the one who sees", accusative singular. Key: B′1 (1)
 बालिका मालां गृहीत्वा नृत्यति। (2) गुरुः श्लोकं श्रुत्वा हसति। (3) नृपो नगरमागत्य सभां प्रविशति। [आगम्य
-accepted] (4) मकरो जलं प्रविश्य स्वपिति। (5) पिता पुत्राय धनं दत्त्वा गच्छति। (6) वानरो मकरं दृष्ट्वा वृक्षं
+accepted] (4) मकरो वानरस्य कथां श्रुत्वा स्वपिति। (5) पिता पुत्राय धनं दत्त्वा गच्छति। (6) वानरो मकरं दृष्ट्वा वृक्षं
 गच्छति। B′2 (1) पक्तुम् · (2) जेतुम् · (3) हर्तुम् · (4) नेतुम् — before a consonant the joined पक्तुं, हर्तुं
 score the same, and so do the joined lines: माता भोजनं पक्तुं गृहं गच्छति। नृपो युद्धं जेतुमिच्छति। स तां
 मालां हर्तुं न शक्नोति। अहं मित्रं गृहं नेतुमिच्छामि। B′3 (1) दातारः · (2) कर्तारम् — त्वं कर्तारं पश्यसि। · (3) गन्तारः · (4) द्रष्टारम् — अहं द्रष्टारं
-पश्यामि। None in l02 exercise 1, 2 or 4. Scoring as B.
+पश्यामि। None is an item of l02 exercise 1, 2 or 4, and B′1 (4) shares neither a sentence nor an absolutive with them. Scoring as B.
 
 *C′ (18 marks; pass 13; the same card).* Derive, according to Pāṇini, in table form, each step with its
 sūtra, the number read off the card: (1) प्र + विश् + क्त्वा → प्रविश्य · (2) माला + छ → मालीयम् · (3) वने
 जायते इति → वनजः. None is printed worked in any lesson; none is in l02, l03 or l04 exercise 3. Key:
 
 (1) **Derive, according to Pāṇini, प्र + विश् + क्त्वा → प्रविश्य** — lesson 2's derivation (a), its second
-route, with प्र for आ and a root with no nasal:
+route, with प्र for आ and a root with no nasal, and one line more — the guṇa of विश्, which ल्यप् stops:
 
 | Step | String | Sūtra | What happens |
 |---|---|---|---|
 | 0 | प्र + विश् + क्त्वा | 3.4.21 समानकर्तृकयोः पूर्वकाले [Q] | the earlier of two actions with one doer: क्त्वा |
 | 1 | प्र + विश् + ल्यप् | 7.1.37 समासेऽनञ्पूर्वे क्त्वो ल्यप् [D] · 2.2.18 कुगतिप्रादयः [D] | प्र and विश् make a compound, its first member an avyaya other than नञ्: क्त्वा → ल्यप् |
 | 2 | प्र + विश् + य | 1.3.8 [B] · 1.3.3 [B] · 1.3.9 [B] | ल् and प् are markers |
-| 3 | प्र + विश् + य — no तुक् | 6.1.71 ह्रस्वस्य पिति कृति तुक् [D] | तुक् comes only after a short vowel; विश् ends in a consonant |
-| 4 | प्रविश्य + सुँ → प्रविश्य | 1.1.40 [D] · 2.4.82 [D] | an avyaya: the ending after it is deleted |
-| 5 | **प्रविश्य** | — | joined |
+| 3 | प्र + विश् + य — no guṇa | 7.3.86 [D] · 1.1.5 क्ङिति च [Q] · labelled: ल्यप् counts as the k-marked क्त्वा it replaces (1.1.56, c06.l03) | guṇa of the light इ of विश् would come before an ārdhadhātuka affix; ल्यप् counts as k-marked, as क्त्वा was, so it does not |
+| 4 | प्र + विश् + य — no तुक् | 6.1.71 ह्रस्वस्य पिति कृति तुक् [D] | तुक् comes only after a short vowel; विश् ends in a consonant |
+| 5 | प्रविश्य + सुँ → प्रविश्य | 1.1.40 [D] · 2.4.82 [D] | an avyaya: the ending after it is deleted |
+| 6 | **प्रविश्य** | — | joined |
 
-No nasal is lost and none is kept: विश् has none, so neither 6.4.37 nor 6.4.38 has work to do. Six marks:
-steps 0, 1, 2, 3, 4 and the last.
+No nasal is lost and none is kept: विश् has none, so neither 6.4.37 nor 6.4.38 has work to do. Step 3 is
+shown, not scored: lesson 2 taught that ल्यप् counts as a kṛt, not that it counts as k-marked, so no mark
+depends on it. Six marks: steps 0, 1, 2, 4 and 5, and the last.
 
 (2) **Derive, according to Pāṇini, माला + छ → मालीयम्** — lesson 3's derivation (a), with माला for
 पाणिनि:
@@ -1683,7 +1690,7 @@ steps 0, 1, 2, 3, 4 and the last.
 | 3 | माला + ईय | 7.1.2 [D] | the छ at an affix's beginning → ईय् |
 | 4 | माल् + ईय | 6.4.148 यस्येति च [D] · 1.4.18 [Q] | before a vowel-initial taddhita the base is bha; its final आ drops |
 | 5 | मालीय + सुँ → मालीयम् | 7.1.24 [D] · 6.1.107 [D] | the neuter nominative singular |
-| 6 | **मालीयम्** | — | joined: "fit or destined for a garland" [REF:monierwilliams1899 s.v. mālīya] |
+| 6 | **मालीयम्** | — | joined: "fit or destined for a garland" [REF:monierwilliams1899 s.v. 2. mālīya] |
 
 Six marks: step 0 for its string, the phrase in the genitive, and steps 1–5. The Kāśikā gives the
 word, masculine, among its examples under 4.2.114 and 1.1.73.
@@ -1755,14 +1762,16 @@ legend, no SYMBOL content, no HISTORY item. TRADITION is asked only "according t
 Q2, Q4, Q6, Q8); Q1, Q3, Q5, Q7 and Q9 are FACT, forms; Q10 is FACT, read from the text.
 
 **Teacher-Notes sūtras behind the keys** (learner text says "a rule in Teacher Notes" or "labelled",
-and prints no number):
+and prints no number — but for 1.1.56, which §19's key to task C (1) prints as lesson 2 printed it, a pointer to c06.l03):
 
 - **7.2.10 एकाच उपदेशेऽनुदात्तात्** — no इट् for गम् before क्त्वा: the labelled "no इट्" of the गत्वा table,
   task C (1)'s alternative, as lessons 1 and 2 note.
-- **1.3.7 चुटू** — the ड् of ड a marker at an affix's beginning: step 2 of जलजम् (C (3)) and of वनजः
-  (C′ (3)), as lesson 4 notes.
+- **1.3.7 चुटू** — the ड् of ड a marker at an affix's beginning: step 2 of जलजम् [C (3)] and of वनजः
+  [C′ (3)], as lesson 4 notes.
 - **1.1.56 स्थानिवदादेशोऽनल्विधौ** [preview: c06.l03] — ल्यप् counts as the kṛt क्त्वा: the labelled line
-  of आगत्य's step 4, as lesson 2 printed it.
+  of आगत्य's step 4, as lesson 2 printed it; and as the k-marked क्त्वा, so that 1.1.5 stops the guṇa of
+  विश् in C′ (1), step 3 — shown, not scored. The Padamañjarī, Haradatta's commentary on the Kāśikā (read
+  in ashtadhyayi.com's text), says so under 1.1.56: the kit-ness of क्त्वा passes to ल्यप्.
 
 **The passage of task D, N3b — the printing changes.** Hitopadeśa 1, kathā 1, the prose after 1.16
 (`hitop_u.htm`, line 365), to the traveller's thought; the next part of the story whose first two
@@ -1810,7 +1819,7 @@ as the daṇḍa; nothing else. Its 22 words, counted from the pause form:
 The gloss ratio: 4 glossed of 22, 1 in 5.5. **Unseen:** no lesson of Volumes 1–4 prints line 2050 (a
 search of `curriculum/` for its words finds none). **The same story as Chapter 3's D′:** a learner who
 sat Chapter 3's retake has read this kathā as far as the hare's first answer to the lion (lines 2044
-and 2046); line 2050 repeats none of their words, and the six questions are answered from line 2050
+and 2046); line 2050 repeats no sentence that retake printed — of its words only ततः, तम् and शशकः recur — and the six questions are answered from line 2050
 alone. The frame line is the course's English summary of line 2046, its second sentence, which Chapter
 3's D′ did not print, and of line 2048; it quotes none of their words.
 
@@ -1820,7 +1829,8 @@ Volume 3 did (v3.c02.l05). Nothing else is changed. Its pause form hyphenates th
 pause form as the same line.
 
 **The minutes.** The plan gave A 8, B 8, C 10, D 12, E 7, with no time for instructions; this exam
-takes 2 minutes for them inside the 45 and gives A 7, D 11. Station 0 is timed from what it asks — six
+takes 2 minutes for them inside the 45 and gives A 6, B 7, C 12, D 11: task C's three derivations,
+written with the card open, take four minutes each, as lesson 4's exercise 3 gives one at home. Station 0 is timed from what it asks — six
 compounds made and named, four minutes; seven lines of a derivation from memory, five; three prompts
 said aloud, one: ten minutes in all, before the sitting.
 
@@ -1865,13 +1875,14 @@ the chapter, 591 in all, 131 tools. Chapter 4 is closed.
 > Print booklet, A4, one colour. Page 0, a tear-off slip: Station 0 — front, the six phrases of item 1,
 > each with a line for the compound and a box for its kind; back, an empty four-column frame of seven
 > rows headed "Derive, according to Pāṇini, पाणिनि + छ → पाणिनीयम्". Page 1: cover "चतुर्थपरीक्षा · The
-> Chapter 4 Exam", the task table of §18, the pass rule. Page 2: A, ten verbs, three boxes each, "7 min".
-> Page 3: B1, six pairs with a joined line under each; B2, four sentences with their blanks; B3, four
-> boxes, "8 min". Page 4: C, three four-column frames of nine rows, each headed with its item — C (1) as
-> the lot has drawn it — "10 min — card open". Page 5: D, the frame line, the passage joined in a box
+> Chapter 4 Exam", the task table of §18, the pass rule. Page 2: A, ten verbs, three boxes each, "6 min".
+> Page 3, the back of page 2 (pages 2 and 3 are one perforated leaf, torn off and collected when the
+> loose sheet is handed out): B1, six pairs with a joined line under each; B2, four sentences with their blanks; B3, four
+> boxes, "7 min". Page 4: C, three four-column frames of nine rows, headed (1), (2) and (3) only — "12 min — card open". Page 5: D, the frame line, the passage joined in a box
 > with its IAST beneath, the glosses and the two named forms in the right margin, six answer lines,
 > "11 min". Page 6: E, six double lines (joined · pause form for one), "7 min". Loose sheet, handed out
-> at minute 17 and collected at 27: the toolbox card of §15 (6), 131 rows. No keys and none of the
+> at minute 15 and collected at 27: task C's three items, C (1) as the lot has drawn it, above the toolbox card of §15 (6),
+> 131 rows. No keys and none of the
 > tables of §15 (1)–(5).
 
 `v4c04l05-quiz.md` mirrors §19's ten questions; its key lives only in `v4c04l05-quiz-key.md`.
@@ -1924,7 +1935,8 @@ Timed narration; Sanskrit terms carry IPA cues in [brackets], and the narrator f
 
 - **Asset manifest (all planned, none existing yet):** `assets/images/volume-4/v4c04l05-chapter-on-one-page.svg`
   (§15; §23 asset 1); `assets/worksheets/volume-4/v4c04l05-exam-booklet.pdf` (§23 asset 2: the Station 0
-  slip, the cover, the task pages and the loose toolbox card); `assets/quizzes/volume-4/`
+  slip, the cover, the task pages with the leaf of tasks A and B, and the loose sheet of task C's
+  items and the toolbox card); `assets/quizzes/volume-4/`
   `v4c04l05-quiz.md` and `v4c04l05-quiz-key.md` (§19). §9 points to the planned tracks of lessons 1–4;
   this lesson plans no audio of its own. §16 records into the Chapter 4 dialogue pack.
 - **Station 0 chain:** §3 runs S0-fg (booked by v4.c04.l04 §20, +1 day, in the wording amended at

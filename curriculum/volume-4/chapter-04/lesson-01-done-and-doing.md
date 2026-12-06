@@ -12,7 +12,7 @@ lesson: 1
 lesson_type: grammar
 cefr: B1
 duration_minutes: 45
-self_study_minutes: 50
+self_study_minutes: 57
 prerequisites: [v4.c03.l06]
 review_of: [v4.c03.l06, v4.c03.l05, v4.c03.l03, v3.c02.l05, v1.c02.l03, v1.c03.l01]
 objectives:
@@ -173,7 +173,7 @@ The reading of §13 comes from a book of fables.
 > **[HISTORY · इतिहासः]** The Hitopadeśa, the book of fables the reading comes from, is dated c.
 > 9th–12th century CE on the scholarly estimate. [REF:hitopadesha]
 
-In its first book a king of pigeons, Citragrīva, sees his flock drawn to grain scattered in a lonely
+In its first book a king of doves, Citragrīva, sees his flock drawn to grain scattered in a lonely
 forest and tells them a story. Its first sentence is today's reading; lesson 2 reads the next, and the
 Chapter 4 exam a later part of the story.
 
@@ -301,7 +301,7 @@ here, is read in §13. The question is the Hook's: why गत, with no म्? T
 that is not a verb ending is a kṛt (3.1.93). Two kṛt affixes make the participles of this lesson: the
 niṣṭhā क्त/क्तवतु for the past (3.2.102), and शतृ/शानच् in place of laṭ for "while doing" (3.2.124).
 The क् of क्त decides the root's shape: no guṇa (1.1.5), the nasal of गम् gone (6.4.37), व् of वच् → उ
-(6.1.15).
+[6.1.15].
 
 Each new tool is printed once, here, with its tier, its bracket line and its English line. **D** is
 the authority for one derivation step, never recalled by number; **K**, in §15, is on a card, looked
@@ -685,7 +685,7 @@ vowel between, then न. Sentence 6 is the plan's, its order kept: the doer last
 *the text — Hitopadeśa 1, kathā 1, the prose after 1.5; text of the GRETIL e-text [REF:hitopadesha
 1, kathā 1]*
 
-The frame: the pigeons ask their king, कथमेतत् (katham etat) "How was that?", and he tells this story.
+The frame: the doves ask their king, कथमेतत् (katham etat) "How was that?", and he tells this story.
 The sentence is printed as the e-text has it, joined; its IAST keeps the e-text's hyphens and
 punctuation; beneath it the pause form, which is the course's; then the gloss. Glossed words are
 marked ° and explained under the sentence. Audio: 🔊 `planned:assets/audio/volume-4/v4c04l01-n3a-read.mp3`.
@@ -753,7 +753,7 @@ twice, at the end of the track).
 | सरः | saraḥ | /sɐɾɐh/ | lake | सरोवर, तालाब | ledger-new — n., s-stem, stem सरस्; ✓ in the nominative and accusative singular, सरः, and as a first member, सरस्-: सरस्तीरे "on the lake's shore"; its other cells ◐ until c05.l03 (rule 14) — MW s.v. saras "n. … a lake"; Apte "n. … 1 A lake, pond, pool" |
 | सुवर्णम् | suvarṇam | /suʋɐɾɳɐm/ | gold | सोना | ledger-new — n., a-stem; with कङ्कणम् in the reading's सुवर्णकङ्कणम् "gold bracelet" — MW "(am), n. gold"; Apte s.v. suvarṇa, "-rṇaṃ 1 Gold" |
 | कङ्कणम् | kaṅkaṇam | /kɐŋkɐɳɐm/ | bracelet | कंगन | ledger-new — n. [Apte m. n.], a-stem — MW "n. … a bracelet … Hit."; Apte "kaṃkaṇaḥ -ṇaṃ 1 A bracelet; … idaṃ suvarṇakaṃkaṇaṃ gṛhyatāṃ H. 1." — Apte cites today's sentence |
-| भाग्यम् | bhāgyam | /bʱɑːgjɐm/ | fortune, luck | भाग्य, किस्मत | ledger-new — n., a-stem; model sentence 6, and lesson 2's reading — MW "fate, destiny …, fortune, (esp.) good fortune, luck … (˚gyena ind. luckily, fortunately, Hit.)"; Apte "-gyaṃ 1 Fate, destiny, luck, fortune" |
+| भाग्यम् | bhāgyam | /bʱɑːgjɐm/ | fortune, luck | भाग्य, किस्मत | ledger-new — n., a-stem; model sentence 6, and lesson 2's reading — MW s.v. 3. bhāgya "fate, destiny …, fortune, (esp.) good fortune, luck … (˚gyena ind. luckily, fortunately, Hit.)"; Apte "-gyaṃ 1 Fate, destiny, luck, fortune" |
 | मूर्खः | mūrkhaḥ | /muːɾkʰɐh/ | fool; foolish | मूर्ख | ledger-new — adj. and m., a-stem: मूर्खः -र्खा -र्खम्; chosen by rule 22, from the DCS lemma list of the Hitopadeśa — MW "stupid, foolish", m. "a fool, blockhead"; Apte "a. Stupid, dull-headed, foolish, silly. -rkhaḥ 1 A fool, blockhead" |
 
 Three notes. **वृद्धः** is a participle that has become a word: the -त of वर्धते "grows", it means
@@ -914,20 +914,20 @@ row, 3.4.72, is on the card below [K] and is never asked.
 
 Each rule makes a shape you take from the tables; the shape is yours, the rule is read here.
 
-- **K — 3.4.72 गत्यर्थाकर्मकश्लिषशीङ्स्थाऽऽसवसजनरुहजीर्यतिभ्यश्च** — "The क्त of a root of motion, of a
+- **K — 3.4.72 गत्यर्थाकर्मकश्लिषशीङ्स्थाऽऽसवसजनरुहजीर्यतिभ्यश्च** (gatyarthākarmakaśliṣaśīṅsthā''savasajanaruhajīryatibhyaś ca) — "The क्त of a root of motion, of a
   root with no object, and of श्लिष्, शी, स्था and the other roots it names, is for the doer as well" — by its च, the Kāśikā says, the -त keeps the uses it had before. The
   Kāśikā's own example: *gato devadatto grāmam* "Devadatta has gone to the village". [REF:ashtadhyayi
   3.4.72]; [REF:kashika 3.4.72]
-- **K — 7.2.82 आने मुक्** — "Before -आन, an aṅga ending in अ takes the augment म्": लभ + आन → लभमान.
+- **K — 7.2.82 आने मुक्** (āne muk) — "Before -आन, an aṅga ending in अ takes the augment म्": लभ + आन → लभमान.
   [REF:ashtadhyayi 7.2.82]; [REF:kashika 7.2.82]
-- **K — 8.2.40 झषस्तथोर्धोऽधः** — "After a voiced aspirate, त and थ become ध — not after धा." The
+- **K — 8.2.40 झषस्तथोर्धोऽधः** (jhaṣas tathor dho 'dhaḥ) — "After a voiced aspirate, त and थ become ध — not after धा." The
   voiced aspirates are झष्, read from the fourteen sūtras: from the झ of झभञ् to the ष् of घढधष् — झ भ घ
   ढ ध. लभ् + त → लभ् + ध. [REF:ashtadhyayi 8.2.40]; [REF:kashika 8.2.40]
-- **K — 8.4.53 झलां जश् झशि** — "A jhal becomes a jaś before a jhaś": the भ् of लभ्, before ध, becomes
+- **K — 8.4.53 झलां जश् झशि** (jhalāṃ jaś jhaśi) — "A jhal becomes a jaś before a jhaś": the भ् of लभ्, before ध, becomes
   ब् — लब्ध. [REF:ashtadhyayi 8.4.53]; [REF:kashika 8.4.53] Beside it, the owned **8.2.39 झलां जशोऽन्ते**
   [owned, v3.c04.l03]: "a jhal becomes a jaś at the end of a pada" — the rule of षडाम्राणि, not of
   लब्ध.
-- **K — 3.3.14 लृटः सद् वा** — "In place of lṛṭ, optionally, the affixes called सत् — शतृ and शानच्":
+- **K — 3.3.14 लृटः सद् वा** (lṛṭaḥ sad vā) — "In place of lṛṭ, optionally, the affixes called सत् — शतृ and शानच्":
   करिष्यन्, करिष्यमाणः. [REF:ashtadhyayi 3.3.14]; [REF:kashika 3.3.14]
 
 ### The tools, by tier
@@ -1110,9 +1110,9 @@ Whether the monkey goes, and how, is lesson 2's episode.
 ## 18. Exercises
 
 अभ्यासाः — four exercises, one for each objective; 1, 2 and 3 are production tasks (forms and sentences
-written, derivations in table form), 4 is reading. Exercise 1 items 1–4 and exercise 4 items 1–3 are
-done in class and marked there against the key; exercise 1 items 5–8, exercises 2 and 3, and exercise 4
-items 4–6 are homework (§21, §22). All keys sit in §19's collapsed key — nothing is answered on this
+written, derivations in table form), 4 is reading. Exercise 1 items 1–4 are done in
+class and marked there against the key; exercise 1 items 5–8 and exercises 2, 3 and 4 are homework
+(§21, §22). All keys sit in §19's collapsed key — nothing is answered on this
 page.
 
 **अभ्यासः 1 · the -त and the -तवत् form (objective 1; items 1–4 in class, 4 minutes in pairs; items
@@ -1165,8 +1165,8 @@ String · Sūtra; the gloss is optional; the toolbox card (§15) is open, and a 
 job the क् of क्त does — no guṇa · the nasal drops · samprasāraṇa — about two minutes for the four:
 (3) श्रु → श्रुत; (4) मन् → मत; (5) स्वप् → सुप्त; (6) हन् → हत.
 
-**अभ्यासः 4 · the Hitopadeśa sentence (objective 4; items 1–3 in class, after the reading box is read
-aloud; items 4–6 homework, 4 minutes).** On the sentence of §13's reading box, with its frame line and
+**अभ्यासः 4 · the Hitopadeśa sentence (objective 4; homework, 7 minutes, the key check included;
+the reading box is read aloud in class first).** On the sentence of §13's reading box, with its frame line and
 its four glosses, answer in English, quoting the Sanskrit where you can: (1) Who is speaking, and to
 whom? (2) Where was the speaker when he saw the tiger? (3) Find the present participle; who was doing
 it? (4) What is said of the tiger before he speaks? (5) Find the -त form that is glossed, and say whom
@@ -1225,7 +1225,7 @@ peeking mid-quiz.
    stays — शतृ comes after it, in the place of laṭ; (c): the class sign stands between root and
    participle, शप् in गच्छ + अत् — derivation (c), step 3.)
 9. (c) — FACT, from the text: अहम् … चरन् अपश्यम् "I, wandering, saw" — the participle agrees with अहम्,
-   the speaker, the king of the pigeons (§13, the reading). ((a): the tiger is what he saw, एको वृद्धो
+   the speaker, the king of the doves (§13, the reading). ((a): the tiger is what he saw, एको वृद्धो
    व्याघ्रः; (b): the travellers are those the tiger calls, भो भो पान्थाः.)
 10. (b) — TRADITION: 6.1.15 (§8 Step 3; exercise 3 (1)). ((a) is 1.1.5, the क्'s job in कृतः; (c) is
     6.4.37, its job in गतः — वच् has no nasal.)
@@ -1301,10 +1301,12 @@ guṇa (1.1.5, against c03.l02's 7.3.86) is right too, and scores.
 Score (1) /7 and (2) /4: one point per step line, the string and the sūtra together — a labelled step
 scores with its label, a marked line with its lesson; the joined last line and the gloss are not
 scored. Accept the marker step merged with step 0, and in (1) steps 3 and 4 in one line: a merged line
-scores for each step it holds. (3)–(6): one point each, /4. A slip sends you to §13, derivations (a)
+scores for each step it holds. In (1), 8.2.30 stands last, as a rule of 8.2 does; that order rests on a
+rule the course reads in c06.l03, so a table that sets it before the ending line scores the same — the
+word is the same. (3)–(6): one point each, /4. A slip sends you to §13, derivations (a)
 and (b), and §8 Steps 2–3.
 
-4: (1) The king of the pigeons — सः (saḥ) in the text — speaking to the pigeons, who had asked कथमेतत्.
+4: (1) The king of the doves — सः (saḥ) in the text — speaking to the doves, who had asked कथमेतत्.
 (2) In the southern forest, wandering: दक्षिणारण्ये चरन्. (3) चरन् — the speaker himself, अहम्. (4) He is
 old, bathed, with kuśa-grass in his hand, on the shore of a lake: वृद्धः, स्नातः, कुशहस्तः, सरस्तीरे.
 (5) स्नातः — the tiger. (6) A gold bracelet, सुवर्णकङ्कणम्, to the travellers, पान्थाः. One point each:
@@ -1338,14 +1340,14 @@ Spaced review (distributed practice helps retention [REF:cepeda2006]):
 
 ## 21. Homework
 
-गृहकार्यम् — 50 minutes in all.
+गृहकार्यम् — 57 minutes in all.
 
 1. **(5 min)** §18 exercise 1, items 5–8: the four sentences turned into the other frame, joined, the
    pause form beneath; then check them against the key in §19.
 2. **(7 min)** §18 exercise 2: the six pairs joined with a present participle; then the key.
 3. **(12 min)** §18 exercise 3: items 1–2, उक्तम् and पठितम् derived in table form, five minutes each,
    the toolbox card open; items 3–6, the क्'s jobs, two minutes for the four; then the key.
-4. **(4 min)** §18 exercise 4, items 4–6, on the reading of §13; then the key.
+4. **(7 min)** §18 exercise 4, items 1–6, on the reading of §13, read aloud in class; then the key.
 5. **(6 min)** The §19 quiz, closed-book; then its key. Every wrong answer sends you to the § named
    beside it.
 6. **(5 min)** §16 aloud, both roles, joined, no pause at any seam.
@@ -1353,6 +1355,8 @@ Spaced review (distributed practice helps retention [REF:cepeda2006]):
 8. **(3 min)** The §9 drills aloud: drill 2 twice, then drill 3.
 9. **(3 min, real world)** The vocabulary card: on a card for your wall, write the eight headwords,
    each with one sentence from §13 — the model sentences or the reading — in which it stands.
+10. **(4 min)** §13, derivation (c), read line by line — shown, not asked — and §8 Step 6 with §15
+   (4), the participle inventory card.
 
 ## 22. Teacher Notes
 
@@ -1363,14 +1367,15 @@ places where the म् of गम् is, has become छ, and is not. Ask: "Where
 until derivation (b), step 3, is on the board.
 
 **Timing plan (45 min):** 0–10 Station 0 (item 1 four, item 2 five, prompts one) → 10–12 §1, §2 →
-12–19 Steps 1–2 (derivations (a) and (b) with the class; the k-marker card) → 19–22 Step 3 (6.1.15,
-8.2.30 on the board; IR-017's two numbers) → 22–27 Step 4 (the frames; §13 1–3 joined, then pause;
-§12 row 1) → 27–32 Step 5 (§13 4–6; the 3rd-plural shortcut; derivation (c) shown) → 32–36 Ex 1
-items 1–4, in pairs → 36–41 the reading box read aloud; Ex 4 items 1–3 → 41–43 Step 6, the inventory
-card → 43–45 §20 read aloud, homework set. Sum 10 + 2 + 7 + 3 + 5 + 5 + 4 + 5 + 2 + 2 = 45. Placed in
-homework: Ex 1 (5)–(8), Ex 2, Ex 3, Ex 4 (4)–(6), §19, §16, §17, the §9 drill. Exercise 1 items 1–4
-take three minutes to write and one to mark; the reading slot is about two minutes for the sentence
-read aloud and its glosses checked, three for items 1–3. §16 is not read in class.
+12–24 Steps 1–2: 3.1.93, 3.2.102, 1.1.26 and 6.4.37 with their bracket lines (4); derivations (a) and
+(b) with the class, side by side, 3.4.114, 7.2.35 and 1.1.5 re-read in them (6); the k-marker card (2)
+→ 24–27 Step 3 (6.1.15, 8.2.30 on the board; IR-017's two numbers) → 27–32 Step 4 (the frames; §13 1–3
+joined, then pause; §12 row 1) → 32–37 Step 5 (3.2.124 with its bracket line and the Kāśikā's two
+examples; the ending names; §13 4–6; the 3rd-plural shortcut) → 37–41 Ex 1 items 1–4, in pairs →
+41–43 the reading box read aloud, its glosses checked → 43–45 §20 read aloud, homework set. Sum 10 + 2
++ 12 + 3 + 5 + 5 + 4 + 2 + 2 = 45. Placed in homework: Ex 1 (5)–(8), Ex 2, Ex 3, Ex 4, derivation (c)
+and Step 6 with the inventory card, §19, §16, §17, the §9 drill. Exercise 1 items 1–4 take three
+minutes to write and one to mark. §16 is not read in class.
 
 **Station 0, in class.** Item 1 is four minutes for eighteen cells and six names, three to write and
 one to mark: watch for the liṭ plural given as \*बभूवन् — it is बभूवुः — and the vidhiliṅ plural given as
@@ -1490,7 +1495,7 @@ since v4.c02.l03, where वाक्षु was the display form), not वाक�
 **The kṛt card's sources, by column** (columns 1–4). **-त:** Apte's root entries, "p. p." (कृत, दत्त,
 उक्त, श्रुत, स्थित, गृहीत, मत, गत, दृष्ट, ज्ञात, नीत, लब्ध, विष्ट → प्रविष्ट, जित, चरित, पतित, कथित,
 खादित, लिखित, हसित, त्यक्त, रुचित, वृद्ध, पठित); Whitney §954b–d (*uktá, suptá; sthitá; gatá*), §955f
-(*dattá*), §956 (*paṭhita*); the Kāśikā under 6.1.15 (*vada - uditaḥ*, line 51525); the -त of भू, पा,
+(*dattá*), §956a (*paṭh* among the roots that take -ita); the Kāśikā under 6.1.15 (*vada - uditaḥ*, line 51525); the -त of भू, पा,
 प्रच्छ्, हृ, इष्, जन्: Apte's root entries (*bhūta; pīta; pṛṣṭa; hṛta; iṣṭa; jāta*). **-तवत्:** Whitney
 §959 ("From the past passive participle, of whatever formation, is made, by adding the possessive suffix
 वन्त् vant, a secondary derivative"): one for every -त of the card; §960 for the intransitive ones (the
@@ -1620,8 +1625,10 @@ the cue, not the English spelling.
 - **Glossary:** rows the chapter adds when it ships — **कृत्** · kṛt · "an affix after a root that is
   not a verb ending (3.1.93): the participles, the absolutive, the infinitive, the agent noun" ·
   v4.c04.l01 — **निष्ठा** · niṣṭhā · "क्त and क्तवतु, the past participles (1.1.26, 3.2.102)" ·
-  v4.c04.l01 — **शतृ · शानच्** · śatṛ · śānac · "the present participles, in place of laṭ (3.2.124):
-  -अत्, -मान/-आन" · v4.c04.l01; and **कित्**, "taught in v4.c04.l01", now true. Hindi forms as used in
+  v4.c04.l01 — **शतृ · शानच्** · śatṛ · śānac · "the present participles, in place of laṭ when the
+  participle agrees with a word not in the nominative (3.2.124), and with a nominative by a further
+  rule: -अत्, -मान/-आन" · v4.c04.l01; and **कित्**, "taught in v4.c04.l01", now true. Hindi forms as
+  used in
   §7: कृत्, कृदन्त, निष्ठा, इत्, गुण, सम्प्रसारण, अनुनासिक, कर्ता, कर्म, तृतीया, प्रथमा, सप्तमी, लट्,
   परस्मैपद, आत्मनेपद, शतृ, शानच्, विकरण, कर्मवाच्य.
 - **Export notes:** 8 ledger-new — व्याघ्रः, वृद्धः, पान्थः, सरः, सुवर्णम्, कङ्कणम्, भाग्यम्, मूर्खः — **565

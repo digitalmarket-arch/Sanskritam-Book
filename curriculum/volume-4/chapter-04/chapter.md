@@ -48,7 +48,7 @@ data file gives it; every commentary line is "text of the GRETIL e-text".
 - Join actions of one doer with -त्वा or -य, and form -तुम् and the agent in -तृ, saying what the
   k-marker of क्त and क्त्वा does that तुमुन् and तृच् lack
 - Make the -ता/-त्व, -मत्/-वत् and -इन् words of owned bases, use -तर, -तम and यावत् … तावत्, read the rest
-  of the card, and say when a taddhita brings vṛddhi
+  of the card, and say, according to Pāṇini, when a taddhita brings vṛddhi
 - Build a genitive tatpuruṣa from its vigraha, the upapada in -ज and the compounds in -राज and -सख, and file
   Volume 3's four kinds as Pāṇini files them
 - Derive, according to Pāṇini, in table form, the chapter's participles, absolutives, taddhitas and
@@ -68,7 +68,7 @@ By the end of this chapter the learner can:
 - [ ] Form -तुम् with a verb of motion, with इच्छति and with शक्नोति, and the agent in -तृ in the cells of
       दाता
 - [ ] Make the -ता or -त्व word, the -मत्/-वत् word and the -इन् word of an owned base, use -तर, -तम and
-      यावत् … तावत् in a sentence, and say why एकता has no vṛddhi and लौकिक has
+      यावत् … तावत् in a sentence, and say, according to Pāṇini, why एकता has no vṛddhi and लौकिक has
 - [ ] Build the compound of a genitive vigraha, the -ज compound of a locative, and a compound in -राज or -सख,
       and give the vigraha of compounds of the four kinds
 - [ ] Derive, according to Pāṇini, in table form, कृतम्, गतः, उक्तम्, पठितम्, आगत्य, गत्वा, गन्तुम्,
@@ -115,13 +115,14 @@ All `planned:`; each lesson's §23–§26 carry the prompts.
 
 Lesson 5 is the Chapter 4 exam: one closed-book sitting of 45 minutes, 2 of them for instructions;
 Station 0 (about 10 minutes: six compounds made and named, and पाणिनीयम् derived) runs before it and
-outside it, so the room time is about 55 minutes. A separate sheet prints the toolbox card (131 sūtras
+outside it, so the room time is about 55 minutes. A separate sheet prints task C's three items and the toolbox card (131 sūtras
 in number order, each with its text and the English line its lesson printed, no bracket line); it is
-handed out when task C begins and collected when it ends. **A** — participles: the -त, the -तवत् and the
-present participle of ten owned verbs (7 min; 30 marks, pass 22). **B** — six pairs of sentences
-joined with an absolutive, four -तुम् forms and four agent nouns (in -तृ; 8 min; 20, pass 15). **C** —
+handed out when task C begins, when the leaf of tasks A and B is collected, and taken back when task C
+ends. **A** — participles: the -त, the -तवत् and the
+present participle of ten owned verbs (6 min; 30 marks, pass 22). **B** — six pairs of sentences
+joined with an absolutive, four -तुम् forms and four agent nouns (in -तृ; 7 min; 20, pass 15). **C** —
 three derivations, one each from lessons 2–4 (आगत्य, or गत्वा in its place; लौकिकम्; जलजम्), with the card
-open (10 min; 18, pass 13). **D** — an unseen Hitopadeśa passage, the next part of the old tiger's story
+open (12 min; 18, pass 13). **D** — an unseen Hitopadeśa passage, the next part of the old tiger's story
 (Book 1, kathā 1, the prose after 1.16), printed joined with nine glosses, and six questions on who did
 what, and what first (11 min; 12, pass 8). **E** — a day in six sentences, with two absolutive chains,
 an infinitive of purpose and two -त forms with the doer in the instrumental (7 min; 14, pass 10). Pass:

@@ -12,7 +12,7 @@ lesson: 4
 lesson_type: grammar
 cefr: B1
 duration_minutes: 45
-self_study_minutes: 46
+self_study_minutes: 56
 prerequisites: [v4.c04.l03]
 review_of: [v4.c04.l03, v4.c04.l02, v4.c02.l01, v3.c05.l04, v1.c03.l02]
 objectives:
@@ -259,7 +259,7 @@ the gloss.
 > बन जाते हैं।
 
 > जले जायत इति जलजम्। (jale jāyata iti jalajam.)
-> जले जायते इति जलजम्। (jale jāyate iti jalajam.)
+> जले जायते इति जल-जम्। (jale jāyate iti jala-jam.)
 > "It is born in water: so, jalaja, a lotus." — जो जल में जन्म लेता है, वह जलज है — कमल।
 
 These are model sentences 1 and 2; model sentences 3–6 are in §13. The first says today's point in
@@ -633,8 +633,8 @@ In 1 the क् of प्राक् and the क of कडारात् are t
 once. In 4 the anusvāra before ज is the palatal nasal [ɲ]. In 6 the स्स is held long, and the ष्ट is
 retroflex throughout: the tongue tip curls back for ष and stays for ट.
 
-**The verse of §4** is read aloud in class at Step 6, with the audio: every word in its pause form,
-as the e-text prints it, a short breath at each word.
+**The verse of §4** is read aloud at home with §8 Step 6 (§21), with the audio: every word in its
+pause form, as the e-text prints it, a short breath at each word.
 
 ## 10. IPA
 
@@ -796,7 +796,7 @@ Model sentences 1 and 2 are in §6. Each printed joined, its pause form beneath,
 > "My birthday is tomorrow." — मेरा जन्मदिन कल है।
 
 > स्वस्य भावः स्वभावः। (svasya bhāvaḥ svabhāvaḥ.)
-> स्वस्य भावः स्वभावः। (svasya bhāvaḥ svabhāvaḥ.)
+> स्वस्य भावः स्व-भावः। (svasya bhāvaḥ sva-bhāvaḥ.)
 > "One's own being: nature." — अपना भाव ही स्वभाव है।
 
 Words owned: कपोतः [कपोतानाम्], राजा, प्रभातम् [प्रभाते], नृपः [नृपाय], कथयति, मम, दिनम्, श्वः, स्वः
@@ -808,7 +808,8 @@ its own: स्वभावः, "nature", counts once in §14 (rule 10).
 
 The joins: कपोतानाम् राजा → कपोतानां राजा, वार्ताम् कथयति → वार्तां कथयति, जन्मदिनम् श्वः → जन्मदिनं श्वः —
 म् → ं before a consonant. प्रभाते मन्त्री, मन्त्री नृपाय and स्वस्य भावः change nothing, so sentence 6's two
-lines are the same. A daṇḍa ends each.
+lines differ only inside स्वभावः, a compound, its members hyphenated in the pause form. A daṇḍa ends
+each.
 
 ## 14. Vocabulary
 
@@ -1050,7 +1051,7 @@ its pause form beneath, then the gloss. Audio: 🔊
   "Where is my son?" — मेरा पुत्र कहाँ है?
 
 — मन्त्री: स विद्यालये पठति। तस्य स्वभावो मधुरः। (sa vidyālaye paṭhati. tasya svabhāvo madhuraḥ.)
-  सः विद्यालये पठति। तस्य स्वभावः मधुरः। (saḥ vidyālaye paṭhati. tasya svabhāvaḥ madhuraḥ.)
+  सः विद्यालये पठति। तस्य स्व-भावः मधुरः। (saḥ vidyālaye paṭhati. tasya sva-bhāvaḥ madhuraḥ.)
   "He studies at school. His nature is sweet." — वह विद्यालय में पढ़ता है। उसका स्वभाव मधुर है।
 
 — नृपः: अहं तस्य जन्मदिने तस्मै पुस्तकं दास्यामि। (ahaṃ tasya janmadine tasmai pustakaṃ dāsyāmi.)
@@ -1135,8 +1136,7 @@ monkey ask? The keys are in §19.
 
 अभ्यासाः — four exercises; 1, 2 and 3 are production, written (compounds made from their vigraha,
 -ज compounds with their vigraha, derivations in table form), 4 resolves and names. Exercise 1 items
-1–4 and exercise 2 items 1–2 are done in class and marked there against the key; the rest is homework
-(§21, §22). Every Sanskrit vigraha is printed in pause form, as v3.c05.l04 printed every vigraha.
+1–4 are done in class and marked there against the key; the rest is homework (§21, §22). Every Sanskrit vigraha is printed in pause form, as v3.c05.l04 printed every vigraha.
 All keys sit in §19's collapsed key — nothing is answered on this page.
 
 **अभ्यासः 1 · vigraha → compound (objective 1; production, written; items 1–4 in class, 4 minutes —
@@ -1155,8 +1155,8 @@ the nominative singular:
 | 8 | जलस्य तीरम् | jalasya tīram |
 | 9 | राज्ञः सखा | rājñaḥ sakhā |
 
-**अभ्यासः 2 · born in X (objective 2; production, written; items 1–2 in class, 2 minutes — one to
-write, one to mark; items 3–6 homework; §15 closed).** Make the compound "born in X", in -ज, in the
+**अभ्यासः 2 · born in X (objective 2; production, written; homework, 6 minutes, the key check
+included; §15 closed).** Make the compound "born in X", in -ज, in the
 nominative singular, and give its vigraha with जायते:
 
 (1) समुद्रे (samudre) · (2) देशे (deśe) · (3) गृहे (gṛhe) · (4) नद्याम् (nadyām) · (5) अग्नौ (agnau) ·
@@ -1337,14 +1337,16 @@ Spaced review (distributed practice helps retention [REF:cepeda2006]):
 
 ## 21. Homework
 
-गृहकार्यम् — 46 minutes in all.
+गृहकार्यम् — 56 minutes in all.
 
-1. **(4 min)** §18 exercise 1, items 5–9: each compound as one word; then check against the key in
+1. **(5 min)** §18 exercise 1, items 5–9: each compound as one word; then check against the key in
    §19.
-2. **(4 min)** §18 exercise 2, items 3–6, §15 closed: each compound with its vigraha; then the key.
+2. **(6 min)** §18 exercise 2, items 1–6, §15 closed: each compound with its vigraha; then the key.
 3. **(15 min)** §18 exercise 3: items 1–3 in table form, four minutes each, the toolbox card open;
    items 4–6, one minute each; then check each against the key.
-4. **(6 min)** §18 exercise 4: the eight vigrahas and kinds; then the key.
+4. **(10 min)** §8 Step 6 and §15 (3), the accent card, with the verse of §4 read aloud with its
+   audio, every word in its pause form (four minutes); then §18 exercise 4: the eight vigrahas and
+   kinds; then the key.
 5. **(6 min)** The §19 quiz, closed-book; then its key. Every wrong answer sends you to the § named
    beside it.
 6. **(4 min)** §16 aloud, both roles, joined, no pause at any seam — and none inside राजपुरुषाः,
@@ -1352,6 +1354,7 @@ Spaced review (distributed practice helps retention [REF:cepeda2006]):
 7. **(4 min)** §17 aloud, the serial's episode 4; then its two questions, checked against the key.
 8. **(3 min, real world)** The vocabulary card: on a card for your wall, the five headwords, each with
    one sentence from §13 or §16, joined.
+9. **(3 min)** §6 and §13's model sentences 3–6 aloud, each joined, then in its pause form.
 
 ## 22. Teacher Notes
 
@@ -1363,18 +1366,17 @@ end like रामः, not like राजा?" Circle the न् in the vigraha 
 2.4.71, 8.2.7 and 5.4.91 are on the board.
 
 **Timing plan (45 min):** 0–9 Station 0, two items and the prompts (item 1 three, item 2 five,
-prompts one) · 9–11 the Hook and §2 (2) · 11–18 Steps 1–2: 2.1.3, 2.1.4, 1.2.46 and 2.4.71 with their
-bracket lines, the card line 2.1.22; derivation (a), राजपुरुषः, with the class, राज्ञः derived on the
-board; the first callout of §4 and Whitney's §1249 sentence of §5 read in it; §9 Drill 1, item 1 (7) ·
-18–23 Step 3: 3.2.97, 6.4.143, 1.1.64 and 2.2.19; derivation (b), जलजम्; Drill 2 (5) · 23–27 Step 4:
-5.4.91 and derivation (c), कपोतराजः; 6.3.46 and महाराजः named (4) · 27–30 Step 5: 2.2.18 and the kinds
-card, §15 (2) (3) · 30–34 Step 6: the card lines, the accent card, §15 (3); the verse of §4 read
-aloud with its audio (4) · 34–37 §6 and §13: model sentences 1–6, each joined, then in its pause form
-(3) · 37–41 exercise 1 items 1–4, two to write and two to mark (4) · 41–43 exercise 2 items 1–2, one
-to write and one to mark (2) · 43–45 §20 read aloud, homework set (2). Sum 9 + 2 + 7 + 5 + 4 + 3 + 4 +
-3 + 4 + 2 + 2 = 45. Homework (§21): exercise 1 items 5–9, exercise 2 items 3–6, exercises 3 and 4, the
-§19 quiz, §16, §17 and the vocabulary card. §16 and §17 are not read in class. Drill 3 of §9 runs
-inside Steps 1–4, each sūtra read aloud as it is introduced.
+prompts one) · 9–11 the Hook and §2 (2) · 11–22 Steps 1–2: 2.1.3, 2.1.4, 1.2.46 and 2.4.71 with their
+bracket lines, the card line 2.1.22 (4); derivation (a), राजपुरुषः, with the class, राज्ञः derived on the
+board (5); the first callout of §4 and Whitney's §1249 sentence of §5 read in it (1); §9 Drill 1, item
+1 (1) · 22–30 Step 3: 3.2.97, 6.4.143, 1.1.64 and 2.2.19 (4); derivation (b), जलजम्, with the class
+(3); Drill 2 (1) · 30–36 Step 4: 5.4.91 and derivation (c), कपोतराजः, with the class (5); 6.3.46 and
+महाराजः named (1) · 36–39 Step 5: 2.2.18 and the kinds card, §15 (2) (3) · 39–43 exercise 1 items 1–4,
+two to write and two to mark (4) · 43–45 §20 read aloud, homework set (2). Sum 9 + 2 + 11 + 8 + 6 + 3 +
+4 + 2 = 45. Homework (§21): exercise 1 items 5–9, exercises 2, 3 and 4, §8 Step 6 with the accent card
+and the verse of §4, §6 and the model sentences, the §19 quiz, §16, §17 and the vocabulary card. §16
+and §17 are not read in class. Drill 3 of §9 runs inside Steps 1–4, each sūtra read aloud as it is
+introduced.
 
 **Station 0, in class.** Item 1 is three minutes for six words, two to write and one to mark: watch
 for बलवान् given for the -इन् word of बल — a word of lesson 3's table, but not the one the item asks —
@@ -1624,7 +1626,7 @@ Narration for the lesson video (§24): §8 Step 2, then Step 4. Sanskrit terms c
   - `assets/images/volume-4/v4c04l04-compound-steps.svg` — §11, §22 board work, §23 prompt 1, §24
     scenes 1–4
   - `assets/audio/volume-4/v4c04l04-derivation-read.mp3` — §9 drills 1–3, §14 headwords
-  - `assets/audio/volume-4/v4c04l04-mahabhashya-read.mp3` — the verse of §4, read in class at Step 6
+  - `assets/audio/volume-4/v4c04l04-mahabhashya-read.mp3` — the verse of §4, read aloud at home with §8 Step 6 (§21)
   - `assets/audio/volume-4/v4c04l04-conversation.mp3` — §16, and §17 after the dialogue
   - `assets/worksheets/volume-4/v4c04l04-compounds.pdf` — §18 exercises 1–4; the score log; §23 prompt 2
   - `assets/quizzes/volume-4/v4c04l04-quiz.md`, `assets/quizzes/volume-4/v4c04l04-quiz-key.md` — §19

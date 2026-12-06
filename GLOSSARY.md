@@ -11,7 +11,7 @@ Rows are not strictly sorted (later additions were appended); search by IAST or 
 |---|---|---|---|---|
 | अक्षर | akṣara | syllable block — the script's writing unit | अक्षर | v1.c01.l04 |
 | अभिवादन | abhivādana | greeting, respectful salutation | अभिवादन | v2.c01.l01 |
-| अव्यय | avyaya | indeclinable — a word that never changes shape; named by 1.1.37, with the correlative grid and the particles: v3.c05.l03 | अव्यय | v2.c02.l04 |
+| अव्यय | avyaya | indeclinable — a word that never changes shape; named by 1.1.37, with the correlative grid and the particles: v3.c05.l03; words in -त्वा by 1.1.40 and in -तुम् by 1.1.39: v4.c04.l02 | अव्यय | v2.c02.l04 |
 | अनुच्छेद | anuccheda | passage, paragraph (standard modern term) | अनुच्छेद | v1.c06.l03 |
 | अनुस्वार | anusvāra | the nasal sign ं; for a word-final म् before a consonant, 8.3.23: v3.c04.l03; the class nasal optional before a stop | अनुस्वार | v1.c02.l06 |
 | अन्तर्निहित स्वर | antarnihita svara | inherent vowel — the अ carried by every unmarked consonant letter | अन्तर्निहित स्वर — भीतर बैठा हुआ स्वर | v1.c01.l03 |
@@ -69,7 +69,7 @@ Rows are not strictly sorted (later additions were appended); search by IAST or 
 | कर्म | karma | the done-to, and the goal of motion — in Pāṇini's grammar the kāraka of what the doer acts on or goes to (v3.c01.l01); Volume 1's rough label "object"; as a word also "action, deed" | कर्म | v1.c06.l03 |
 | विभक्ति | vibhakti | case; a case ending — seven numbered cases and the vocative, eight forms in the singular (v3.c01) | विभक्ति (वाक्य में संज्ञा का काम दिखाने वाला रूप) | v2.c02.l04 |
 | लिङ्ग | liṅga | grammatical gender: masculine, feminine, neuter | लिंग (पुल्लिंग, स्त्रीलिंग, नपुंसक) | v2.c03.l01 |
-| समास | samāsa | compound word: सोमवार = सोम + वार; the system, the vigraha and four kinds: v3.c05.l04 | समास | v2.c03.l04 |
+| समास | samāsa | compound word: सोमवार = सोम + वार; the system, the vigraha and four kinds: v3.c05.l04; a derivation — two padas made one nominal base, the endings inside deleted (2.1.3–4, 1.2.46, 2.4.71): v4.c04.l04 | समास | v2.c03.l04 |
 | क्रिया | kriyā | verb ("action") — a word that tells an action or event | क्रिया (काम या घटना बताने वाला शब्द) | v1.c03.l02 |
 | पुरुष | puruṣa | grammatical person, carried in the verb ending | पुरुष | v2.c04.l02 |
 | प्रथम / मध्यम / उत्तम पुरुष | prathama / madhyama / uttama puruṣa | the three persons, counted from the far end: प्रथम = he/she/it, मध्यम = you, उत्तम = I (Hindi school grammar's अन्य पुरुष = प्रथम); the tradition's order, the order of the eighteen endings of 3.4.78 (तिप् तस् झि first), the persons named by 1.4.101 (v4.c03.l01) | प्रथम पुरुष (वह) / मध्यम पुरुष (तुम) / उत्तम पुरुष (मैं) | v2.c04.l02 |
@@ -101,7 +101,7 @@ Rows are not strictly sorted (later additions were appended); search by IAST or 
 | लोट् | loṭ | the imperative, the request mood (गच्छ, गच्छतु) | लोट् (आज्ञा और अनुरोध का रूप, आज्ञार्थ) | v3.c03.l04 |
 | लिट् | liṭ | the perfect; उवाच and आह read as whole words (chunks) in Volume 3; in Pāṇini the l-affix of the past out of sight (3.2.115), the root doubled before it (6.1.8) and its own endings (3.4.82; T10); the 3rd persons P ✓ from v4.c03.l04 (the production table's cells and the 3rd singular of each verb on the vocabulary card's ✓ row), the 1st and 2nd persons, the middle and a card verb's 3rd dual and plural ◐ | लिट् (परोक्ष भूत) | v3.c06.l02 |
 | स्म | sma | with the present: the storyteller's past (3.2.118 लट् स्मे); प्रतिवसति स्म "lived" | स्म | v3.c06.l03 |
-| क्त्वा · ल्यप् | ktvā · lyap | the absolutive — the -त्वा / -य form, "having …-ed"; recognition card R5; formation v4.c04 | पूर्वकालिक कृदन्त (हिन्दी स्कूली व्याकरण: पूर्वकालिक क्रिया) | v3.c06.l01 |
+| क्त्वा · ल्यप् | ktvā · lyap | the absolutive — the -त्वा / -य form, "having …-ed"; recognition card R5; formation taught v4.c04.l02: क्त्वा for the earlier of two actions with one doer (3.4.21), ल्यप् in its place in a compound whose first member is an avyaya other than नञ्, by 7.1.37 | पूर्वकालिक कृदन्त (हिन्दी स्कूली व्याकरण: पूर्वकालिक क्रिया) | v3.c06.l01 |
 | अन्वय | anvaya | prose order: a verse's words set out as a sentence (the seven steps) | अन्वय | v3.c06.l04 |
 | उद्धरण-ढाँचा | uddharaṇa-ḍhā̃cā | speech frame (no Sanskrit term): X उवाच — "…" / "…" इति; no join across the dash or the closing quotation mark | उद्धरण-ढाँचा | v3.c06.l02 |
 | विधिलिङ् | vidhiliṅ | the optative, the "should" mood (गच्छेत्) | विधिलिङ् ('चाहिए' वाला रूप: विधि, सलाह, इच्छा) | v3.c03.l04 |
@@ -129,8 +129,8 @@ Rows are not strictly sorted (later additions were appended); search by IAST or 
 | द्विगु | dvigu | a numeral first, a kind of tatpuruṣa, recognised but not scored in Volume 3: सप्ताहः | द्विगु | v3.c05.l04 |
 | बहुव्रीहि | bahuvrīhi | a compound that describes someone else, who has what it names (2.2.24): नीलकण्ठः = नीलः कण्ठः यस्य सः | बहुव्रीहि | v3.c05.l04 |
 | अव्ययीभाव | avyayībhāva | an indeclinable first, the whole indeclinable; recognised but not scored in Volume 3: यथाशक्ति | अव्ययीभाव | v3.c05.l04 |
-| उपपद | upapada | (label) a verb-noun as the second member, its kinds v4.c04: जलजम्, खगः, पादपः | उपपद | v3.c05.l04 |
-| प्रादि | prādi | (label) प्र and the rest as the first member, taught v4.c04: सुप्रभातम् | प्रादि | v3.c05.l04 |
+| उपपद | upapada | (label) the word in the locative of a kṛt rule (3.1.92), which compounds with the kṛt-final word (2.2.19): the जल of जलज; its kind taught v4.c04.l04 (2.2.19, 3.2.97): जलजम्, पङ्कजम्; खगः, पादपः read | उपपद | v3.c05.l04 |
+| प्रादि | prādi | (label) प्र and the rest as the first member, taught v4.c04.l04 (2.2.18): सुप्रभातम् | प्रादि | v3.c05.l04 |
 | माहेश्वराणि सूत्राणि | māheśvarāṇi sūtrāṇi | the fourteen sūtras (अइउण् … हल्), handed down at the head of the Aṣṭādhyāyī; the grammar's list of sounds | माहेश्वर सूत्र | v4.c01.l01 |
 | इत् | it | a marker: a sound in a teaching that is not part of the form and is dropped (1.3.3, 1.3.9) | इत् (चिह्न-वर्ण) | v4.c01.l01 |
 | प्रत्याहारः | pratyāhāraḥ | a sound + a marker naming every sound from it up to the marker (1.1.71): अच्, हल्; also a ledger headword of v4.c01.l01 | प्रत्याहार | v4.c01.l01 |
@@ -147,7 +147,7 @@ Rows are not strictly sorted (later additions were appended); search by IAST or 
 | अङ्गम् | aṅgam | aṅga: the base before an affix (1.4.13) | अङ्ग | v4.c02.l01 |
 | भम् | bham | bha: the name of a base before a य- or vowel-initial, not strong ending (1.4.18) | भ | v4.c02.l01 |
 | सर्वनामस्थानम् | sarvanāmasthānam | the five strong endings सुँ औ जस् अम् औट्, except after a neuter (1.1.43): a name of the endings, not of the base | सर्वनामस्थान — सबल प्रत्यय | v4.c02.l01 |
-| प्रातिपदिकम् | prātipadikam | a nominal base: a meaningful form, not a root, not an affix (1.2.45) | प्रातिपदिक | v4.c02.l01 |
+| प्रातिपदिकम् | prātipadikam | a nominal base: a meaningful form, not a root, not an affix (1.2.45); a word ending in a kṛt or a taddhita, and a compound, are prātipadikas too (1.2.46): v4.c04.l04 | प्रातिपदिक | v4.c02.l01 |
 | लोपः | lopaḥ | deletion: disappearance of what would have appeared (1.1.60); also a ledger headword of v4.c02.l02 | लोप | v4.c02.l02 |
 | लुक् | luk | deletion of an affix, named by the word लुक् in a rule: in 2.4.82 it is carried from an earlier rule, and in the operations table of v4.c02.l02 it stands beside लोपः as the sign of a deletion | लुक् | v4.c02.l01 |
 | अनुवृत्तिः | anuvṛttiḥ | carrying down: a word of an earlier sūtra continuing into a later one; also a ledger headword of v4.c02.l03 | अनुवृत्ति | v4.c02.l03 |
@@ -163,6 +163,18 @@ Rows are not strictly sorted (later additions were appended); search by IAST or 
 | लेट् | leṭ | the Vedic subjunctive, one of the tradition's ten l-affixes, of the Veda only according to the Laghusiddhāntakaumudī (○; Volume 5) | लेट् | v4.c03.l05 |
 | इट् | iṭ | the augment इ, placed before an affix by its marker ट्, 1.1.46: the इ of स्वपिति, by 7.2.76 (v4.c03.l02), and of the future — पठिष्यति by 7.2.35, करिष्यति by 7.2.70, गमिष्यति by 7.2.58 (v4.c03.l05); not the 1st-singular ātmanepada ending इट् of 3.4.78, a homograph | इट् — आगम | v4.c03.l02 |
 | उपधा | upadhā | the penultimate: the sound just before the last sound of an aṅga — in रुच्, the उ before च्. A light penultimate vowel takes guṇa by 7.3.86 (v4.c03.l02): the ओ of रोचते. A penultimate अ takes vṛddhi before a ñ- or ṇ-marked affix by 7.2.116, अत उपधायाः, in v4.c03.l04: the आ of जगाम, before णल् | उपधा — अङ्ग के अन्तिम वर्ण से ठीक पहले का वर्ण | v4.c03.l04 |
+| कृत् | kṛt | an affix after a root that is not a verb ending (3.1.93): the participles, the absolutive, the infinitive, the agent noun | कृत् प्रत्यय — उससे बना शब्द कृदन्त | v4.c04.l01 |
+| निष्ठा | niṣṭhā | क्त and क्तवतु, the past participles (1.1.26, 3.2.102) | निष्ठा | v4.c04.l01 |
+| शतृ · शानच् | śatṛ · śānac | the present participles, in place of laṭ when the participle agrees with a word not in the nominative (3.2.124), and with a nominative by a further rule: -अत्, -मान/-आन | शतृ · शानच् | v4.c04.l01 |
+| तुमुन् | tumun | the infinitive -तुम्, naming the purpose of another action (3.3.10); an avyaya (1.1.39) | तुमुन् | v4.c04.l02 |
+| तृच् | tṛc | the agent noun in -तृ, its root in the full grade, as before -तुम्: कर्ता, गन्ता — its rule unseen until v4.c06.l04 | तृच् | v4.c04.l02 |
+| तुक् | tuk | the augment त्, after a short vowel before a p-marked kṛt (6.1.71): आगत्य | तुक् — आगम | v4.c04.l02 |
+| तद्धित | taddhita | a secondary affix, after a word (4.1.76, to the end of Book 5) | तद्धित प्रत्यय | v4.c04.l03 |
+| वृद्ध | vṛddha | a word whose first vowel is a vṛddhi vowel (1.1.73): पाणिनि; as a word, वृद्धः "old", a ledger headword of v4.c04.l01 | वृद्ध | v4.c04.l03 |
+| मतुप् | matup | the taddhita -मत्/-वत्, "who has it" (5.2.94, 8.2.9) | मतुप् | v4.c04.l03 |
+| टि | ṭi | the last vowel with what follows it (1.1.64): the अन् of जन् | टि | v4.c04.l04 |
+| समासान्त | samāsānta | an affix at a compound's end: टच् after -राजन्, by 5.4.91 | समासान्त प्रत्यय | v4.c04.l04 |
+| गति | gati | a prefix or particle joined to a verb (1.4.60–61), which compounds with a kṛt form of it (2.2.18): ऊरीकृत्य [◐] | गति | v4.c04.l04 |
 
 ## Course meta-vocabulary
 
