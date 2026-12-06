@@ -266,8 +266,8 @@ These are model sentences 1 and 2; model sentences 3–6 are in §13. The first 
 Sanskrit: पदद्वयम्, "the pair of padas", with द्वयम् of c03.l04, becomes one word. पदम् here is the
 grammar's pada of c02.l01, a word with its ending; पुरुषः, शब्दः, एकः and भवति are yours since
 Volumes 1–3, and राज्ञः is derived in §8 Step 2. The second is the vigraha of the upapada compound,
-said as a sentence: what is born in water is jalaja. Both are read in §8, the first in Step 2 and the
-second in Step 3.
+said as a sentence: what is born in water is jalaja. §8 derives राजपुरुषः in Step 2 and जलजम् in
+Step 3; you read the sentences aloud at home (§21).
 
 The joins are Volume 3's: पुरुषः राजपुरुषः → पुरुषो राजपुरुषः, शब्दः भवति → शब्दो भवति — -अः before a
 voiced sound → ओ; पदद्वयम् एकः → पदद्वयमेकः — म् written together with the vowel after it; एकः शब्दः
@@ -516,8 +516,8 @@ labelled step, its rule in Teacher Notes. So कपोतराजन् + अ �
 **कपोतराजः**, declined as रामः. राजपुरुषः takes no टच्: there राजन् is the first member, not the last.
 
 The Kāśikā's first example under the rule is महाराजः, and for सखि it gives राजसखः — राज्ञः सखा, "the
-king's friend": before the अ of टच्, the इ of the bha base सखि drops, by lesson 3's 6.4.148, as the
-final vowel of a bha base drops before a taddhita.
+king's friend": before the अ of टच्, the base राजसखि is bha, and its final इ drops, by lesson 3's
+6.4.148, as the final vowel of a bha base drops before a taddhita.
 
 **With the teacher.** §13, derivation (c), takes कपोतानां राजा to कपोतराजः: the compound and its
 inner deletion as in derivation (a); then टच्, its markers, the अन् gone; then the ending.
@@ -595,7 +595,7 @@ markers named and never sounded; and the sūtras read aloud. Audio: 🔊
 `planned:assets/audio/volume-4/v4c04l04-mahabhashya-read.mp3` (the verse of §4, read twice, slowly
 and then at speed).
 
-**Drill 1 — the vigraha, then the compound** (in class, as each derivation is read). Say the vigraha
+**Drill 1 — the vigraha, then the compound** (in class, Steps 2–4). Say the vigraha
 word by word, with a breath between; then the compound as one word, with none:
 
 1. राज्ञः पुरुषः /ɾɑːd͡ʑɲɐh puɾuʂɐh/ — राजपुरुषः /ɾɑːd͡ʑɐpuɾuʂɐh/
@@ -1246,8 +1246,8 @@ who has a red face. (b) Why the crocodile goes so fast — किमर्थं
 **Exercise keys.**
 
 1: (1) ग्रामजनः; (2) नृपमन्त्री; (3) देवपूजा; (4) राजपुत्रः [8.2.7]; (5) राजगृहम् [8.2.7; Monier-Williams s.v.
-rāja-gṛha, "a king's house, palace"]; (6) मृगराजः [5.4.91]; (7) वानरराजः [5.4.91]; (8) जलतीरम्; (9) राजसखः [5.4.91; lesson 3's 6.4.148: before the अ of टच् the इ of the
-bha base सखि drops — the Kāśikā's own example under 5.4.91]. One point each: /9. In (2) the compound ends in मन्त्रिन्, and its nominative is मन्त्री, as the headword's. (6) is
+rāja-gṛha, "a king's house, palace"]; (6) मृगराजः [5.4.91]; (7) वानरराजः [5.4.91]; (8) जलतीरम्; (9) राजसखः [5.4.91; lesson 3's 6.4.148: before the अ of टच् the final इ of the
+bha base राजसखि drops — the Kāśikā's own example under 5.4.91]. One point each: /9. In (2) the compound ends in मन्त्रिन्, and its nominative is मन्त्री, as the headword's. (6) is
 Monier-Williams' "‘king of beasts’, a lion", (7) his "‘monkey-king’". A slip sends you to §8 Steps 2
 and 4.
 
@@ -1368,15 +1368,16 @@ end like रामः, not like राजा?" Circle the न् in the vigraha 
 **Timing plan (45 min):** 0–9 Station 0, two items and the prompts (item 1 three, item 2 five,
 prompts one) · 9–11 the Hook and §2 (2) · 11–22 Steps 1–2: 2.1.3, 2.1.4, 1.2.46 and 2.4.71 with their
 bracket lines, the card line 2.1.22 (4); derivation (a), राजपुरुषः, with the class, राज्ञः derived on the
-board (5); the first callout of §4 and Whitney's §1249 sentence of §5 read in it (1); §9 Drill 1, item
-1 (1) · 22–30 Step 3: 3.2.97, 6.4.143, 1.1.64 and 2.2.19 (4); derivation (b), जलजम्, with the class
-(3); Drill 2 (1) · 30–36 Step 4: 5.4.91 and derivation (c), कपोतराजः, with the class (5); 6.3.46 and
-महाराजः named (1) · 36–39 Step 5: 2.2.18 and the kinds card, §15 (2) (3) · 39–43 exercise 1 items 1–4,
+board (5); the first callout of §4 and Whitney's §1249 sentence of §5 read in it (1); §9 Drill 1, items
+1 and 5, and Drill 2's first line (1) · 22–30 Step 3: 3.2.97, 6.4.143, 1.1.64 and 2.2.19 (4); derivation (b), जलजम्, with the class
+(3); Drill 1, item 2, and Drill 2's second line (1) · 30–36 Step 4: 5.4.91 and derivation (c), कपोतराजः, with the class (5); 6.3.46 and
+महाराजः named (1) · 36–39 Step 5: 2.2.18 and §15 (2), the kinds card (3) · 39–43 exercise 1 items 1–4,
 two to write and two to mark (4) · 43–45 §20 read aloud, homework set (2). Sum 9 + 2 + 11 + 8 + 6 + 3 +
 4 + 2 = 45. Homework (§21): exercise 1 items 5–9, exercises 2, 3 and 4, §8 Step 6 with the accent card
 and the verse of §4, §6 and the model sentences, the §19 quiz, §16, §17 and the vocabulary card. §16
 and §17 are not read in class. Drill 3 of §9 runs inside Steps 1–4, each sūtra read aloud as it is
-introduced.
+introduced; so do Drill 1's item 3 and Drill 2's third line, with derivation (c), and Drill 1's
+item 4, with 6.3.46 and महाराजः.
 
 **Station 0, in class.** Item 1 is three minutes for six words, two to write and one to mark: watch
 for बलवान् given for the -इन् word of बल — a word of lesson 3's table, but not the one the item asks —
