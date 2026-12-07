@@ -577,12 +577,12 @@ every second-family verb follows.
 
 | देवनागरी | IAST | IPA | English | हिन्दी | Notes |
 |---|---|---|---|---|---|
-| लभते | labhate | /lɐbʱɐt̪eː/ | gets, obtains | पाता है, प्राप्त करता है | ledger-new — verb, A., stem लभ-; the thing got in the accusative; the model of today's table (§15 Step 1) — Apte s.v. लभ् "c1 A. (labhate …) To get, obtain, gain, acquire" |
-| भाषते | bhāṣate | /bʱɑːʂɐt̪eː/ | speaks, says | बोलता है | ledger-new — verb, A., stem भाष-; the root of सम्भाषसे, which you will read in v3.c06.l02 — Apte s.v. भाष् "c1 A. To say, speak, utter" |
-| वर्धते | vardhate | /ʋɐɾd̪ʱɐt̪eː/ | grows, increases | बढ़ता है | ledger-new — verb, A., stem वर्ध- (in the present; §22) — Apte s.v. वृध् "c1 A." |
-| शोभते | śobhate | /ɕoːbʱɐt̪eː/ | shines, looks fine | शोभा देता है, सुन्दर लगता है | ledger-new — verb, A., stem शोभ- — Apte s.v. शुभ् "c1 A. To shine, be splendid, look beautiful or handsome" |
-| मन्यते | manyate | /mɐn̪jɐt̪eː/ | thinks, considers | मानता है, सोचता है | ledger-new — verb, A., class 4, stem मन्य- given; **not R3** — Apte s.v. मन् "c4 c8 A. (manyate, manute …) To think, believe, suppose" |
-| जायते | jāyate | /d͡ʑɑːjɐt̪eː/ | is born, arises | पैदा होता है, उत्पन्न होता है | ledger-new — verb, A., class 4, stem जाय- given; the source in the ablative; **not R3** — Apte s.v. जन् "c4 A. (jāyate …) To be born or produced (with abl.)"; Whitney §761b |
+| लभते | labhate | /lɐbʱɐt̪eː/ | gets, obtains | पाता है, प्राप्त करता है | ledger-new — verb, A., stem लभ-; the thing got in the accusative; the model of today's table (§15 Step 1) — Apte s.v. लभ् "1 A. (labhate …) 1 To get, obtain, gain, acquire" |
+| भाषते | bhāṣate | /bʱɑːʂɐt̪eː/ | speaks, says | बोलता है | ledger-new — verb, A., stem भाष-; the root of सम्भाषसे, which you will read in v3.c06.l02 — Apte s.v. भाष् "1 A. … 1 To say, speak, utter" |
+| वर्धते | vardhate | /ʋɐɾd̪ʱɐt̪eː/ | grows, increases | बढ़ता है | ledger-new — verb, A., stem वर्ध- (in the present; §22) — Apte s.v. वृध् "1 A." |
+| शोभते | śobhate | /ɕoːbʱɐt̪eː/ | shines, looks fine | शोभा देता है, सुन्दर लगता है | ledger-new — verb, A., stem शोभ- — Apte s.v. शुभ् "1 A. … 1 To shine, be splendid, look beautiful or handsome" |
+| मन्यते | manyate | /mɐn̪jɐt̪eː/ | thinks, considers | मानता है, सोचता है | ledger-new — verb, A., class 4, stem मन्य- given; **not R3** — Apte s.v. मन् "4 8 A. (manyate, manute …) 1 To think, believe, suppose" |
+| जायते | jāyate | /d͡ʑɑːjɐt̪eː/ | is born, arises | पैदा होता है, उत्पन्न होता है | ledger-new — verb, A., class 4, stem जाय- given; the source in the ablative; **not R3** — Apte s.v. जन् "4 A. (jāyate …) 1 To be born or produced (with abl. …)"; Whitney §761b |
 | रोचते | rocate | /ɾoːt͡ɕɐt̪eː/ | pleases (the liked thing is the subject) | अच्छा लगता है | review — v2.c05.l03, taught whole; today it has its whole table (रोचन्ते, रोचेते …); not counted again |
 
 Two notes. मन्यते and जायते have stems that end in -य-, given whole (मन्य-, जाय-); the
@@ -740,7 +740,7 @@ Pañcatantra words are display: यथा "as" and the joined shape are not toda
 
 So the motto's verb is a real second-family form, like रोचते, but it is not the form a
 classical dictionary lists for "prevails" without a prefix: Apte gives जि as P. and notes the
-middle "when preceded by parā and vi". The course keeps the Upaniṣad's words as they
+middle "when preceded, by parā and vi". The course keeps the Upaniṣad's words as they
 stand. In your own sentences, "X prevails" is
 X-ः जयति.
 
@@ -1059,16 +1059,16 @@ In a corner, the -ए look-alikes: ते वने द्वे फले ल�
 त-set and -आन are ātmanepada" — [REF:ashtadhyayi 1.4.99] [REF:ashtadhyayi 1.4.100]; which roots
 take which family is governed by 1.3.12 अनुदात्तङित आत्मनेपदम् and the remainder rule 1.3.78
 शेषात् कर्तरि परस्मैपदम् [REF:ashtadhyayi 1.3.12] [REF:ashtadhyayi 1.3.78]. The honesty
-line rests on 1.3.19 विपराभ्यां जेः [REF:ashtadhyayi 1.3.19], with Apte s.v. जि "c1 P. (Atm.
-when preceded by parā and vi)" [REF:apte1890 s.v. जि]. In learner text the lesson says only
+line rests on 1.3.19 विपराभ्यां जेः [REF:ashtadhyayi 1.3.19], with Apte s.v. जि "1 P. (Atm.
+when preceded, by parā and vi)" [REF:apte1890 s.v. जि]. In learner text the lesson says only
 "the grammarians"; no sūtra number is printed to the learner today.
 
 **जायते.** Whitney: "from the Veda down, jā́yate *is born* etc. is found as altered passive
 or original ya-formation by the side of √jan" [REF:whitney1889 §761]. The course files
-जायते as the class-4 middle Apte gives (c4 A.) and makes no claim beyond that; do not call
+जायते as the class-4 middle Apte gives (4 A.) and makes no claim beyond that; do not call
 it a passive in class, and do not argue the question.
 
-**वर्धते.** Apte s.v. वृध्: "c1 A. (but Paras. also in the Second Future, Aorist and
+**वर्धते.** Apte s.v. वृध्: "1 A. (but Paras. also in the Second Future, Aorist and
 Conditional, also in the Desiderative)" [REF:apte1890 s.v. वृध्]. Irrelevant to the present,
 which is A. throughout; mention it only if a learner meets a first-family form of वृध् in a
 text.
@@ -1076,7 +1076,7 @@ text.
 **Verbs in both families.** Apte's U. means both: such a root is उभयपदी (ubhayapadī), "of both families". करोति beside कुरुते is the course's first
 example, and it is v4.c03's, where the 1.x कृ error is also fixed. One line, if asked. The
 course teaches lesson 1's चिन्तयति and lesson 4's भक्षयति in the first family only, though
-Apte marks both roots c10 U.; never mark a learner's first-family form of either wrong.
+Apte marks both roots 10 U.; never mark a learner's first-family form of either wrong.
 
 **The family is the word's.** The sentence to repeat is "learn each verb
 with its 3sg". Insist that every verb in a learner's notebook carries -ति or -ते from the
@@ -1254,7 +1254,7 @@ narrator reads the cue, not the English spelling.
   भवन्ते) and §733 items 5–6; the Whitney quotations of §4 against §529 as printed, and the
   "some verbs … both voices" line of §5 and §15 Step 3 against §530; the R3 quotation of §5
   against §768; the six headwords and रुच्, जि against Apte (local `ap90.txt`) as quoted in
-  §14 and §22, and MW; मन्यते and जायते as c4 A. (Apte); Whitney §761b as quoted in §22; the
+  §14 and §22, and MW; मन्यते and जायते as 4 A. (Apte); Whitney §761b as quoted in §22; the
   Pañcatantra's *tad yathānuśrūyate* after Panc_4.1 (GRETIL `vispancu.htm` l. 5209), learner
   locus "Pañcatantra 4, frame story"; the Muṇḍaka line and its locus 3.1.6 (§4 HISTORY); the
   sūtra texts of §22 (1.3.12, 1.3.19, 1.3.78, 1.4.99, 1.4.100) against the Aṣṭādhyāyī data

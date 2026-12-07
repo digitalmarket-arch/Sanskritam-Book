@@ -691,7 +691,7 @@ and accusative, and the plural nominative, instrumental, genitive and locative; 
 
 | देवनागरी | IAST | IPA | English | हिन्दी | Notes |
 |---|---|---|---|---|---|
-| स्वयम् | svayam | /sʋɐjɐm/ | oneself, by oneself (any person) | स्वयं, ख़ुद | ledger-new; indeclinable, its only form (ledger rule 6). Apte s.v. स्वयम् "ind. Oneself, in one's own person (used reflexively and applicable to all persons …)"; Whitney §513a: "isolated and uninflected … *self, own self* … along with words of all persons and numbers". स्वयं पठ, अहं स्वयं गच्छामि |
+| स्वयम् | svayam | /sʋɐjɐm/ | oneself, by oneself (any person) | स्वयं, ख़ुद | ledger-new; indeclinable, its only form (ledger rule 6). Apte s.v. स्वयम् "ind. 1 Oneself, in one's own person (used reflexively and applicable to all persons …)"; Whitney §513a: "isolated and uninflected … *self, own self* … along with words of all persons and numbers". स्वयं पठ, अहं स्वयं गच्छामि |
 | सखा | sakhā | /sɐkʰɑː/ | friend (male) | मित्र, सखा | ledger-new (rule 14: a stem outside the taught classes, counted by its nominative); m., the irregular i-stem सखि. Apte s.v. सखि; MW s.v. sakhi; Whitney §343a. Produce सखा and the vocative सखे; the other cells are read (§15). In the Hitopadeśa the dove-king calls the mouse सखे |
 | स्नेहः | snehaḥ | /sn̪eːɦɐh/ | affection, love, fondness | स्नेह, प्रेम | ledger-new; m. a-stem. Apte s.v. स्नेहः "Affection, love, kindness, tenderness"; MW s.v. sneha "fondness or affection for (loc. gen., or comp.)". भवतां स्नेहो मे प्रियः |
 | विश्वासः | viśvāsaḥ | /ʋiɕʋɑːsɐh/ | trust, confidence (in: loc.) | विश्वास, भरोसा | ledger-new; m. a-stem. Apte s.v. विश्वासः "Trust, confidence, faith, reliance"; MW s.v. vi-śvāsa "confidence, trust … in (loc. gen. instr. …)". मम त्वयि विश्वासोऽस्ति |

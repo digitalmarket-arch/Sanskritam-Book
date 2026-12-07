@@ -807,7 +807,7 @@ track).
 
 | देवनागरी | IAST | IPA | English | हिन्दी | Notes |
 |---|---|---|---|---|---|
-| जयति | jayati | /d͡ʑɐjɐt̪i/ | conquers, prevails | जीतता है | ledger-new — verb, class 1, P.; future जेष्यति [preview: c03.l05]; a new lemma beside the noun जय "victory", owned since v1.c04.l01 (rule 8) — Apte s.v. ji "1 P.", with the middle "when preceded by parā and vi"; MW s.v. 1. ji "cl. 1. jáyati" |
+| जयति | jayati | /d͡ʑɐjɐt̪i/ | conquers, prevails | जीतता है | ledger-new — verb, class 1, P.; future जेष्यति [preview: c03.l05]; a new lemma beside the noun जय "victory", owned since v1.c04.l01 (rule 8) — Apte s.v. ji "1 P.", with the middle "when preceded, by parā and vi"; MW s.v. 1. ji "cl. 1. jáyati" |
 | तरति | tarati | /t̪ɐɾɐt̪i/ | crosses | पार करता है | ledger-new — verb, class 1, P.; future तरिष्यति [preview: c03.l05]; the Kāśikā's first example under 7.3.84 — Apte s.v. tṝ "1 P. (tarati, tatāra …) 1 To cross over, cross"; MW s.v. tṝ "cl. 1. P. (rarely Ā.) tárati" |
 | हरति | harati | /ɦɐɾɐt̪i/ | takes away, carries | ले जाता है, हरता है | ledger-new — verb, class 1; Apte marks it U., both sets, and the course teaches it in P. only; future हरिष्यति [preview: c03.l05]; हर "taking away", owned since v1.c04.l03, is its relative — Apte s.v. hṛ "1 U. (harati-te, jahāra …)"; MW s.v. 1. hṛ "cl. 1. P. Ā." |
 | सीदति | sīdati | /siːd̪ɐt̪i/ | sits; sinks, despairs | बैठता है; डूबता है, निराश होता है | ledger-new — verb, class 1, P.; stem सीद by 7.3.78; future सत्स्यति [preview: c03.l05, where it stays ◐] — Apte s.v. sad "1 P. … (sīdati, sanna …) 1 To sit, sit down"; MW s.v. 2. sad "to sit down", "to sink down, sink into despondency or distress" |

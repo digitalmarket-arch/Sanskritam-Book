@@ -603,13 +603,13 @@ one upgrade row.
 
 | देवनागरी | IAST | IPA | English | हिन्दी | Notes |
 |---|---|---|---|---|---|
-| मृगः | mṛgaḥ | /mr̩gɐh/ | deer; wild animal | हिरन, मृग; वन-पशु | ledger-new — m. a-stem; done-to मृगम्; Apte s.v. मृगः "a quadruped, an animal in general"; MW s.v. mṛga "a forest animal … (esp.) a deer" [REF:apte1890 s.v. मृगः] [REF:monierwilliams1899 s.v. mṛga]; syllabic ऋ, §10 |
+| मृगः | mṛgaḥ | /mr̩gɐh/ | deer; wild animal | हिरन, मृग; वन-पशु | ledger-new — m. a-stem; done-to मृगम्; Apte s.v. मृगः "A quadruped, an animal in general"; MW s.v. mṛga "a forest animal … (esp.) a deer" [REF:apte1890 s.v. मृगः] [REF:monierwilliams1899 s.v. mṛga]; syllabic ऋ, §10 |
 | व्याधः | vyādhaḥ | /ʋjɑːd̪ʱɐh/ | hunter | बहेलिया, शिकारी | ledger-new — m. a-stem; the serial's hunter (§17); Apte s.v. व्याधः "a hunter, fowler" [REF:apte1890 s.v. व्याधः] [REF:monierwilliams1899 s.v. vyādha]; breathy dental ध |
-| कपोतः | kapotaḥ | /kɐpoːt̪ɐh/ | dove, pigeon | कबूतर | ledger-new — m. a-stem; the serial's dove; Apte s.v. कपोतः "a dove, pigeon" [REF:apte1890 s.v. कपोतः] [REF:monierwilliams1899 s.v. kapota]; ओ long and pure |
-| मार्गः | mārgaḥ | /mɑːɾgɐh/ | path, road, way | मार्ग, रास्ता | ledger-new — m. a-stem; the road the hunter leaves; Apte s.v. मार्गः "a way, road, path" [REF:apte1890 s.v. मार्गः] [REF:monierwilliams1899 s.v. mārga] |
-| नयति | nayati | /n̪ɐjɐt̪i/ | leads, carries — takes two accusatives | ले जाता है | ledger-new — verb, thematic, cited in the 3sg, rule 8; नयामि, नयसि built by the v2.c04 pattern; Apte s.v. नी "one of the roots that govern two accusatives" [REF:apte1890 s.v. नी]; [REF:whitney1889 §277] |
-| पृच्छति | pṛcchati | /pr̩t͡ɕt͡ɕʰɐt̪i/ | asks — takes two accusatives | पूछता है | ledger-new — verb, thematic; the one asked and the thing asked both in -म्, §15 Step 5; Apte s.v. प्रच्छ् "to ask, question" [REF:apte1890 s.v. प्रच्छ्]; [REF:whitney1889 §277]; the च्छ knot, §10 |
-| त्यजति | tyajati | /t̪jɐd͡ʑɐt̪i/ | leaves, abandons | छोड़ता है, त्यागता है | ledger-new — verb, thematic; not मुञ्चति "releases" (§13); Apte s.v. त्यज् "to leave (in all senses), abandon, quit" [REF:apte1890 s.v. त्यज्] |
+| कपोतः | kapotaḥ | /kɐpoːt̪ɐh/ | dove, pigeon | कबूतर | ledger-new — m. a-stem; the serial's dove; Apte s.v. कपोतः "A dove, pigeon" [REF:apte1890 s.v. कपोतः] [REF:monierwilliams1899 s.v. kapota]; ओ long and pure |
+| मार्गः | mārgaḥ | /mɑːɾgɐh/ | path, road, way | मार्ग, रास्ता | ledger-new — m. a-stem; the road the hunter leaves; Apte s.v. मार्गः "A way, road, path" [REF:apte1890 s.v. मार्गः] [REF:monierwilliams1899 s.v. mārga] |
+| नयति | nayati | /n̪ɐjɐt̪i/ | leads, carries — takes two accusatives | ले जाता है | ledger-new — verb, thematic, cited in the 3sg, rule 8; नयामि, नयसि built by the v2.c04 pattern; Apte s.v. नी "One of the roots that govern two accusatives" [REF:apte1890 s.v. नी]; [REF:whitney1889 §277] |
+| पृच्छति | pṛcchati | /pr̩t͡ɕt͡ɕʰɐt̪i/ | asks — takes two accusatives | पूछता है | ledger-new — verb, thematic; the one asked and the thing asked both in -म्, §15 Step 5; Apte s.v. प्रच्छ् "To ask, question" [REF:apte1890 s.v. प्रच्छ्]; [REF:whitney1889 §277]; the च्छ knot, §10 |
+| त्यजति | tyajati | /t̪jɐd͡ʑɐt̪i/ | leaves, abandons | छोड़ता है, त्यागता है | ledger-new — verb, thematic; not मुञ्चति "releases" (§13); Apte s.v. त्यज् "To leave (in all senses), abandon, quit" [REF:apte1890 s.v. त्यज्] |
 | ग्रामः | grāmaḥ | /gɾɑːmɐh/ | village | गाँव | **upgrade** — ग्राम readable since v1.c05.l04; returns in sentence dress, the goal ग्रामम्, rule 3; drilled, never counted |
 
 Review words in sentence dress, no rows: रामः, देवः, फलम्, छात्रः, विद्यालयः, शिष्यः,

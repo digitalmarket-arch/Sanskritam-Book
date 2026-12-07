@@ -162,8 +162,8 @@ The words of the two e-texts are display only, glossed in l04 §15; they return 
 
 > **[TRADITION · परम्परा]** The Vedic hymns are handed down in more than one recitation: the
 > saṃhitā text, joined, and the padapāṭha, the "word-recitation". Monier-Williams describes
-> the padapāṭha as "a method of arranging each word of a Vedic text separately in its
-> original form … without regard to the rules of Saṃdhi". [REF:monierwilliams1899 s.v.
+> the padapāṭha as "a m˚ of arranging each word of a Vedic text separately in its
+> original form … without regard to the rules of Saṃdhi" (m˚: method). [REF:monierwilliams1899 s.v.
 > padapāṭha]
 
 Since Volume 1 the course's pause form has been its own padapāṭha, and from lesson 4 on you

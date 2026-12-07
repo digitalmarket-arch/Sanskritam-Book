@@ -623,7 +623,7 @@ singular cells and the nominative and accusative plural) and sixteen of the dual
 
 | देवनागरी | IAST | IPA | English | हिन्दी | Notes |
 |---|---|---|---|---|---|
-| दाता | dātā | /d̪ɑːt̪ɑː/ | giver, donor | दाता, देनेवाला | ledger-new — m. ṛ-stem (agent, -आर्-): दातारम्, दात्रा, दातुः, दातरि, हे दातः, दातारौ, दातारः, दातॄन्; Whitney's model for the -आर्- class (§373) — Apte s.v. दातृ; MW s.v. dātṛ "a giver, donor" |
+| दाता | dātā | /d̪ɑːt̪ɑː/ | giver, donor | दाता, देनेवाला | ledger-new — m. ṛ-stem (agent, -आर्-): दातारम्, दात्रा, दातुः, दातरि, हे दातः, दातारौ, दातारः, दातॄन्; Whitney's model for the -आर्- class (§373) — Apte s.v. दातृ; MW s.v. 1. dātṛ "a giver, donor" |
 | कर्ता | kartā | /kɐɾt̪ɑː/ | doer, maker | कर्ता, करनेवाला | ledger-new — m. ṛ-stem (agent, -आर्-), goes like दाता: कर्तारम्, कर्तारौ; the kāraka name itself, a GLOSSARY term since v1.c06.l03 and never a ledger row before today, so no double count — Apte s.v. कर्तृ; MW s.v. kartṛ "a doer, maker, agent" |
 | उभौ | ubhau | /ubʱɐu̯/ | both (f./n. उभे) | दोनों | ledger-new — pron. adj., dual only (rule 6: counted as its masculine nominative dual); उभौ पादौ, उभे नेत्रे — Apte s.v. उभ "(Used only in the dual) Both"; MW s.v. ubha |
 | नयनम् | nayanam | /n̪ɐjɐn̪ɐm/ | eye | नयन, आँख | ledger-new — n. a-stem; dual नयने; its inner seam is shown in c04.l01, not here — Apte s.v. नयनं; MW s.v. nayana |
@@ -740,7 +740,7 @@ like an adjective, as त्रयः and तिस्रः did in lessons 1 an
 v2.c03.l01, एकम् द्वे त्रीणि, already had the neuter द्वे in it [REF:whitney1889 §482].
 
 **उभौ** (ubhau) "both", **उभे** (ubhe) for feminine and neuter: उभौ पादौ "both feet", उभे
-नेत्रे "both eyes". It has only dual forms (Apte: "used only in the dual"), so it never stands
+नेत्रे "both eyes". It has only dual forms (Apte: "Used only in the dual"), so it never stands
 with a plural.
 
 ### Step 5 — the Hindi contrast, exactly

@@ -663,7 +663,7 @@ track).
 | आगमः | āgamaḥ | /ɑːgɐmɐh/ | augment (in grammar); arrival; [tradition] authoritative text | आगम | ledger-new — m. a-stem — MW s.v. āgama "arrival, coming", "a traditional doctrine …", "a grammatical augment … Pāṇ. Comm."; Apte s.v. आगमः 1 "Coming, arrival" |
 | वृद्धिः | vṛddhiḥ | /ʋr̩d̪d̪ʱih/ | growth, increase; [grammar] vṛddhi | वृद्धि, बढ़ोतरी | ledger-new — f. i-stem, like मतिः [✓ nom., acc., instr.] — MW s.v. 2. vṛddhi "growth, increase …", "the second modification or increase of vowels … Pāṇ."; Apte s.v. वृद्धिः 1 "Growth, increase"; Hitopadeśa *artha-vṛddhiḥ karaṇīyā* |
 | हानिः | hāniḥ | /ɦɑːn̪ih/ | loss, decrease | हानि, घाटा | ledger-new — f. i-stem [✓ nom., acc., instr.]; the antonym of वृद्धिः — MW s.v. hāni "decrease, diminution", "damage, loss"; Apte s.v. हानिः 2 "Loss, failure" |
-| कोपः | kopaḥ | /koːpɐh/ | anger | क्रोध, कोप | ledger-new — m. a-stem — MW s.v. kopa "passion, wrath, anger, rage … sa-kopam 'angrily', Pañcat.; Hit."; Apte s.v. कोपः 1 "Anger, wrath"; Hitopadeśa *siṃhaḥ sakopam āha*; 22 tokens of the lemma in the Hitopadeśa, counted by the course from the DCS's lemma tags [REF:dcs] |
+| कोपः | kopaḥ | /koːpɐh/ | anger | क्रोध, कोप | ledger-new — m. a-stem — MW s.v. kopa "passion, wrath, anger, rage … sa-kopam, 'angrily', Pañcat.; Hit."; Apte s.v. कोपः 1 "Anger, wrath"; Hitopadeśa *siṃhaḥ sakopam āha*; 22 tokens of the lemma in the Hitopadeśa, counted by the course from the DCS's lemma tags [REF:dcs] |
 | गुणः | guṇaḥ | /guɳɐh/ | quality; [grammar] guṇa | गुण | upgrade — owned as गुण "quality, strand" since v1.c03.l03; today in sentence dress and defined (1.1.2) — MW s.v. guṇa "a single thread or strand …" |
 
 Three notes. वृद्धिः and हानिः are feminine i-stems: you use them in the nominative, accusative and

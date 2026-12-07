@@ -405,7 +405,7 @@ the general अण् from a heading before it, इञ् and the rest from rule
 
 **-ता and -त्व: "-ness".** एकता, ममता, पात्रता; गुरुत्वम्, बालत्वम्, पात्रत्वम्. -ता makes feminines,
 -त्वम् neuters, "of the same value" (Whitney §1237, §1239): a -ता word declines as कमला and a -त्व word
-as वन, in every cell. In v3.c06.l04's first verse पात्र is not "vessel" but "a fit or worthy person", as that lesson read it
+as वन, in every cell. In v3.c06.l04's first verse पात्र is not "vessel" but "A fit or worthy person", as that lesson read it
 with Apte: पात्रता, पात्रत्वम् "worthiness"; from the owned पात्र "vessel", पात्रता is also "the being a
 vessel", Monier-Williams's first sense of pātra-tā. The -ता is feminine and takes the feminine -आ by one more
 tool:

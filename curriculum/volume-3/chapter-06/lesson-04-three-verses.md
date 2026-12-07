@@ -339,7 +339,7 @@ read one step further.
 
 - **पात्रताम्, पात्रत्वात्** — -ता and -त्व make "-ness" words, as in the owned एकता "oneness"
   (v1.c02.l04) and ममता "mine-ness" (v1.c02.l01); -त्व is the neuter of the pair. पात्र here
-  is not "vessel" but, in Apte's words, "a fit or worthy person, a person fit or worthy to
+  is not "vessel" but, in Apte's words, "A fit or worthy person, a person fit or worthy to
   receive gifts" [REF:apte1890 s.v. पात्रम्]: पात्रता "worthiness". Read whole; the formation
   is v4.c04's.
 - **कुटुम्बकम्** — the owned कुटुम्बम् "household" (v2.c02.l02) with -क added, which adds

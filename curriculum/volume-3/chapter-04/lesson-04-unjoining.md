@@ -150,8 +150,8 @@ word by word; the course's pause form is the second idea, applied to its own sen
 
 > **[TRADITION · परम्परा]** The Vedic hymns are handed down in more than one recitation:
 > the saṃhitā text, joined, and the padapāṭha, the "word-recitation". Monier-Williams
-> describes the padapāṭha as "a method of arranging each word of a Vedic text separately in
-> its original form … without regard to the rules of Saṃdhi". [REF:monierwilliams1899 s.v.
+> describes the padapāṭha as "a m˚ of arranging each word of a Vedic text separately in
+> its original form … without regard to the rules of Saṃdhi" (m˚: method). [REF:monierwilliams1899 s.v.
 > padapāṭha]
 
 > **[TRADITION · परम्परा]** The tradition holds Śākalya to be the arranger of the Ṛgveda's
@@ -615,9 +615,9 @@ the start of the track).
 |---|---|---|---|---|---|
 | पदम् | padam | /pɐd̪ɐm/ | word (an inflected word); step, foot | पद, शब्द; कदम | ledger-new — n. a-stem; Apte s.v. पदम्, sense 1 "A foot", sense 2 "A step, pace, stride", sense 10 "A complete or inflected word"; MW s.v. pada "a word or an inflected word or the stem of a noun in the middle cases and before some Taddhitas"; the course's sense: "a word as it stands in a sentence" — beside the owned शब्दः "word; sound" (v3.c01.l04) |
 | वाक्यम् | vākyam | /ʋɑːkjɐm/ | sentence; speech, words | वाक्य | ledger-new — n. a-stem; Apte s.v. वाक्यम् "Speech, words, a sentence, saying" |
-| सन्धिः | sandhiḥ | /sɐn̪d̪ʱih/ | joining, union; (in grammar) sandhi | सन्धि, जोड़ | ledger-new — m. i-stem, declined like अग्निः (v3.c02.l03); Apte s.v. संधिः "Union, junction, combination, connection"; MW s.v. saṃdhi; the technical sense is the GLOSSARY row सन्धि |
-| अवसानम् | avasānam | /ɐʋɐsɑːn̪ɐm/ | stopping, end; (in grammar) the pause | अन्त, विराम | ledger-new — n. a-stem; Apte s.v. अवसानम् "Stopping. Conclusion, termination"; the grammar sense by 1.4.110 (§8) |
-| संहिता | saṃhitā | /sɐ̃ɦit̪ɑː/ | union, joining; joined text; a collection (of hymns) | संहिता | ledger-new — f. ā-stem, declined like सभा; Apte s.v. संहिता "Combination, union, conjunction. A collection, compilation"; the grammar sense by 1.4.109 (§8); the anusvāra before ह: a nasalised vowel (STYLE_GUIDE §2.1) |
+| सन्धिः | sandhiḥ | /sɐn̪d̪ʱih/ | joining, union; (in grammar) sandhi | सन्धि, जोड़ | ledger-new — m. i-stem, declined like अग्निः (v3.c02.l03); Apte s.v. संधिः "Union, junction, conbination [sic], connection"; MW s.v. saṃdhi; the technical sense is the GLOSSARY row सन्धि |
+| अवसानम् | avasānam | /ɐʋɐsɑːn̪ɐm/ | stopping, end; (in grammar) the pause | अन्त, विराम | ledger-new — n. a-stem; Apte s.v. अवसानम् "Stopping. 2 Conclusion, termination"; the grammar sense by 1.4.110 (§8) |
+| संहिता | saṃhitā | /sɐ̃ɦit̪ɑː/ | union, joining; joined text; a collection (of hymns) | संहिता | ledger-new — f. ā-stem, declined like सभा; Apte s.v. संहिता "Combination, union, conjunction. 2 A collection, compilation"; the grammar sense by 1.4.109 (§8); the anusvāra before ह: a nasalised vowel (STYLE_GUIDE §2.1) |
 
 Three notes. पदानि, वाक्ये, संहितायाम्, संहिताम्, अवसाने (§6, §16) are cells of these lemmas and
 add 0 (STYLE_GUIDE §8 rule 7). The joined spellings of the lesson add 0 (rule 11): कोऽपि,

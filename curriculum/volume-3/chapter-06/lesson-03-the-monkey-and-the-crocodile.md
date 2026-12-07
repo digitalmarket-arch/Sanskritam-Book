@@ -989,7 +989,7 @@ exception to the perfect (*liṭo 'pavādaḥ*, Kāśikā; Laghukaumudī: *yajat
 [REF:ashtadhyayi 3.2.115]; [REF:kashika 3.2.118]; [REF:laghukaumudi on 3.2.118]. The Kāśikā's words:
 *bhūtānadyatana-parokṣe iti vartate / sma-śabde upapade bhūtānadyatana-parokṣe laṭ pratyayo bhavati /
 liṭo 'pavādaḥ / naḍena sma purādhīyate* (`jvkasixu.htm` l. 19033–19042); the Laghukaumudī, VLk 766
-(`varlghku.htm` l. 2579–2580). Apte s.v. स्म, quoted exactly: "a particle added to the present tense
+(`varlghku.htm` l. 2579–2580). Apte s.v. स्म, quoted exactly: "A particle added to the present tense
 of verbs (or to present participles) and giving them the sense of the past tense", with *bhāsurako
 nāma siṃhaḥ prativasati sma* (Pt. 1) [REF:apte1890 s.v. स्म]. Apte s.v. अस्ति: "Often used at the
 commencement of a tale or narrative in the sense of 'so it is', 'there', or merely as an

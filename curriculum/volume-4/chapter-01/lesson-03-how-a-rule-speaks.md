@@ -627,7 +627,7 @@ track).
 |---|---|---|---|---|---|
 | आदेशः | ādeśaḥ | /ɑːd̪eːɕɐh/ | substitute (in grammar); command | आदेश | ledger-new — m. a-stem, like रामः; what a rule puts in place of a sound or an ending: the nominative of a rule names it — Apte s.v. आदेशः 1 "An order, command", 5 "(Gram.) A substitute"; MW s.v. ādeśa |
 | पूर्वः | pūrvaḥ | /puːɾʋɐh/ | preceding, earlier; eastern | पूर्व, पहला | ledger-new — pron. adj. -र्वा -र्वम्; the पूर्वस्य of 1.1.66 — MW s.v. pūrva "… declined like a pron. when implying relative position"; "eastern" |
-| उत्तरः | uttaraḥ | /ut̪t̪ɐɾɐh/ | following, later; northern; n. उत्तरम् "answer" | उत्तर, बाद वाला | ledger-new — pron. adj. -रा -रम्; the उत्तरस्य of 1.1.67 — MW s.v. uttara "later, following …", "northern", n. "answer, reply"; Apte s.v. उत्तर "--रं 1 An answer, reply" |
+| उत्तरः | uttaraḥ | /ut̪t̪ɐɾɐh/ | following, later; northern; n. उत्तरम् "answer" | उत्तर, बाद वाला | ledger-new — pron. adj. -रा -रम्; the उत्तरस्य of 1.1.67 — MW s.v. uttara "later, following …", "northern", n. "answer, reply"; Apte s.v. उत्तर "-रं 1 An answer, reply" |
 | विधिः | vidhiḥ | /ʋid̪ʱih/ | operation (rule); method; fate | विधि | ledger-new — m. i-stem, like अग्निः; "operation (rule)" is the course's fixed English for the grammar term — MW s.v. vidhi "a rule, formula, injunction …", "a grammatical rule", "fate, destiny" |
 
 Three notes. पूर्वः and उत्तरः are pronominal adjectives: in some cells they decline like सर्वः

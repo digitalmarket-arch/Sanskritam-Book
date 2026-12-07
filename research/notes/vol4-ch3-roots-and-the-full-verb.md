@@ -1146,7 +1146,7 @@ the volume's last task (editor's ruling: §5 quotes Whitney §734 whole, and it 
 
 | देवनागरी | IAST | IPA | English | हिन्दी | gender / class | status | dictionary; why now |
 |---|---|---|---|---|---|---|---|
-| जयति | jayati | /d͡ʑɐjɐt̪i/ | conquers, prevails | जीतता है | verb, class 1, P. (fut. जेष्यति) | ledger-new (-; the noun जय owned V1) | Apte s.v. ji "1 P. (Ātm. when preceded by parā and vi)"; MW s.v. 1. ji "cl. 1. jáyati"; rule 8: a new lemma beside the noun |
+| जयति | jayati | /d͡ʑɐjɐt̪i/ | conquers, prevails | जीतता है | verb, class 1, P. (fut. जेष्यति) | ledger-new (-; the noun जय owned V1) | Apte s.v. ji "1 P. (Atm. when preceded, by parā and vi)"; MW s.v. 1. ji "cl. 1. jáyati"; rule 8: a new lemma beside the noun |
 | तरति | tarati | /t̪ɐɾɐt̪i/ | crosses | पार करता है | verb, class 1, P. (fut. तरिष्यति) | ledger-new (-) | Apte s.v. tṝ "1 P. (tarati …) 1 To cross over"; MW s.v. tṝ "cl. 1. P. (rarely Ā.) tárati"; the Kāśikā's first example under 7.3.84 |
 | हरति | harati | /ɦɐɾɐt̪i/ | takes away, carries | ले जाता है, हरता है | verb, class 1, P. here (Apte U.; fut. हरिष्यति) | ledger-new (-; हर V1 its agent-noun relative) | Apte s.v. hṛ "1 U. (harati-te, jahāra …)"; MW s.v. 1. hṛ "cl. 1. P. Ā."; taught in P only (v3.c03.l02's line: never mark हरते wrong) |
 | सीदति | sīdati | /siːd̪ɐt̪i/ | sits; sinks, despairs | बैठता है; डूबता/निराश होता है | verb, class 1, P. (stem by 7.3.78; fut. सत्स्यति ◐) | ledger-new (-) | Apte s.v. sad "1 P. … (sīdati, sanna)"; MW s.v. 2. sad "to sit down", "to sink down, sink into despondency or distress" (MW's 1. sad is "in comp. for sat"); the card's सद् → सीद |

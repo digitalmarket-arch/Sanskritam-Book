@@ -620,7 +620,7 @@ after a long vowel · written together.
 
 | देवनागरी | IAST | IPA | English | हिन्दी | Notes |
 |---|---|---|---|---|---|
-| दिक् | dik | /d̪ik/ | direction, quarter (of the sky) | दिशा | ledger-new — f.; stem दिश् (diś); rule 14: counted by its nominative; its faces दिक्, दिग्- (दिगपि); the consonant-stem declension is v4.c05; only the nominative is used — Apte s.v. दिश् f. "(Nom. sing. दिक्-ग्) A direction, cardinal point, point of the compass, quarter of the sky" |
+| दिक् | dik | /d̪ik/ | direction, quarter (of the sky) | दिशा | ledger-new — f.; stem दिश् (diś); rule 14: counted by its nominative; its faces दिक्, दिग्- (दिगपि); the consonant-stem declension is v4.c05; only the nominative is used — Apte s.v. दिश् f. "(Nom. sing. दिक्-ग्) 1 A direction, cardinal point, point of the compass, quarter of the sky" |
 | सम्यक् | samyak | /sɐmjɐk/ | properly, rightly, well | ठीक से, भली-भाँति | ledger-new — indeclinable (adverb); final क्: सम्यगवगच्छामि, सम्यक्पठसि — MW s.v. samyañc / samyak "correctly, truly, properly, fitly, in the right way or manner, well, duly"; Apte s.v. सम्यच्, ind. सम्यक् "Well, properly, rightly, correctly, truly" |
 | नाथः | nāthaḥ | /n̪ɑːt̪ʰɐh/ | protector, lord | स्वामी, रक्षक, नाथ | ledger-new — m. a-stem; in जगन्नाथः, a ◐ seam (§15 Step 6) — Apte s.v. नाथः "A lord, master, protector, leader" |
 | धीमान् | dhīmān | /d̪ʱiːmɑːn̪/ | wise, intelligent | बुद्धिमान् | ledger-new — adj., nominative (stem धीमत्); rule 14: counted by its m. nominative, used in the nominative only (its R6 card is c05.l01); final न् after a long vowel: धीमानपि, धीमान्बालकः — Apte s.v. धीमत् "Wise, intelligent, learned" |

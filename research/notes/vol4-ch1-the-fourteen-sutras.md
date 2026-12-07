@@ -456,7 +456,7 @@ voiced.)
 |---|---|---|---|---|---|---|---|
 | सूत्रम् | sūtram | /suːt̪ɾɐm/ | rule (in a grammar); thread | सूत्र | n. a-stem | ledger-new (owned.py: -) | Apte s.v. सूत्रं: "A thread …", 7 "A short rule or precept, an aphorism"; MW s.v. sūtra n. "a thread …" |
 | प्रत्याहारः | pratyāhāraḥ | /pɾɐt̪jɑːɦɑːɾɐh/ | abbreviation (in grammar: a sound and a marker naming a stretch of sounds); first sense "drawing back" | प्रत्याहार | m. a-stem | ledger-new (-) | Apte s.v. प्रत्याहारः 5 "(In gram.) The comprehension of several letters or affixes into one …"; MW s.v. pratyāhāra "a group of letters &c. so combined (as ac or hal in the ŚivaSūtras)" |
-| आदिः | ādiḥ | /ɑːd̪ih/ | beginning; (at a compound's end) "and so on" | आदि, आरम्भ | m. i-stem | ledger-new (-) | Apte s.v. आदि: "--दिः 1 Beginning, commencement"; MW s.v. ādi m. "beginning, commencement" |
+| आदिः | ādiḥ | /ɑːd̪ih/ | beginning; (at a compound's end) "and so on" | आदि, आरम्भ | m. i-stem | ledger-new (-) | Apte s.v. आदि: "-दिः 1 Beginning, commencement"; MW s.v. ādi m. "beginning, commencement" |
 | अन्त्यः | antyaḥ | /ɐn̪t̪jɐh/ | last, final | अन्तिम | adj. -न्त्या -न्त्यम् | ledger-new (-) | Apte s.v. अंत्य "Last, final (as a letter, word &c.)"; MW s.v. antya "last in place, in time, or in order" |
 | अक्षरम् | akṣaram | /ɐkʂɐɾɐm/ | syllable; written letter | अक्षर | n. a-stem | ledger-new (-) | MW s.v. akṣara n. "a syllable"; Apte s.v. अक्षर (n. senses: Pass C confirms "syllable"; the opened Apte lines show the adjective "imperishable" first) |
 
@@ -1189,7 +1189,7 @@ FACT beside it: Whitney §329d "The instr. ends later always in āis" [REF:whitn
 |---|---|---|---|---|---|---|---|
 | आदेशः | ādeśaḥ | /ɑːd̪eːɕɐh/ | substitute (in grammar); command | आदेश | m. a-stem | ledger-new (-) | Apte s.v. आदेशः 1 "An order, command", 5 "(Gram.) A substitute"; MW s.v. ādeśa (advice, instruction, precept …) |
 | पूर्वः | pūrvaḥ | /puːɾʋɐh/ | preceding, earlier; eastern | पूर्व, पहला | pron. adj. -र्वा -र्वम् | ledger-new (-) | MW s.v. pūrva "… declined like a pron. when implying relative position"; "eastern" |
-| उत्तरः | uttaraḥ | /ut̪t̪ɐɾɐh/ | following, later; northern; n. उत्तरम् "answer" | उत्तर, बाद वाला | pron. adj. -रा -रम् | ledger-new (-) | MW s.v. uttara "later, following …", "northern", n. "answer, reply"; Apte s.v. उत्तर "--रं 1 An answer, reply" |
+| उत्तरः | uttaraḥ | /ut̪t̪ɐɾɐh/ | following, later; northern; n. उत्तरम् "answer" | उत्तर, बाद वाला | pron. adj. -रा -रम् | ledger-new (-) | MW s.v. uttara "later, following …", "northern", n. "answer, reply"; Apte s.v. उत्तर "-रं 1 An answer, reply" |
 | विधिः | vidhiḥ | /ʋid̪ʱih/ | operation (rule); method; fate | विधि | m. i-stem | ledger-new (-) | MW s.v. vidhi (2) "a rule, formula, injunction …", "a grammatical rule", "fate, destiny" |
 
 (कार्यम् is owned (v2.c06.l03). पूर्वः's and उत्तरः's pronominal cells (पूर्वस्मिन्, पूर्वे) are

@@ -212,7 +212,7 @@ Caution printed with the card: the dual -े has look-alikes — the neuter फ�
 a-stem locative singular (फले "on the fruit"), the feminine बालिके like the vocative singular
 (हे बालिके), and the pronoun's f./n. ते like its masculine nominative plural (ते "they"): the
 sentence decides (द्वे फले — dual; वृक्षे — locative; हे बालिके — vocative; ते कपोताः —
-plural). उभ- is declined in the dual only (Apte s.v. उभ "used only in the dual"); its oblique
+plural). उभ- is declined in the dual only (Apte s.v. उभ "Used only in the dual"); its oblique
 cells (Whitney gives no paradigm for उभ; the cells are the a-stem dual's, as रामाभ्याम्, रामयोः: Apte s.v. उभ) are ◐ display.
 
 ### 0.F The roles map (l05 §15; plan §4.2 l05, corrected per 0.25)
@@ -982,7 +982,7 @@ numerals 1–10 nom./acc. in all genders ✓ (2 now included); 3du -तः, स�
 
 | देवनागरी | IAST | IPA | English | हिन्दी | gender / class | status |
 |---|---|---|---|---|---|---|
-| दाता | dātā | /d̪ɑːt̪ɑː/ | giver, donor | दाता, देनेवाला | m. ṛ-stem (agent, -आर्-) | ledger-new — Apte s.v. दातृ; MW s.v. dātṛ "a giver, donor"; Whitney's model (§373) |
+| दाता | dātā | /d̪ɑːt̪ɑː/ | giver, donor | दाता, देनेवाला | m. ṛ-stem (agent, -आर्-) | ledger-new — Apte s.v. दातृ; MW s.v. 1. dātṛ "a giver, donor"; Whitney's model (§373) |
 | कर्ता | kartā | /kɐɾt̪ɑː/ | doer, maker | कर्ता, करनेवाला | m. ṛ-stem (agent, -आर्-) | ledger-new — Apte s.v. कर्तृ; MW s.v. kartṛ "a doer, maker, agent"; the kāraka name itself (GLOSSARY since v1.c06.l03, never a ledger row: no double count) |
 | उभौ | ubhau | /ubʱɐu̯/ | both (f./n. उभे) | दोनों | pron. adj., dual only (rule 6) | ledger-new — Apte s.v. उभ "(Used only in the dual) Both"; MW s.v. ubha |
 | नयनम् | nayanam | /n̪ɐjɐn̪ɐm/ | eye | नयन, आँख | n. a-stem | ledger-new — Apte s.v. नयनं; MW s.v. nayana; its inner seam (ने + अनम्) is shown in c04.l01, not here |

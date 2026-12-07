@@ -602,14 +602,14 @@ regular verb), the three listed cells of अस् (आसम् आसीत्
 
 | देवनागरी | IAST | IPA | English | हिन्दी | Notes |
 |---|---|---|---|---|---|
-| प्रविशति | praviśati | /pɾɐʋiɕɐt̪i/ | enters | प्रवेश करता है, भीतर जाता है | ledger-new — verb, P., prefixed (प्र + विश-), its own lemma (ledger rule 9); imperfect प्राविशत्, the augment after the prefix; Hit 0.36's प्रविशन्ति is its 3pl — MW s.v. pra-√viś "to enter, go into, resort to (acc. or loc.)"; Apte s.v. विश् "c6 P. To enter" |
+| प्रविशति | praviśati | /pɾɐʋiɕɐt̪i/ | enters | प्रवेश करता है, भीतर जाता है | ledger-new — verb, P., prefixed (प्र + विश-), its own lemma (ledger rule 9); imperfect प्राविशत्, the augment after the prefix; Hit 0.36's प्रविशन्ति is its 3pl — MW s.v. pra-√viś "to enter, go into, resort to (acc. or loc.)"; Apte s.v. विश् "6 P. … 1 To enter" |
 | उपविशति | upaviśati | /upɐʋiɕɐt̪i/ | sits down | बैठता है | ledger-new — verb, P., prefixed (उप + विश-); imperfect उपाविशत् — MW s.v. upa-√viś "to sit down, take a seat … Hit."; the Hitopadeśa's *tatropaviṣṭāḥ* |
 | निर्गच्छति | nirgacchati | /n̪iɾgɐt͡ɕt͡ɕʰɐt̪i/ | goes out | बाहर निकलता है | ledger-new — verb, P., prefixed (निर् + गच्छ-); imperfect निरगच्छत्; "from" in the ablative (गृहात्) — MW s.v. nir-√gam "to go out, come forth … depart from (abl.)" |
-| अब्रवीत् | abravīt | /ɐbɾɐʋiːt̪/ | (he/she) said | (उसने) कहा, बोला | ledger-new (chunk, ledger rule 8) — the imperfect 3sg of √ब्रू (class 2; its system is v4.c03), used whole, 3sg only; its 3pl अब्रुवन् is an R4 word — Whitney §632; Apte s.v. ब्रू "c2 U."; Hit l. 474 *abravīt* |
+| अब्रवीत् | abravīt | /ɐbɾɐʋiːt̪/ | (he/she) said | (उसने) कहा, बोला | ledger-new (chunk, ledger rule 8) — the imperfect 3sg of √ब्रू (class 2; its system is v4.c03), used whole, 3sg only; its 3pl अब्रुवन् is an R4 word — Whitney §632; Apte s.v. ब्रू "2 U."; Hit l. 474 *abravīt* |
 | उवाच | uvāca | /uʋɑːt͡ɕɐ/ | (he/she) said | (उसने) कहा | ledger-new (chunk, ledger rule 8) — the perfect 3sg of √वच् (v4.c03), used whole, 3sg only — Whitney §800i; Apte s.v. वच्; Hit l. 431 *citragrīva uvāca* |
 | आह | āha | /ɑːɦɐ/ | (he/she) says; in stories also "said" | कहता है; कथा में "कहा" | ledger-new (chunk, ledger rule 8) — a defective perfect of √अह्, used with present value (v4.c03); 3sg only — Whitney §801a, §821c; Apte s.v. अह् "a defective verb preserved only in five forms … To say, speak"; Hit l. 531 *sampūjya āha* |
-| पुरा | purā | /puɾɑː/ | long ago, formerly | बहुत पहले, प्राचीन काल में | ledger-new — indeclinable; the storyteller's opening, with the imperfect (§17 line 1) — Apte s.v. पुरा "ind. In former times, formerly, of yore" |
-| अथ | atha | /ɐt̪ʰɐ/ | then; now (opening a scene) | तब, अब (दृश्य के आरम्भ में) | ledger-new — indeclinable; opens a sentence or a scene (§17 line 7) — Apte s.v. अथ "ind. A particle used at the beginning (of works) …" |
+| पुरा | purā | /puɾɑː/ | long ago, formerly | बहुत पहले, प्राचीन काल में | ledger-new — indeclinable; the storyteller's opening, with the imperfect (§17 line 1) — Apte s.v. पुरा "ind. 1 In former times, formerly, of yore" |
+| अथ | atha | /ɐt̪ʰɐ/ | then; now (opening a scene) | तब, अब (दृश्य के आरम्भ में) | ledger-new — indeclinable; opens a sentence or a scene (§17 line 7) — Apte s.v. अथ "ind. … 1 A particle used at the beginning (of works) …" |
 | ऋषिः | ṛṣiḥ | /r̩ʂih/ | seer, sage | ऋषि | **upgrade** — m. i-stem; ऋषि readable since v1.c04.l02, now in sentence dress, declined like अग्निः (v3.c02.l03); drilled, never counted (STYLE_GUIDE §8 rule 3) |
 
 Three notes. प्रविशति, उपविशति and निर्गच्छति count as their own lemmas (ledger rule 9),

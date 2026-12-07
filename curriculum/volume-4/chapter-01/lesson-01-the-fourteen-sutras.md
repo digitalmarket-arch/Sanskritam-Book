@@ -600,7 +600,7 @@ headword twice, at the end of the track).
 |---|---|---|---|---|---|
 | सूत्रम् | sūtram | /suːt̪ɾɐm/ | rule (in a grammar); thread | सूत्र | ledger-new — n. a-stem, like फलम्; the chapter's name — Apte s.v. सूत्रं: "A thread …", sense 7 "A short rule or precept, an aphorism"; MW s.v. sūtra n. "a thread …" |
 | प्रत्याहारः | pratyāhāraḥ | /pɾɐt̪jɑːɦɑːɾɐh/ | abbreviation (in grammar: a sound and a marker naming a stretch of sounds); first sense "drawing back" | प्रत्याहार | ledger-new — m. a-stem, like रामः; the day's tool — Apte s.v. प्रत्याहारः sense 5 "(In gram.) The comprehension of several letters or affixes into one …"; MW s.v. pratyāhāra "a group of letters &c. so combined (as ac or hal in the ŚivaSūtras)" |
-| आदिः | ādiḥ | /ɑːd̪ih/ | beginning; (at a compound's end) "and so on" | आदि, आरम्भ | ledger-new — m. i-stem, like अग्निः; the first word of 1.1.71 — Apte s.v. आदि: "--दिः 1 Beginning, commencement"; MW s.v. ādi m. "beginning, commencement" |
+| आदिः | ādiḥ | /ɑːd̪ih/ | beginning; (at a compound's end) "and so on" | आदि, आरम्भ | ledger-new — m. i-stem, like अग्निः; the first word of 1.1.71 — Apte s.v. आदि: "-दिः 1 Beginning, commencement"; MW s.v. ādi m. "beginning, commencement" |
 | अन्त्यः | antyaḥ | /ɐn̪t̪jɐh/ | last, final | अन्तिम | ledger-new — adj. अन्त्यः -न्त्या -न्त्यम्; in 1.1.71 and 1.3.3 — Apte s.v. अंत्य "Last, final (as a letter, word &c.)"; MW s.v. antya "last in place, in time, or in order" |
 | अक्षरम् | akṣaram | /ɐkʂɐɾɐm/ | syllable; written letter | अक्षर | ledger-new — n. a-stem, like फलम्; the recitation (§9 Drill 5) and §16's "how many syllables in इको यणचि?" — Apte s.v. अक्षर, the neuter: "(a) A letter of the alphabet … (b) a syllable"; MW s.v. akṣara n. "a syllable" |
 

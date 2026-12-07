@@ -562,7 +562,7 @@ in a place sentence). Four nouns that name places and three verbs that need them
 | देवनागरी | IAST | IPA | English | हिन्दी | Notes |
 |---|---|---|---|---|---|
 | तीरम् | tīram | /t̪iːɾɐm/ | bank, shore | तट, किनारा | n. a-stem; ledger-new; three words, one meaning, beside the owned कूल (v1.c02.l02) and तट (v1.c03.l03): तीरम् is the Hitopadeśa's own word (§4, §22); तीरे "on the bank", तीरात् "from the bank" (Apte s.v. तीरं; MW s.v. tīra) |
-| देशः | deśaḥ | /d̪eːɕɐh/ | country, place, region | देश, स्थान | m. a-stem; ledger-new; Apte "a place or spot in general"; कपोतः देशात् देशम् गच्छति "from place to place" (§13); the Hitopadeśa's word for "land" (§22) |
+| देशः | deśaḥ | /d̪eːɕɐh/ | country, place, region | देश, स्थान | m. a-stem; ledger-new; Apte "A place or spot in general"; कपोतः देशात् देशम् गच्छति "from place to place" (§13); the Hitopadeśa's word for "land" (§22) |
 | कूपः | kūpaḥ | /kuːpɐh/ | well | कुआँ | m. a-stem; ledger-new; कूपे पतति "falls into the well": the place reached (§8, §15); long ऊ (Apte s.v. कूपः) |
 | विवरम् | vivaram | /ʋiʋɐɾɐm/ | hole, burrow, hollow | बिल, छेद | n. a-stem (MW gives m. and n.; the course teaches n.); ledger-new; the serial's mouse lives in one (§17); two व, both /ʋ/ (Apte s.v. विवरं) |
 | पतति | patati | /pɐt̪ɐt̪i/ | falls; flies down, alights | गिरता है; नीचे उतरता है | verb, thematic; ledger-new; from a place: -आत् (वृक्षात् पतति); into a place: -े (कूपे पतति) (Apte s.v. पत्) |

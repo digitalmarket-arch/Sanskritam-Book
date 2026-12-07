@@ -18,6 +18,23 @@ All notable changes to the Sanskritam 2.0 curriculum. Format follows
   line-final hyphens stay as they are, because the space after them is meant: "a k- they
   inherited" (v2.c05.l01), "put -ए- inside" (v3.c03.l04), "माता- in C4" (v3.c05.l05) and "a
   thematic -अ- stem" (v4.c03.l02). No wording changed. The JSON exports are regenerated.
+- **Erratum, dictionary quotations in released lessons made word for word** (a sweep after the
+  v4.c04 review, whose citations rounds kept finding quotations of Monier-Williams and Apte that
+  were not verbatim). A script compared the 446 quotations that the released lessons and chapter
+  frames attribute to the two dictionaries with the local Cologne texts (Monier-Williams 1899,
+  Apte 1890) and with Whitney, and flagged 95. One reviewer decided each against the dictionary's
+  own record, and a second checked every decision again; they agreed on all 95. 55 were defects,
+  all minor; 40 were not dictionary quotations (the course's own glosses and translations) or
+  were already faithful. 111 fixes in 25 lessons and 10 fact bases, every copy of a quotation
+  changed with it: in Volume 3, Chapter 3, Apte's class numbers as the book prints them, not as
+  the digitization marks them ("1 P.", not "c1 P.", in 21 quotations); sense numbers that a
+  quotation had dropped restored ("Slowly, gently, quietly. 2 Gradually …"); words left out inside
+  a quotation marked with "…"; Apte's capital at the start of a sense kept ("A quadruped, an
+  animal in general"); Apte's "A." for the ātmanepada (v4.c04.l02, s.v. āloc) and his single dash
+  in "-दिः" and "-रं" (v4.c01); Monier-Williams's homograph number (1. dātṛ) and his ˚ (m˚,
+  "method", in his definition of the padapāṭha, v3.c04.l04 and v3.c04.l05); and Apte's
+  misprint "conbination" under सन्धिः, marked [sic]. No correction changes what a lesson teaches.
+  The JSON exports are regenerated.
 
 ## [0.22.0] — 2026-12-06
 

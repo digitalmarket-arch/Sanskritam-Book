@@ -360,7 +360,7 @@ centre, with a role-play drill; §17 the serial. Six steps for §8:
 
 | देवनागरी | IAST | IPA | English | हिन्दी | gender / class | status | Check |
 |---|---|---|---|---|---|---|---|
-| स्वयम् | svayam | /sʋɐjɐm/ | oneself, by oneself (any person) | स्वयं, ख़ुद | indeclinable | ledger-new | Apte s.v. स्वयम् "ind. Oneself, in one's own person (used reflexively…)"; Whitney §513a "isolated and uninflected … *self, own self* … along with words of all persons and numbers"; rule 6 ("its only form") |
+| स्वयम् | svayam | /sʋɐjɐm/ | oneself, by oneself (any person) | स्वयं, ख़ुद | indeclinable | ledger-new | Apte s.v. स्वयम् "ind. 1 Oneself, in one's own person (used reflexively…)"; Whitney §513a "isolated and uninflected … *self, own self* … along with words of all persons and numbers"; rule 6 ("its only form") |
 | सखा | sakhā | /sɐkʰɑː/ | friend (male) | मित्र, सखा | m., irregular i-stem (सखि) | ledger-new (rule 14) | Apte s.v. सखि; MW *sakhi*; Whitney §343a; Hit *sakhe* l. 472 |
 | स्नेहः | snehaḥ | /sn̪eːɦɐh/ | affection, love, fondness | स्नेह, प्रेम | m. a-stem | ledger-new | Apte s.v. स्नेहः "Affection"; MW *sneha* |
 | विश्वासः | viśvāsaḥ | /ʋiɕʋɑːsɐh/ | trust, confidence (in: loc.) | विश्वास, भरोसा | m. a-stem | ledger-new | Apte s.v. विश्वासः "Trust, confidence, faith"; MW *vi-śvāsa* "confidence, trust … in (loc. gen. instr. …)" |
@@ -643,7 +643,7 @@ joined-text, spaced-review] · media (planned): images `v3c05l02-tad-table.svg`,
 |---|---|---|---|---|---|---|---|
 | अयम् | ayam | /ɐjɐm/ | this (m.; f. इयम्, n. इदम्) | यह | pron. (इदम्) | ledger-new (rule 6: m. nom. sg.) | Apte s.v. इदम् "This here" (अयम् m., इयम् f., इदम् n.); MW *idam* (*ayam, iyam, idam*); Whitney §501 |
 | यः | yaḥ | /jɐh/ | who, which (relative; f. या, n. यत्) | जो | rel. pron. (यद्) | ledger-new | Apte s.v. यद् "(Nom. sing. m. यः, f. या, n. यत्-द्) The relative pronoun"; Whitney §§508–509 |
-| अन्यः | anyaḥ | /ɐn̪jɐh/ | other, another (n. अन्यत्) | अन्य, दूसरा | pron. adj. -न्या -न्यत् | ledger-new | Apte s.v. अन्य "[अन्यः, ˚न्यस्मै …; n. अन्यत्] Another"; Whitney §523 |
+| अन्यः | anyaḥ | /ɐn̪jɐh/ | other, another (n. अन्यत्) | अन्य, दूसरा | pron. adj. -न्या -न्यत् | ledger-new | Apte s.v. अन्य "[… अन्यः, न्यस्मै …; n. अन्यत् &c.] 1 Another"; Whitney §523 |
 | परः | paraḥ | /pɐɾɐh/ | other, another; stranger; further | पराया, दूसरा | adj. -रा -रम् (D25) | ledger-new | Apte s.v. पर "(Declined optionally like a pronoun …)"; Hit 1.71 *paro vā* |
 | कश्चित् | kaścit | /kɐɕt͡ɕit̪/ | someone, a certain (one) | कोई | indef. (f. काचित्, n. किञ्चित्) | ledger-new (rule 15) | Whitney §507; MW under *ka* (no own headword: plan G19) |
 | कदाचित् | kadācit | /kɐd̪ɑːt͡ɕit̪/ | once, at some time; sometimes | कभी, एक बार | indeclinable | ledger-new (rule 15) | Whitney §1103b *kadācid divase*; MW under *kadā* |

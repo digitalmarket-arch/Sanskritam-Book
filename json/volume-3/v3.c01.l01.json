@@ -168,7 +168,7 @@
       "index": 14,
       "name": "Vocabulary",
       "anchor": "14-vocabulary",
-      "markdown": "शब्दावली — 7 ledger-new · 1 upgrade · ledger 360 → 367. Counts are reconciled at review,\nas always. Audio: 🔊 `planned:assets/audio/volume-3/v3c01l01-endings-drill.mp3` (each\nheadword in its two cells, doer then done-to).\n\ncells drilled: 14\n\nThe fourteen cells are the two cases of रामः, फलम्, कः, किम्, सः and तत् — twelve — plus\nमाम् and त्वाम्. No cell counts in the ledger: every form of a taught table belongs to its\nlemma (STYLE_GUIDE §8, rule 7). `vocabulary_count` is 8 — the seven ledger-new rows and the\none upgrade row.\n\n| देवनागरी | IAST | IPA | English | हिन्दी | Notes |\n|---|---|---|---|---|---|\n| मृगः | mṛgaḥ | /mr̩gɐh/ | deer; wild animal | हिरन, मृग; वन-पशु | ledger-new — m. a-stem; done-to मृगम्; Apte s.v. मृगः \"a quadruped, an animal in general\"; MW s.v. mṛga \"a forest animal … (esp.) a deer\" [REF:apte1890 s.v. मृगः] [REF:monierwilliams1899 s.v. mṛga]; syllabic ऋ, §10 |\n| व्याधः | vyādhaḥ | /ʋjɑːd̪ʱɐh/ | hunter | बहेलिया, शिकारी | ledger-new — m. a-stem; the serial's hunter (§17); Apte s.v. व्याधः \"a hunter, fowler\" [REF:apte1890 s.v. व्याधः] [REF:monierwilliams1899 s.v. vyādha]; breathy dental ध |\n| कपोतः | kapotaḥ | /kɐpoːt̪ɐh/ | dove, pigeon | कबूतर | ledger-new — m. a-stem; the serial's dove; Apte s.v. कपोतः \"a dove, pigeon\" [REF:apte1890 s.v. कपोतः] [REF:monierwilliams1899 s.v. kapota]; ओ long and pure |\n| मार्गः | mārgaḥ | /mɑːɾgɐh/ | path, road, way | मार्ग, रास्ता | ledger-new — m. a-stem; the road the hunter leaves; Apte s.v. मार्गः \"a way, road, path\" [REF:apte1890 s.v. मार्गः] [REF:monierwilliams1899 s.v. mārga] |\n| नयति | nayati | /n̪ɐjɐt̪i/ | leads, carries — takes two accusatives | ले जाता है | ledger-new — verb, thematic, cited in the 3sg, rule 8; नयामि, नयसि built by the v2.c04 pattern; Apte s.v. नी \"one of the roots that govern two accusatives\" [REF:apte1890 s.v. नी]; [REF:whitney1889 §277] |\n| पृच्छति | pṛcchati | /pr̩t͡ɕt͡ɕʰɐt̪i/ | asks — takes two accusatives | पूछता है | ledger-new — verb, thematic; the one asked and the thing asked both in -म्, §15 Step 5; Apte s.v. प्रच्छ् \"to ask, question\" [REF:apte1890 s.v. प्रच्छ्]; [REF:whitney1889 §277]; the च्छ knot, §10 |\n| त्यजति | tyajati | /t̪jɐd͡ʑɐt̪i/ | leaves, abandons | छोड़ता है, त्यागता है | ledger-new — verb, thematic; not मुञ्चति \"releases\" (§13); Apte s.v. त्यज् \"to leave (in all senses), abandon, quit\" [REF:apte1890 s.v. त्यज्] |\n| ग्रामः | grāmaḥ | /gɾɑːmɐh/ | village | गाँव | **upgrade** — ग्राम readable since v1.c05.l04; returns in sentence dress, the goal ग्रामम्, rule 3; drilled, never counted |\n\nReview words in sentence dress, no rows: रामः, देवः, फलम्, छात्रः, विद्यालयः, शिष्यः,\nगुरुः, मूषकः, सिंहः, जालम्, वृक्षः, पुस्तकम्, जलम्, वनम्; the verbs पश्यति, गच्छति, पठति,\nखादति, पिबति, गृह्णाति, मुञ्चति. The askers कः and किम् and the answers सः and तत् are owned\n(v1.c02.l06, v1.c05.l01, v1.c06.l03, v1.c05.l01); कम्, तम् and त्वाम् are cells of owned\nlemmas and add nothing; माम्, a whole-word chunk since v2.c06.l02, is now a cell. Grammar\nterms on display, not ledger words: प्रथमा, द्वितीया, तृतीया, चतुर्थी, पञ्चमी, षष्ठी,\nसप्तमी, सम्बोधनम्, कर्ता, कर्म, कारकम्, विभक्तिः — GLOSSARY, §27."
+      "markdown": "शब्दावली — 7 ledger-new · 1 upgrade · ledger 360 → 367. Counts are reconciled at review,\nas always. Audio: 🔊 `planned:assets/audio/volume-3/v3c01l01-endings-drill.mp3` (each\nheadword in its two cells, doer then done-to).\n\ncells drilled: 14\n\nThe fourteen cells are the two cases of रामः, फलम्, कः, किम्, सः and तत् — twelve — plus\nमाम् and त्वाम्. No cell counts in the ledger: every form of a taught table belongs to its\nlemma (STYLE_GUIDE §8, rule 7). `vocabulary_count` is 8 — the seven ledger-new rows and the\none upgrade row.\n\n| देवनागरी | IAST | IPA | English | हिन्दी | Notes |\n|---|---|---|---|---|---|\n| मृगः | mṛgaḥ | /mr̩gɐh/ | deer; wild animal | हिरन, मृग; वन-पशु | ledger-new — m. a-stem; done-to मृगम्; Apte s.v. मृगः \"A quadruped, an animal in general\"; MW s.v. mṛga \"a forest animal … (esp.) a deer\" [REF:apte1890 s.v. मृगः] [REF:monierwilliams1899 s.v. mṛga]; syllabic ऋ, §10 |\n| व्याधः | vyādhaḥ | /ʋjɑːd̪ʱɐh/ | hunter | बहेलिया, शिकारी | ledger-new — m. a-stem; the serial's hunter (§17); Apte s.v. व्याधः \"a hunter, fowler\" [REF:apte1890 s.v. व्याधः] [REF:monierwilliams1899 s.v. vyādha]; breathy dental ध |\n| कपोतः | kapotaḥ | /kɐpoːt̪ɐh/ | dove, pigeon | कबूतर | ledger-new — m. a-stem; the serial's dove; Apte s.v. कपोतः \"A dove, pigeon\" [REF:apte1890 s.v. कपोतः] [REF:monierwilliams1899 s.v. kapota]; ओ long and pure |\n| मार्गः | mārgaḥ | /mɑːɾgɐh/ | path, road, way | मार्ग, रास्ता | ledger-new — m. a-stem; the road the hunter leaves; Apte s.v. मार्गः \"A way, road, path\" [REF:apte1890 s.v. मार्गः] [REF:monierwilliams1899 s.v. mārga] |\n| नयति | nayati | /n̪ɐjɐt̪i/ | leads, carries — takes two accusatives | ले जाता है | ledger-new — verb, thematic, cited in the 3sg, rule 8; नयामि, नयसि built by the v2.c04 pattern; Apte s.v. नी \"One of the roots that govern two accusatives\" [REF:apte1890 s.v. नी]; [REF:whitney1889 §277] |\n| पृच्छति | pṛcchati | /pr̩t͡ɕt͡ɕʰɐt̪i/ | asks — takes two accusatives | पूछता है | ledger-new — verb, thematic; the one asked and the thing asked both in -म्, §15 Step 5; Apte s.v. प्रच्छ् \"To ask, question\" [REF:apte1890 s.v. प्रच्छ्]; [REF:whitney1889 §277]; the च्छ knot, §10 |\n| त्यजति | tyajati | /t̪jɐd͡ʑɐt̪i/ | leaves, abandons | छोड़ता है, त्यागता है | ledger-new — verb, thematic; not मुञ्चति \"releases\" (§13); Apte s.v. त्यज् \"To leave (in all senses), abandon, quit\" [REF:apte1890 s.v. त्यज्] |\n| ग्रामः | grāmaḥ | /gɾɑːmɐh/ | village | गाँव | **upgrade** — ग्राम readable since v1.c05.l04; returns in sentence dress, the goal ग्रामम्, rule 3; drilled, never counted |\n\nReview words in sentence dress, no rows: रामः, देवः, फलम्, छात्रः, विद्यालयः, शिष्यः,\nगुरुः, मूषकः, सिंहः, जालम्, वृक्षः, पुस्तकम्, जलम्, वनम्; the verbs पश्यति, गच्छति, पठति,\nखादति, पिबति, गृह्णाति, मुञ्चति. The askers कः and किम् and the answers सः and तत् are owned\n(v1.c02.l06, v1.c05.l01, v1.c06.l03, v1.c05.l01); कम्, तम् and त्वाम् are cells of owned\nlemmas and add nothing; माम्, a whole-word chunk since v2.c06.l02, is now a cell. Grammar\nterms on display, not ledger words: प्रथमा, द्वितीया, तृतीया, चतुर्थी, पञ्चमी, षष्ठी,\nसप्तमी, सम्बोधनम्, कर्ता, कर्म, कारकम्, विभक्तिः — GLOSSARY, §27."
     },
     {
       "index": 15,
@@ -256,7 +256,7 @@
       "ipa": "/mr̩gɐh/",
       "en": "deer; wild animal",
       "hi": "हिरन, मृग; वन-पशु",
-      "notes": "ledger-new — m. a-stem; done-to मृगम्; Apte s.v. मृगः \"a quadruped, an animal in general\"; MW s.v. mṛga \"a forest animal … (esp.) a deer\" [REF:apte1890 s.v. मृगः] [REF:monierwilliams1899 s.v. mṛga]; syllabic ऋ, §10"
+      "notes": "ledger-new — m. a-stem; done-to मृगम्; Apte s.v. मृगः \"A quadruped, an animal in general\"; MW s.v. mṛga \"a forest animal … (esp.) a deer\" [REF:apte1890 s.v. मृगः] [REF:monierwilliams1899 s.v. mṛga]; syllabic ऋ, §10"
     },
     {
       "deva": "व्याधः",
@@ -272,7 +272,7 @@
       "ipa": "/kɐpoːt̪ɐh/",
       "en": "dove, pigeon",
       "hi": "कबूतर",
-      "notes": "ledger-new — m. a-stem; the serial's dove; Apte s.v. कपोतः \"a dove, pigeon\" [REF:apte1890 s.v. कपोतः] [REF:monierwilliams1899 s.v. kapota]; ओ long and pure"
+      "notes": "ledger-new — m. a-stem; the serial's dove; Apte s.v. कपोतः \"A dove, pigeon\" [REF:apte1890 s.v. कपोतः] [REF:monierwilliams1899 s.v. kapota]; ओ long and pure"
     },
     {
       "deva": "मार्गः",
@@ -280,7 +280,7 @@
       "ipa": "/mɑːɾgɐh/",
       "en": "path, road, way",
       "hi": "मार्ग, रास्ता",
-      "notes": "ledger-new — m. a-stem; the road the hunter leaves; Apte s.v. मार्गः \"a way, road, path\" [REF:apte1890 s.v. मार्गः] [REF:monierwilliams1899 s.v. mārga]"
+      "notes": "ledger-new — m. a-stem; the road the hunter leaves; Apte s.v. मार्गः \"A way, road, path\" [REF:apte1890 s.v. मार्गः] [REF:monierwilliams1899 s.v. mārga]"
     },
     {
       "deva": "नयति",
@@ -288,7 +288,7 @@
       "ipa": "/n̪ɐjɐt̪i/",
       "en": "leads, carries — takes two accusatives",
       "hi": "ले जाता है",
-      "notes": "ledger-new — verb, thematic, cited in the 3sg, rule 8; नयामि, नयसि built by the v2.c04 pattern; Apte s.v. नी \"one of the roots that govern two accusatives\" [REF:apte1890 s.v. नी]; [REF:whitney1889 §277]"
+      "notes": "ledger-new — verb, thematic, cited in the 3sg, rule 8; नयामि, नयसि built by the v2.c04 pattern; Apte s.v. नी \"One of the roots that govern two accusatives\" [REF:apte1890 s.v. नी]; [REF:whitney1889 §277]"
     },
     {
       "deva": "पृच्छति",
@@ -296,7 +296,7 @@
       "ipa": "/pr̩t͡ɕt͡ɕʰɐt̪i/",
       "en": "asks — takes two accusatives",
       "hi": "पूछता है",
-      "notes": "ledger-new — verb, thematic; the one asked and the thing asked both in -म्, §15 Step 5; Apte s.v. प्रच्छ् \"to ask, question\" [REF:apte1890 s.v. प्रच्छ्]; [REF:whitney1889 §277]; the च्छ knot, §10"
+      "notes": "ledger-new — verb, thematic; the one asked and the thing asked both in -म्, §15 Step 5; Apte s.v. प्रच्छ् \"To ask, question\" [REF:apte1890 s.v. प्रच्छ्]; [REF:whitney1889 §277]; the च्छ knot, §10"
     },
     {
       "deva": "त्यजति",
@@ -304,7 +304,7 @@
       "ipa": "/t̪jɐd͡ʑɐt̪i/",
       "en": "leaves, abandons",
       "hi": "छोड़ता है, त्यागता है",
-      "notes": "ledger-new — verb, thematic; not मुञ्चति \"releases\" (§13); Apte s.v. त्यज् \"to leave (in all senses), abandon, quit\" [REF:apte1890 s.v. त्यज्]"
+      "notes": "ledger-new — verb, thematic; not मुञ्चति \"releases\" (§13); Apte s.v. त्यज् \"To leave (in all senses), abandon, quit\" [REF:apte1890 s.v. त्यज्]"
     },
     {
       "deva": "ग्रामः",

@@ -223,7 +223,7 @@ two more old friends back on duty and two honest word-pairs.
 ### The set — ten words on duty
 
 **परिवारः** (parivāraḥ) "family" is the container: classically "the circle around one" —
-परि "around": Apte's "train, retinue, attendants or followers collectively", Monier-Williams's
+परि "around": Apte's "Train, retinue, attendants or followers collectively", Monier-Williams's
 "surroundings, train, suite, dependants, followers"; "family" is its present-day sense
 [REF:apte1890 s.v. परिवार] [REF:monierwilliams1899 s.v. parivāra]. Inside it: **माता** (mātā) and **पिता** (pitā) — mother back
 from v1.c01.l04, father first met with the story cast in v1.c03.l05 and starting full

@@ -994,7 +994,7 @@ it, with "guṇa *secondary quality*" and "vṛddhi *growth, increment*" (plan �
 | आगमः | āgamaḥ | /ɑːgɐmɐh/ | augment (in grammar); arrival; (tradition) authoritative text | आगम | m. a-stem | ledger-new (-) | MW s.v. āgama "arrival, coming", "a traditional doctrine …", "a grammatical augment … Pāṇ. Comm."; Apte s.v. आगमः 1 "Coming, arrival" |
 | वृद्धिः | vṛddhiḥ | /ʋr̩d̪d̪ʱih/ | growth, increase; (gram.) vṛddhi | वृद्धि, बढ़ोतरी | f. i-stem (✓ nom./acc./instr.) | ledger-new (-) | MW s.v. 2. vṛddhi "growth, increase …", "the second modification or increase of vowels … Pāṇ."; Apte s.v. वृद्धिः 1 "Growth, increase"; Hit *artha-vṛddhiḥ karaṇīyā* (`hitop_u.htm` line 1346) |
 | हानिः | hāniḥ | /ɦɑːn̪ih/ | loss, decrease | हानि, घाटा | f. i-stem (✓ nom./acc./instr.) | ledger-new (-) | MW s.v. hāni "decrease, diminution", "damage, loss"; Apte s.v. हानिः 2 "Loss, failure" (the antonym the learner needs for वृद्धिः) |
-| कोपः | kopaḥ | /koːpɐh/ | anger | क्रोध, कोप | m. a-stem | ledger-new (-) | MW s.v. kopa "passion, wrath, anger, rage … sa-kopam 'angrily', Pañcat.; Hit."; Apte s.v. कोपः 1 "Anger, wrath"; Hit *siṃhaḥ sakopam āha* (line 2048); DCS 22 tokens (rule 22) |
+| कोपः | kopaḥ | /koːpɐh/ | anger | क्रोध, कोप | m. a-stem | ledger-new (-) | MW s.v. kopa "passion, wrath, anger, rage … sa-kopam, 'angrily', Pañcat.; Hit."; Apte s.v. कोपः 1 "Anger, wrath"; Hit *siṃhaḥ sakopam āha* (line 2048); DCS 22 tokens (rule 22) |
 | गुणः | guṇaḥ | /guɳɐh/ | quality; (gram.) guṇa | गुण | m. a-stem | **upgrade** (V1 गुण "quality, strand", v1.c03.l03): `vocabulary_count` only | MW s.v. guṇa "a single thread or strand …"; the term defined today (1.1.2) |
 
 **§14 line:** "Ledger 527 → 532 (5 ledger-new; गुणः an upgrade row). Cells drilled: 3 (अगच्छत्,

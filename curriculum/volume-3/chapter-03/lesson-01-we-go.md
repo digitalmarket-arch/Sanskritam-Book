@@ -582,13 +582,13 @@ endings in today's table; lesson 2 names the families.
 
 | देवनागरी | IAST | IPA | English | हिन्दी | Notes |
 |---|---|---|---|---|---|
-| धावति | dhāvati | /d̪ʱɑːʋɐt̪i/ | runs | दौड़ता है | ledger-new — verb, P., stem धाव-; the 1.x book's running verb, restored; read again in v3.c06.l02; the Hitopadeśa frame's hunter *dhāvito* (prose after Hit 1.36) — Apte s.v. धाव् "c1 P. To run" |
-| क्रीडति | krīḍati | /kɾiːɖɐt̪i/ | plays | खेलता है | ledger-new — verb, P., stem क्रीड-; Whitney's own example of the a-class stem (§734: क्रीड from √क्रीड्) — Apte s.v. क्रीड् "c1 P. To play, amuse oneself" |
-| रक्षति | rakṣati | /ɾɐkʂɐt̪i/ | protects, guards | रक्षा करता है | ledger-new — verb, P., stem रक्ष-; returns in lesson 4's serial; the Hitopadeśa's word (Hit 1.42) — Apte s.v. रक्ष् "c1 P. To protect, guard" |
-| स्मरति | smarati | /smɐɾɐt̪i/ | remembers | याद करता है | ledger-new — verb, P., stem स्मर-; takes the accusative of what is remembered (गुरुम् स्मरामः); returns in lesson 4's serial — Apte s.v. स्मृ "c1 P. … To remember" |
-| चिन्तयति | cintayati | /t͡ɕin̪t̪ɐjɐt̪i/ | thinks, reflects | सोचता है | ledger-new — verb, P. (stem चिन्तय-, given); Apte marks it U., taking both families; the course teaches its P. forms only; the Hitopadeśa frame's hunter thinks with this verb (prose after Hit 1.36) — Apte s.v. चिन्त् "c10 U. To think, consider" |
-| भ्रमति | bhramati | /bʱɾɐmɐt̪i/ | wanders, roams | घूमता है | ledger-new — verb, P., stem भ्रम-; Apte also gives a second present stem (§22) — Apte s.v. भ्रम् "c1 c4 P. … To roam or wander about" |
-| नृत्यति | nṛtyati | /n̪r̩t̪jɐt̪i/ | dances | नाचता है | ledger-new — verb, P. (stem नृत्य-, given); its -य- belongs to the stem, and the endings are today's; the classes of stems are v4.c03's — Apte s.v. नृत् "c4 P. (nṛtyati) To dance" |
+| धावति | dhāvati | /d̪ʱɑːʋɐt̪i/ | runs | दौड़ता है | ledger-new — verb, P., stem धाव-; the 1.x book's running verb, restored; read again in v3.c06.l02; the Hitopadeśa frame's hunter *dhāvito* (prose after Hit 1.36) — Apte s.v. धाव् "1 P. … 1 (a) To run" |
+| क्रीडति | krīḍati | /kɾiːɖɐt̪i/ | plays | खेलता है | ledger-new — verb, P., stem क्रीड-; Whitney's own example of the a-class stem (§734: क्रीड from √क्रीड्) — Apte s.v. क्रीड् "1 P. … 1 To play, amuse oneself" |
+| रक्षति | rakṣati | /ɾɐkʂɐt̪i/ | protects, guards | रक्षा करता है | ledger-new — verb, P., stem रक्ष-; returns in lesson 4's serial; the Hitopadeśa's word (Hit 1.42) — Apte s.v. रक्ष् "1 P. … 1 To protect, guard" |
+| स्मरति | smarati | /smɐɾɐt̪i/ | remembers | याद करता है | ledger-new — verb, P., stem स्मर-; takes the accusative of what is remembered (गुरुम् स्मरामः); returns in lesson 4's serial — Apte s.v. स्मृ "1 P. … 1 (a) To remember" |
+| चिन्तयति | cintayati | /t͡ɕin̪t̪ɐjɐt̪i/ | thinks, reflects | सोचता है | ledger-new — verb, P. (stem चिन्तय-, given); Apte marks it U., taking both families; the course teaches its P. forms only; the Hitopadeśa frame's hunter thinks with this verb (prose after Hit 1.36) — Apte s.v. चिन्त् "10 U. … 1 To think, consider" |
+| भ्रमति | bhramati | /bʱɾɐmɐt̪i/ | wanders, roams | घूमता है | ledger-new — verb, P., stem भ्रम-; Apte also gives a second present stem (§22) — Apte s.v. भ्रम् "1 4 P. … 1 To roam or wander about" |
+| नृत्यति | nṛtyati | /n̪r̩t̪jɐt̪i/ | dances | नाचता है | ledger-new — verb, P. (stem नृत्य-, given); its -य- belongs to the stem, and the endings are today's; the classes of stems are v4.c03's — Apte s.v. नृत् "4 P. (nṛtyati …) 1 To dance" |
 
 Two notes. Every one of the seven goes exactly like गच्छति: धावामि, धावामः, धावथ, धावन्ति;
 चिन्तयामि, चिन्तयामः, चिन्तयन्ति — the stem is given, ending in अ, and the table does the rest.
@@ -1128,8 +1128,8 @@ orders hold the same nine cells. The trap is only the numbering (§12, mistake 5
 **Stems are given.** The seven headwords' stems (धाव-, क्रीड-, रक्ष-, स्मर-, चिन्तय-, भ्रम-,
 नृत्य-) are given whole. Their classes — 1, 4 and 10 — and how a stem is made from a root are
 v4.c03's; say so in one line if a learner asks why नृत्य- has a य and धाव- has none. Apte gives
-भ्रमति also as भ्राम्यति (s.v. भ्रम् "c1 c4 P."); the course teaches भ्रमति only and does not
-mark भ्राम्यति wrong. Apte marks चिन्त् "c10 U.": the course teaches चिन्तयति in today's family
+भ्रमति also as भ्राम्यति (s.v. भ्रम् "1 4 P."); the course teaches भ्रमति only and does not
+mark भ्राम्यति wrong. Apte marks चिन्त् "10 U.": the course teaches चिन्तयति in today's family
 only.
 
 **The R4 policy.** The five R4 words are the only cells of शृणोति, जानाति, गृह्णाति, स्वपिति,

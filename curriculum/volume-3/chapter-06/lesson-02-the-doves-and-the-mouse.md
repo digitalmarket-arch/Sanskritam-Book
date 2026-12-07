@@ -576,7 +576,7 @@ start of the track).
 
 | देवनागरी | IAST | IPA | English | हिन्दी | Notes |
 |---|---|---|---|---|---|
-| सुहृत् | suhṛt | /suɦr̩t̪/ | friend | मित्र, सुहृद् | ledger-new (rule 14) — m., a consonant stem, stem सुहृद्; the nominative and the vocative सुहृत् are yours to produce, its other cells are recognition only (consonant stems, v4.c05); in sentence 4 inside प्रियसुहृत्, joined प्रियसुहृन्मे; MW s.v. suhṛd "a friend, ally"; Apte, the compound -hṛda under सु: "(m.) 1 a friend … 2 an ally" |
+| सुहृत् | suhṛt | /suɦr̩t̪/ | friend | मित्र, सुहृद् | ledger-new (rule 14) — m., a consonant stem, stem सुहृद्; the nominative and the vocative सुहृत् are yours to produce, its other cells are recognition only (consonant stems, v4.c05); in sentence 4 inside प्रियसुहृत्, joined प्रियसुहृन्मे; MW s.v. suhṛd "a friend, ally"; Apte, the compound -hṛda under सु: "(-m.) 1 a friend … 2 an ally" |
 | बन्धनम् | bandhanam | /bɐn̪d̪ʱɐn̪ɐm/ | a bond, a tie | बन्धन | ledger-new — n., a-stem; Apte s.v. बंधन, sense 3: "A bond, tie"; MW s.v. bandhana; in sentence 8, बन्धनानि "the bonds" |
 | नाना | nānā | /n̪ɑːn̪ɑː/ | various, of many kinds | तरह-तरह के, नाना | ledger-new — indeclinable, used as the first member of compounds; Apte s.v. नाना: "(Used as an adjective at the beginning of comp.) Manifold, various, sundry"; MW s.v. nānā; in sentence 1, नानादिग्देशात् "from lands in every direction" |
 | शाल्मली | śālmalī | /ɕɑːlmɐliː/ | silk-cotton tree | सेमल का पेड़ | ledger-new — f., ī-stem, declined like नदी; Apte s.v. शाल्मली: "The silk-cotton tree"; MW s.v. śālmalī; in sentence 1, शाल्मलीतरुः |
@@ -1462,7 +1462,7 @@ reads the cue, not the English spelling.
   drafting); §15's साहाय्यम् paragraph against Apte s.v. सहायः and साहाय्यं, MW s.v. sahāya and
   sāhāyya, `mbh_01_u.htm` l. 18019 and `vispancu.htm` l. 2041; the labels' Whitney §1111;
   the headwords against Apte and MW as §14 cites them (Apte s.v. बंधन sense 3, नाना, शाल्मली quoted
-  at drafting; the सुहृत् entry, Apte's compound -hṛda under सु, quoted at review: "(m.) 1 a friend …
+  at drafting; the सुहृत् entry, Apte's compound -hṛda under सु, quoted at review: "(-m.) 1 a friend …
   2 an ally"). **Settled:** H8 prints *bandhanāni chinnāni*; by 6.1.73 छे च a
   short final vowel before छ doubles it in full sandhi (बन्धनानि च्छिन्नानि), so the e-text leaves
   this seam unjoined, like महान् जम्बूपादपः; §22 says so in one line with the sūtra number, and

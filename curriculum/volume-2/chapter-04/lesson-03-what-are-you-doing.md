@@ -957,7 +957,7 @@ narrator reads the cue, not the English spelling.
   transliteration spot checks.
 - **Verification flags for Pass C:** करोमि/करोषि/करोति forms and the senses "does, makes,
   prepares, performs" against [REF:apte1890 s.v. कृ] (verified: Apte lists to do, to make,
-  to prepare, to perform, and "to cook (as food) as in कृतान्नम्", which supports the gloss
+  to prepare, to perform, and "To cook (as food) as in कृतान्नं", which supports the gloss
   "making food" for माता अन्नम् करोति; प्रश्नम् करोति (§17) is not listed there, so §4 and
   §17 make no idiom claim for it, and §13 frames अन्नम् करोति as plain verb + object);
   संस्कृतम् = सम् + कृ "put together, perfected" (§4)
