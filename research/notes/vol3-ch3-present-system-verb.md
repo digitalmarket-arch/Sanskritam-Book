@@ -1430,7 +1430,7 @@ standing monthly line, verbatim (0.30).
 **§4 (TRADITION):** the ten lakāras of the Laghukaumudī (Assembly 3) [REF:laghukaumudi on
 3.4.69]; the person and family names (0.1, 0.9); the thread-verse loci (0.27). **§5 (FACT):** a
 present *system* — four sets of forms (two tenses, two moods) made from one present stem
-(गच्छ-, लभ-), Whitney §§599–600 ("the present-system, or system of forms coming from the
+(गच्छ-, लभ-), Whitney §§599–600 ("The present-system, or system of forms coming from the
 present-stem … a present indicative tense, together with … an optative, an imperative … and also
 a past tense, an augment-preterit … imperfect") [REF:whitney1889 §599]. **Teacher Notes:** the
 sūtra list of the chapter (0.3, 0.9, 0.13, 0.14, 0.17–0.19) with texts; 3.2.123 वर्तमाने लट्,

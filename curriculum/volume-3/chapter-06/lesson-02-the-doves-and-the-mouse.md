@@ -1248,7 +1248,7 @@ is not printed.
 (*so 'bravīt-asti*, *uvāca-sakhe*, *āha-aham*) is printed as the dash of a speech frame, in the
 Devanagari and in the IAST. Nothing else in H1–H8 is changed. One seam stands as the e-text
 writes it: H8's *bandhanāni chinnāni*, where full sandhi doubles छ after a short vowel
-(बन्धनानि च्छिन्नानि; 6.1.73 छे च [REF:ashtadhyayi 6.1.73]; Whitney notes that "the manuscripts in
+(बन्धनानि च्छिन्नानि; 6.1.73 छे च [REF:ashtadhyayi 6.1.73]; Whitney notes that "The manuscripts in
 general write simple ch" [REF:whitney1889 §227]). §8's line that editions vary covers it for the
 learner, and no course-written joined line puts a word in छ- after a short vowel. No printed edition was opened for
 this passage; the source line is "text of the GRETIL e-text" and nothing more.

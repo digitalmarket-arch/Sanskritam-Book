@@ -177,7 +177,7 @@ neighbour. Linguists call such words *clitics*. English has something like them 
 behave this way, and Whitney states the rule that follows from it:
 
 > **[FACT · तथ्यम्]** The short forms of अहम् and त्वम् exist only for the accusative, dative
-> and genitive. In Whitney's words, "the briefer second forms for accus., dat., and gen., in
+> and genitive. In Whitney's words, "The briefer second forms for accus., dat., and gen., in
 > all numbers, are accentless; and hence they are not allowed to stand at the beginning of a
 > sentence, or elsewhere where any emphasis is laid". So फलं मे रोचते "I like the fruit" is
 > right, and *मे फलं रोचते is wrong; for "to ME, not to him" the full मह्यम् stands.

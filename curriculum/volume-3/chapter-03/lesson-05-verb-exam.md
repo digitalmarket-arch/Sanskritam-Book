@@ -208,7 +208,7 @@ lessons taught. The new thing is the frame that holds them.
 
 > **[FACT · तथ्यम्]** The four sets you own — two tenses and two moods — are made from one
 > stem, the present stem (गच्छ-, लभ-), and together they make what grammars call the
-> present system. Whitney: "the present-system, or system of forms coming from the
+> present system. Whitney: "The present-system, or system of forms coming from the
 > present-stem, is composed … of a present indicative tense, together with … an optative,
 > an imperative … and also a past tense, an augment-preterit, to which we give … the name
 > of imperfect." [REF:whitney1889 §599]

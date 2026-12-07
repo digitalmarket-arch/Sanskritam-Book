@@ -35,6 +35,13 @@ All notable changes to the Sanskritam 2.0 curriculum. Format follows
   "method", in his definition of the padapāṭha, v3.c04.l04 and v3.c04.l05); and Apte's
   misprint "conbination" under सन्धिः, marked [sic]. No correction changes what a lesson teaches.
   The JSON exports are regenerated.
+- **Erratum, four Whitney quotations made word for word** (the same sweep, run on the 138
+  quotations of Whitney in the released lessons against his text): §301c's "pregnant" locative
+  (v3.c01.l02) marks the words its parenthesis leaves out, "(into or on to instead of in or on;
+  …)"; and three quotations keep the capital with which Whitney begins the sentence — §599 "The
+  present-system …" (v3.c03.l05 and the v3.c03 fact base), "The briefer second forms …"
+  (v3.c05.l01) and §227 "The manuscripts in general write simple ch" (v3.c06.l02 and the v3.c06
+  fact base). The JSON exports are regenerated.
 
 ## [0.22.0] — 2026-12-06
 

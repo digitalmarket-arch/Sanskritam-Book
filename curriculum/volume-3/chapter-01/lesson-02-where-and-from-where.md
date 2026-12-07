@@ -945,7 +945,7 @@ names for jobs.
 
 **The "pregnant" locative.** Whitney §301c: "by a pregnant construction, the locative is
 used to denote the place of rest or cessation of action or motion (into or on to instead
-of in or on)". That is the whole account of कूपे पतति and घटे क्षिपति the learner needs.
+of in or on; …)". That is the whole account of कूपे पतति and घटे क्षिपति the learner needs.
 Do not turn it into a rule about verbs of motion in general: the goal of गच्छति is normally
 accusative (Whitney §269), and the course teaches only the accusative with गच्छति. Know,
 though, that Whitney §304a records a locative goal even with गम्, with a Ṛgveda example
