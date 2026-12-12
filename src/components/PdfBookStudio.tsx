@@ -1,20 +1,29 @@
 import React, { useState, useMemo } from 'react';
 import { Download, Printer, Volume2, Eye, EyeOff, FileText, BookOpen, Search } from 'lucide-react';
-import { CURRICULUM_CHAPTERS, CurriculumChapter } from '../data/curriculumData';
+import { CURRICULUM_CHAPTERS, CURRICULUM_STATS, CurriculumChapter } from '../data/curriculumData';
 import { isSeparatorLine, memorizeMarker, scrambleOrderItems } from '../utils/exerciseText';
 import { soundEngine } from '../utils/soundEngine';
 
+const PAGES = CURRICULUM_STATS.pdfPages;
+const LAST_CHAPTER = CURRICULUM_CHAPTERS[CURRICULUM_CHAPTERS.length - 1]?.number ?? CURRICULUM_STATS.chapters;
+/** Chapters 13 onwards (Vol. IV): the default selection, as before. */
+const ADVANCED = CURRICULUM_CHAPTERS.filter((c) => c.number >= 13);
+const ADVANCED_FIRST_PAGE = ADVANCED[0]?.units[0]?.pageStart ?? 1;
+const ADVANCED_UNITS = ADVANCED.flatMap((c) => c.units.map((u) => u.number));
+const ALL_UNITS = CURRICULUM_CHAPTERS.flatMap((c) => c.units.map((u) => u.number));
+const DOWNLOAD_NAME = `Sanskritam-Curriculum-${CURRICULUM_STATS.chapters}-Chapters.pdf`;
+
 export const PdfBookStudio: React.FC = () => {
   const [viewMode, setViewMode] = useState<'book_pages' | 'embedded_pdf'>('book_pages');
-  const [selectedChapterNum, setSelectedChapterNum] = useState<number | 'all' | 'new_only'>('new_only');
+  const [selectedChapterNum, setSelectedChapterNum] = useState<number | 'all' | 'advanced'>('advanced');
   const [showAnswerKeys, setShowAnswerKeys] = useState<boolean>(true);
   const [searchQuery, setSearchQuery] = useState<string>('');
-  const [pdfPageAnchor, setPdfPageAnchor] = useState<number>(138);
+  const [pdfPageAnchor, setPdfPageAnchor] = useState<number>(ADVANCED_FIRST_PAGE);
 
   const visibleChapters: CurriculumChapter[] = useMemo(() => {
     let list = CURRICULUM_CHAPTERS;
-    if (selectedChapterNum === 'new_only') {
-      list = CURRICULUM_CHAPTERS.filter((c) => c.number >= 13);
+    if (selectedChapterNum === 'advanced') {
+      list = ADVANCED;
     } else if (typeof selectedChapterNum === 'number') {
       list = CURRICULUM_CHAPTERS.filter((c) => c.number === selectedChapterNum);
     }
@@ -57,7 +66,7 @@ export const PdfBookStudio: React.FC = () => {
       <div className="border-b border-slate-200 pb-5 flex flex-col lg:flex-row lg:items-end justify-between gap-4">
         <div>
           <div className="text-xs font-mono text-slate-500 tabular-nums">
-            SANSKRITAM — COMPLETE CURRICULUM PDF EDITION · 17 CHAPTERS · 60 UNITS · 161 PAGES
+            SANSKRITAM — COMPLETE CURRICULUM PDF EDITION · {CURRICULUM_STATS.chapters} CHAPTERS · {CURRICULUM_STATS.units} UNITS · {CURRICULUM_STATS.lessons} LESSONS · {PAGES} PAGES
           </div>
           <h2 className="text-2xl font-bold text-slate-900 mt-1">
             Curriculum PDF Book Viewer & Export Studio
@@ -89,7 +98,7 @@ export const PdfBookStudio: React.FC = () => {
               }`}
             >
               <FileText className="w-3.5 h-3.5" />
-              Embedded PDF File (161p)
+              Embedded PDF File ({PAGES}p)
             </button>
           </div>
 
@@ -115,11 +124,11 @@ export const PdfBookStudio: React.FC = () => {
 
           <a
             href="/Sanskritam-Curriculum.pdf"
-            download="Sanskritam-Curriculum-17-Chapters.pdf"
+            download={DOWNLOAD_NAME}
             className="px-4 py-2 text-xs font-semibold text-white bg-sky-700 hover:bg-sky-800 rounded-lg flex items-center gap-1.5 whitespace-nowrap shrink-0"
           >
             <Download className="w-3.5 h-3.5" />
-            Download PDF (161 Pages)
+            Download PDF ({PAGES} Pages)
           </a>
         </div>
       </div>
@@ -134,16 +143,16 @@ export const PdfBookStudio: React.FC = () => {
               <button
                 type="button"
                 onClick={() => {
-                  setSelectedChapterNum('new_only');
-                  setPdfPageAnchor(138);
+                  setSelectedChapterNum('advanced');
+                  setPdfPageAnchor(ADVANCED_FIRST_PAGE);
                 }}
                 className={`px-3 py-1.5 text-xs font-semibold rounded-lg border transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                  selectedChapterNum === 'new_only'
+                  selectedChapterNum === 'advanced'
                     ? 'border-sky-600 bg-sky-700 text-white'
                     : 'border-slate-200 bg-slate-50 text-slate-700 hover:bg-white'
                 }`}
               >
-                New Chapters 13–17 (Units 46–60 · p.138–161)
+                Vol. IV · Ch. 13–{LAST_CHAPTER} (Units {Math.min(...ADVANCED_UNITS)}–{Math.max(...ADVANCED_UNITS)} · p.{ADVANCED_FIRST_PAGE}–{PAGES})
               </button>
               <button
                 type="button"
@@ -157,7 +166,7 @@ export const PdfBookStudio: React.FC = () => {
                     : 'border-slate-200 bg-slate-50 text-slate-700 hover:bg-white'
                 }`}
               >
-                All 17 Chapters (Units 1–60 · p.1–161)
+                All {CURRICULUM_STATS.chapters} Chapters (Units {Math.min(...ALL_UNITS)}–{Math.max(...ALL_UNITS)} · p.1–{PAGES})
               </button>
             </div>
 
@@ -176,7 +185,7 @@ export const PdfBookStudio: React.FC = () => {
           {viewMode === 'embedded_pdf' ? (
             <div className="bg-white border border-slate-200 rounded-xl overflow-hidden">
               <div className="px-6 py-3 bg-slate-900 text-slate-100 flex items-center justify-between text-xs font-mono">
-                <span>FILE: /Sanskritam-Curriculum.pdf (161 Pages · Chapters 1–17)</span>
+                <span>FILE: /Sanskritam-Curriculum.pdf ({PAGES} Pages · Chapters 1–{LAST_CHAPTER})</span>
                 <div className="flex items-center gap-3">
                   <button
                     type="button"
@@ -187,10 +196,10 @@ export const PdfBookStudio: React.FC = () => {
                   </button>
                   <button
                     type="button"
-                    onClick={() => setPdfPageAnchor(138)}
+                    onClick={() => setPdfPageAnchor(ADVANCED_FIRST_PAGE)}
                     className="text-emerald-400 hover:underline cursor-pointer"
                   >
-                    Jump to New Ch.13–17 (p.138)
+                    Jump to Ch.13–{LAST_CHAPTER} (p.{ADVANCED_FIRST_PAGE})
                   </button>
                 </div>
               </div>
@@ -202,16 +211,16 @@ export const PdfBookStudio: React.FC = () => {
               >
                 <div className="p-8 text-center space-y-4">
                   <p className="text-sm text-slate-600">
-                    Your browser’s inline PDF plugin is restricted in this sandboxed frame. Use the button below to download the complete 161-page PDF directly, or switch to the Typeset Book Pages view.
+                    Your browser’s inline PDF plugin is restricted in this sandboxed frame. Use the button below to download the complete {PAGES}-page PDF directly, or switch to the Typeset Book Pages view.
                   </p>
                   <div className="flex items-center justify-center gap-3">
                     <a
                       href="/Sanskritam-Curriculum.pdf"
-                      download="Sanskritam-Curriculum-17-Chapters.pdf"
+                      download={DOWNLOAD_NAME}
                       className="px-4 py-2 text-xs font-semibold text-white bg-sky-700 hover:bg-sky-800 rounded-lg inline-flex items-center gap-1.5"
                     >
                       <Download className="w-4 h-4" />
-                      Download Updated PDF (161 Pages)
+                      Download PDF ({PAGES} Pages)
                     </a>
                     <button
                       type="button"
@@ -234,7 +243,7 @@ export const PdfBookStudio: React.FC = () => {
                 >
                   {/* Top-Right Running Header matching PDF */}
                   <div className="flex items-center justify-between text-xs text-slate-400 font-mono border-b border-slate-100 pb-3">
-                    <span>CHAPTER {String(ch.number).padStart(2, '0')} OF 17</span>
+                    <span>CHAPTER {String(ch.number).padStart(2, '0')} OF {CURRICULUM_STATS.chapters}</span>
                     <span>Sanskritam — Complete Curriculum</span>
                   </div>
 
@@ -479,13 +488,14 @@ export const PdfBookStudio: React.FC = () => {
               <h3 className="text-base font-semibold text-slate-900">
                 Complete Table of Contents
               </h3>
-              <p className="text-xs text-slate-500">17 Chapters · 60 Units · 161 PDF Pages</p>
+              <p className="text-xs text-slate-500">
+                {CURRICULUM_STATS.chapters} Chapters · {CURRICULUM_STATS.units} Units · {CURRICULUM_STATS.lessons} Lessons · {PAGES} PDF Pages
+              </p>
             </div>
           </div>
 
           <div className="divide-y divide-slate-200 max-h-[640px] overflow-y-auto pr-1">
             {CURRICULUM_CHAPTERS.map((ch) => {
-              const isNew = ch.number >= 13;
               const isSelected = selectedChapterNum === ch.number;
               return (
                 <div key={ch.id} className="py-2.5 first:pt-0 last:pb-0">
@@ -499,9 +509,7 @@ export const PdfBookStudio: React.FC = () => {
                     }`}
                   >
                     <div className="flex items-center justify-between text-xs font-mono tabular-nums">
-                      <span className={isNew ? 'text-sky-700 font-bold' : 'text-slate-500'}>
-                        CH.{String(ch.number).padStart(2, '0')} {isNew ? '· NEW MODULE' : ''}
-                      </span>
+                      <span className="text-slate-500">CH.{String(ch.number).padStart(2, '0')}</span>
                       <span className="text-slate-400">p.{ch.units[0]?.pageStart}</span>
                     </div>
                     <div className="text-sm font-semibold text-slate-900 font-devanagari mt-0.5">
