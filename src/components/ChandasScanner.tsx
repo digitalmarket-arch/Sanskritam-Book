@@ -1,166 +1,28 @@
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { Volume2 } from 'lucide-react';
+import { NAMED_METERS, SAMPLE_VERSES, describeWeight, markFor, scanVerse } from '../data/curriculumData';
 import { soundEngine } from '../utils/soundEngine';
 
-interface VerseSpecimen {
-  id: string;
-  title: string;
-  meterName: string;
-  meterRule: string;
-  devanagari: string;
-  translation: string;
-}
-
-const VERSE_SPECIMENS: VerseSpecimen[] = [
-  {
-    id: 'gita-2-47',
-    title: 'Bhagavad Gītā 2.47 (Pāda 1 & 2)',
-    meterName: 'अनुष्टुप् (Anuṣṭubh · 8 syllables/pāda)',
-    meterRule: 'Odd pāda 5-6-7 = L-G-G · Even pāda 5-6-7 = L-G-L (⏑ ─ ⏑ cadence)',
-    devanagari: 'कर्मण्येवाधिकारस्ते मा फलेषु कदाचन',
-    translation: 'You have the right to action alone, never to its fruits.',
-  },
-  {
-    id: 'gayatri',
-    title: 'Gāyatrī Mantra (Ṛgveda 3.62.10)',
-    meterName: 'गायत्री (Gāyatrī · 3 pādas × 8 = 24 syllables)',
-    meterRule: 'Three octosyllabic pādas — the foundational Vedic meter',
-    devanagari: 'तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि धियो यो नः प्रचोदयात्',
-    translation: 'We meditate upon that adorable effulgence of the divine Sun; may He illumine our intellects.',
-  },
-  {
-    id: 'kalidasa-1-1',
-    title: 'Kālidāsa — Raghuvaṃśa 1.1 (Upamā Alaṅkāra)',
-    meterName: 'अनुष्टुप् (Anuṣṭubh Śloka)',
-    meterRule: '32 syllables total across 4 pādas · Famous Upamā (इव) of Word & Meaning',
-    devanagari: 'वागर्थाविव सम्पृक्तौ वागर्थप्रतिपत्तये जगतः पितरौ वन्दे पार्वतीपरमेश्वरौ',
-    translation: 'United like word and meaning — for the right comprehension of word and meaning, I salute the parents of the universe, Pārvatī and Parameśvara.',
-  },
-  {
-    id: 'kumarasambhava',
-    title: 'Kālidāsa — Kumārasambhava 1.1 (Pāda 1)',
-    meterName: 'इन्द्रवज्रा / उपजाति (Triṣṭubh family · 11 syllables/pāda)',
-    meterRule: '11 syllables per pāda · Cadence ends in ⏑ ─ ⏑ ─ ─',
-    devanagari: 'अस्त्युत्तरस्यां दिशि देवतात्मा हिमालयो नाम नगाधिराजः',
-    translation: 'In the northern direction stands the divine-souled lord of mountains named Himālaya.',
-  },
-];
-
-interface ScannedSyllable {
-  text: string;
-  weight: 'L' | 'G';
-  reason: string;
-}
-
-// Accurate Devanagari Quantitative Syllable (Akshara) Scanner
-function scanDevanagariSyllables(input: string): ScannedSyllable[] {
-  const cleaned = input.replace(/[।॥,.;!?|]/g, ' ').trim();
-  if (!cleaned) return [];
-
-  const independentVowels = new Set(['अ', 'आ', 'इ', 'ई', 'उ', 'ऊ', 'ऋ', 'ॠ', 'ऌ', 'ए', 'ऐ', 'ओ', 'औ']);
-  const longIndependent = new Set(['आ', 'ई', 'ऊ', 'ॠ', 'ए', 'ऐ', 'ओ', 'औ']);
-  const shortMatras = new Set(['ि', 'ु', 'ृ', 'ॢ']);
-  const longMatras = new Set(['ा', 'ी', 'ू', 'ॄ', 'े', 'ै', 'ो', 'ौ']);
-  const halant = '्';
-  const anusvaraVisarga = new Set(['ं', 'ः', 'ँ']);
-
-  const isConsonant = (ch: string) => {
-    const code = ch.charCodeAt(0);
-    return code >= 0x0915 && code <= 0x0939;
-  };
-
-  const chars = Array.from(cleaned).filter((c) => c !== ' ' && c !== '\n');
-  const aksharas: { text: string; hasLongVowel: boolean; hasAnusvaraVisarga: boolean; nextStartsConjunct: boolean }[] = [];
-
-  let i = 0;
-  while (i < chars.length) {
-    let chunk = '';
-    let hasLong = false;
-    let hasAV = false;
-
-    if (independentVowels.has(chars[i])) {
-      chunk += chars[i];
-      if (longIndependent.has(chars[i])) hasLong = true;
-      i++;
-    } else if (isConsonant(chars[i])) {
-      // Collect consonant cluster
-      while (i < chars.length && isConsonant(chars[i])) {
-        chunk += chars[i];
-        i++;
-        if (i < chars.length && chars[i] === halant) {
-          chunk += chars[i];
-          i++;
-        } else {
-          break;
-        }
-      }
-      // Check vowel matra
-      if (i < chars.length) {
-        if (longMatras.has(chars[i])) {
-          chunk += chars[i];
-          hasLong = true;
-          i++;
-        } else if (shortMatras.has(chars[i])) {
-          chunk += chars[i];
-          i++;
-        }
-      }
-    } else {
-      i++;
-      continue;
-    }
-
-    // Check anusvara / visarga
-    while (i < chars.length && anusvaraVisarga.has(chars[i])) {
-      chunk += chars[i];
-      hasAV = true;
-      i++;
-    }
-
-    // Trailing word-final halant consonant attaches to previous syllable
-    if (i < chars.length && isConsonant(chars[i]) && i + 1 === chars.length - 1 && chars[i + 1] === halant) {
-      chunk += chars[i] + chars[i + 1];
-      hasAV = true;
-      i += 2;
-    }
-
-    aksharas.push({
-      text: chunk,
-      hasLongVowel: hasLong,
-      hasAnusvaraVisarga: hasAV,
-      nextStartsConjunct: false,
-    });
-  }
-
-  // Determine if the next akshara starts with a consonant conjunct (2+ consonants before vowel)
-  for (let idx = 0; idx < aksharas.length - 1; idx++) {
-    const nextText = aksharas[idx + 1].text;
-    if (nextText.includes(halant)) {
-      aksharas[idx].nextStartsConjunct = true;
-    }
-  }
-
-  return aksharas.map((ak) => {
-    if (ak.hasLongVowel) {
-      return { text: ak.text, weight: 'G', reason: 'दीर्घ स्वर (Long vowel)' };
-    }
-    if (ak.hasAnusvaraVisarga) {
-      return { text: ak.text, weight: 'G', reason: 'अनुस्वार / विसर्ग (Nasal/Aspirate)' };
-    }
-    if (ak.nextStartsConjunct) {
-      return { text: ak.text, weight: 'G', reason: 'संयोगादि गुरु (Followed by conjunct)' };
-    }
-    return { text: ak.text, weight: 'L', reason: 'ह्रस्व (Short vowel · Laghu)' };
-  });
-}
-
+/** Meter scanner: the app's chandas.ts scanner (scanVerse) with its sample verses. */
 export const ChandasScanner: React.FC = () => {
-  const [selectedSpecimen, setSelectedSpecimen] = useState<VerseSpecimen>(VERSE_SPECIMENS[0]);
-  const [customVerse, setCustomVerse] = useState<string>(VERSE_SPECIMENS[0].devanagari);
+  const [text, setText] = useState<string>(SAMPLE_VERSES[0].text);
+  const [sampleId, setSampleId] = useState<string | null>(SAMPLE_VERSES[0].id);
+  const [selected, setSelected] = useState<{ pada: number; index: number } | null>(null);
+  const scan = useMemo(() => scanVerse(text), [text]);
 
-  const syllables = scanDevanagariSyllables(customVerse);
+  const syllables = scan.padas.flatMap((p) => p.syllables);
   const guruCount = syllables.filter((s) => s.weight === 'G').length;
-  const laghuCount = syllables.filter((s) => s.weight === 'L').length;
+  const laghuCount = syllables.length - guruCount;
+  const bars = syllables.slice(0, 48);
+  const barStep = 14;
+
+  const loadSample = (id: string) => {
+    const sample = SAMPLE_VERSES.find((v) => v.id === id);
+    if (!sample) return;
+    setText(sample.text);
+    setSampleId(id);
+    setSelected(null);
+  };
 
   return (
     <div className="space-y-8">
@@ -168,30 +30,34 @@ export const ChandasScanner: React.FC = () => {
       <div className="border-b border-slate-200 pb-5 flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
           <div className="text-xs font-mono text-slate-500">
-            CHAPTER 12 · PROSODY & POETICS (छन्दःशास्त्रम् एवं अलङ्कारः)
+            CHAPTER 12 · UNIT 36 · LESSONS 12.1–12.2 · CHANDAS (छन्दस्)
           </div>
           <h2 className="text-2xl font-bold text-slate-900 mt-1">
-            Interactive Chandas Syllable Weight (Laghu / Guru) Scanner
+            Chandas Scanner — Light (लघु) & Heavy (गुरु) Syllables
           </h2>
+          <p className="text-sm text-slate-600 mt-2 max-w-2xl">
+            Sanskrit meter counts syllable weight. Each syllable is light (˘ लघु) or heavy (— गुरु). Put one pāda
+            or half-verse on each line, then tap a syllable to see why.
+          </p>
         </div>
 
         <div className="flex flex-wrap gap-1.5">
-          {VERSE_SPECIMENS.map((spec) => (
+          {SAMPLE_VERSES.map((sample) => (
             <button
-              key={spec.id}
+              key={sample.id}
               type="button"
               onClick={() => {
-                setSelectedSpecimen(spec);
-                setCustomVerse(spec.devanagari);
-                soundEngine.speakSanskrit(spec.devanagari);
+                loadSample(sample.id);
+                soundEngine.speakSanskrit(sample.text);
               }}
+              aria-pressed={sample.id === sampleId}
               className={`px-3 py-1.5 text-xs font-medium rounded-lg border transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                selectedSpecimen.id === spec.id
+                sample.id === sampleId
                   ? 'border-sky-600 bg-sky-700 text-white'
                   : 'border-slate-200 bg-white text-slate-700 hover:border-slate-400'
               }`}
             >
-              {spec.title.split('(')[0].trim()}
+              {sample.title}
             </button>
           ))}
         </div>
@@ -200,152 +66,157 @@ export const ChandasScanner: React.FC = () => {
       {/* Two-Zone Sandbox Layout */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         {/* Left Zone: Live Scansion Stage */}
-        <div className="lg:col-span-7 bg-white border border-slate-200 rounded-xl p-6 space-y-6">
-          <div className="flex flex-wrap items-center justify-between gap-4">
-            <div>
-              <div className="text-xs font-mono text-sky-700 font-semibold">
-                {selectedSpecimen.meterName}
-              </div>
-              <div className="text-xs text-slate-500 mt-0.5">{selectedSpecimen.meterRule}</div>
-            </div>
-            <button
-              type="button"
-              onClick={() => soundEngine.speakSanskrit(customVerse, 0.78)}
-              className="px-4 py-2 bg-sky-700 hover:bg-sky-800 text-white text-xs font-semibold rounded-lg flex items-center gap-2 whitespace-nowrap shrink-0 cursor-pointer"
-            >
-              <Volume2 className="w-4 h-4" />
-              Chant Verse
-            </button>
-          </div>
-
-          {/* Editable Devanagari Input */}
+        <div className="lg:col-span-7 bg-white border border-slate-200 rounded-xl p-4 sm:p-6 space-y-6">
           <div>
-            <label className="block text-xs font-mono text-slate-500 mb-1.5">
-              DEVANAGARI VERSE INPUT (TYPE OR SELECT PRESET TO SCAN LIVE):
+            <label htmlFor="chandas-verse" className="block text-xs font-mono text-slate-500 mb-1.5">
+              VERSE IN DEVANAGARI (ONE PĀDA OR HALF-VERSE PER LINE):
             </label>
             <textarea
-              value={customVerse}
-              onChange={(e) => setCustomVerse(e.target.value)}
-              rows={2}
-              className="w-full p-3.5 rounded-lg border border-slate-300 bg-slate-50 font-devanagari text-lg text-slate-900 focus:outline-none focus:border-sky-600"
+              id="chandas-verse"
+              value={text}
+              onChange={(e) => {
+                setText(e.target.value);
+                setSampleId(null);
+                setSelected(null);
+              }}
+              rows={4}
+              maxLength={800}
+              placeholder="धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः"
+              className="w-full p-3.5 rounded-lg border border-slate-300 bg-slate-50 font-devanagari text-lg leading-relaxed text-slate-900 focus:outline-none focus:border-sky-600"
             />
           </div>
 
-          {/* Scanned Syllable Grid */}
-          <div>
-            <div className="flex items-center justify-between text-xs font-mono text-slate-500 mb-3">
-              <span>QUANTITATIVE SYLLABLES (अक्षराणि): {syllables.length} TOTAL</span>
-              <span>
-                GURU (─): {guruCount} · LAGHU (⏑): {laghuCount}
-              </span>
+          {/* Verdict */}
+          <div
+            className="p-4 rounded-lg border border-amber-200 bg-amber-50/70 flex flex-wrap items-center justify-between gap-4"
+            aria-live="polite"
+          >
+            <div className="min-w-0">
+              <div className="text-lg font-bold text-amber-900">
+                {scan.meter ?? (scan.padas.length ? 'No single meter' : 'Nothing to scan yet')}
+              </div>
+              <div className="text-sm text-slate-700">{scan.summary}</div>
+              {scan.syllableCount > 0 && (
+                <div className="text-xs font-mono text-slate-500 mt-1 tabular-nums">
+                  {scan.syllableCount} syllables · {scan.padas.length} {scan.padas.length === 1 ? 'pāda' : 'pādas'} ·
+                  GURU (—) {guruCount} · LAGHU (˘) {laghuCount}
+                </div>
+              )}
             </div>
-
-            <div className="grid grid-cols-4 sm:grid-cols-8 gap-2.5">
-              {syllables.map((syl, idx) => {
-                const isGuru = syl.weight === 'G';
-                return (
-                  <button
-                    key={idx}
-                    type="button"
-                    onClick={() => soundEngine.speakSanskrit(syl.text)}
-                    title={syl.reason}
-                    className={`p-2.5 rounded-lg border text-center transition-colors cursor-pointer ${
-                      isGuru
-                        ? 'border-sky-600 bg-sky-50/80 text-sky-950'
-                        : 'border-slate-200 bg-slate-50/70 text-slate-800'
-                    }`}
-                  >
-                    <div className="text-xs font-mono text-slate-400 tabular-nums">
-                      #{idx + 1}
-                    </div>
-                    <div className="text-xl font-bold font-devanagari my-1">{syl.text}</div>
-                    <div
-                      className={`text-xs font-mono font-bold ${
-                        isGuru ? 'text-sky-700' : 'text-slate-600'
-                      }`}
-                    >
-                      {isGuru ? '─ G' : '⏑ L'}
-                    </div>
-                  </button>
-                );
-              })}
-            </div>
+            {text.trim().length > 0 && (
+              <button
+                type="button"
+                onClick={() => soundEngine.speakSanskrit(text, 0.78)}
+                className="px-4 py-2 bg-sky-700 hover:bg-sky-800 text-white text-xs font-semibold rounded-lg flex items-center gap-2 whitespace-nowrap shrink-0 cursor-pointer"
+              >
+                <Volume2 className="w-4 h-4" />
+                Chant Verse
+              </button>
+            )}
           </div>
 
-          {/* Translation Note */}
-          <div className="p-4 rounded-lg bg-slate-50 border border-slate-200 text-sm text-slate-700">
-            <span className="font-semibold text-slate-900">Meaning: </span>
-            {selectedSpecimen.translation}
+          {/* Pādas */}
+          <div className="space-y-4">
+            {scan.padas.map((pada, p) => {
+              const picked = selected?.pada === p ? pada.syllables[selected.index] : undefined;
+              return (
+                <div key={p} className="p-3.5 rounded-lg border border-slate-200 space-y-2">
+                  <div className="text-xs font-mono text-slate-500">PĀDA {p + 1}</div>
+                  <div className="flex flex-wrap gap-1.5">
+                    {pada.syllables.map((syllable, i) => {
+                      const heavy = syllable.weight === 'G';
+                      const isPicked = selected?.pada === p && selected.index === i;
+                      return (
+                        <button
+                          key={i}
+                          type="button"
+                          onClick={() => {
+                            setSelected(isPicked ? null : { pada: p, index: i });
+                            soundEngine.speakSanskrit(syllable.text);
+                          }}
+                          aria-pressed={isPicked}
+                          aria-label={describeWeight(syllable)}
+                          title={describeWeight(syllable)}
+                          className={`min-w-10 px-1.5 py-1 rounded-md border text-center transition-colors cursor-pointer ${
+                            heavy ? 'border-amber-300 bg-amber-50 text-amber-950' : 'border-sky-200 bg-sky-50/70 text-slate-800'
+                          } ${isPicked ? 'ring-2 ring-slate-900' : ''}`}
+                        >
+                          <div className="text-lg font-devanagari leading-snug">{syllable.text}</div>
+                          <div className={`text-base font-bold leading-none ${heavy ? 'text-amber-700' : 'text-sky-700'}`}>
+                            {markFor(syllable.weight)}
+                          </div>
+                        </button>
+                      );
+                    })}
+                  </div>
+                  <div className="text-xs text-slate-600">{pada.note}</div>
+                  {picked && (
+                    <div className="text-xs text-slate-900 bg-slate-100 rounded px-2.5 py-1.5 font-devanagari">
+                      {describeWeight(picked)}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
           </div>
         </div>
 
-        {/* Right Zone: Prosody Wave Visualizer & Classical Meter Rules */}
+        {/* Right Zone: rhythm visual, rules and meters */}
         <div className="lg:col-span-5 space-y-6">
           <div className="bg-slate-900 text-slate-100 rounded-xl p-6 border border-slate-800 space-y-4">
             <div className="text-xs font-mono text-sky-400">
-              QUANTITATIVE RHYTHM WAVEFORM (लघु = 1 मात्रा · गुरु = 2 मात्रे)
+              RHYTHM (लघु = 1 मात्रा · गुरु = 2 मात्रे){syllables.length > bars.length ? ` · FIRST ${bars.length} SYLLABLES` : ''}
             </div>
             <svg
-              viewBox="0 0 360 120"
+              viewBox={`0 0 ${Math.max(bars.length, 8) * barStep + 12} 120`}
               className="w-full h-28 bg-slate-950 rounded-lg border border-slate-800 p-2"
               role="img"
-              aria-label="Syllable weight bar chart"
+              aria-label="Syllable weights as bars: tall for heavy, short for light"
             >
-              {syllables.slice(0, 16).map((syl, i) => {
-                const x = 12 + i * 21.5;
+              {bars.map((syl, i) => {
                 const isG = syl.weight === 'G';
                 const barH = isG ? 68 : 34;
-                const y = 92 - barH;
                 return (
-                  <g key={i}>
-                    <rect
-                      x={x}
-                      y={y}
-                      width="14"
-                      height={barH}
-                      rx="3"
-                      fill={isG ? '#0284C7' : '#64748B'}
-                    />
-                    <text
-                      x={x + 7}
-                      y={110}
-                      textAnchor="middle"
-                      fontSize="9"
-                      fill="#94A3B8"
-                      fontFamily="IBM Plex Mono, monospace"
-                    >
-                      {syl.weight}
-                    </text>
-                  </g>
+                  <rect
+                    key={i}
+                    x={8 + i * barStep}
+                    y={100 - barH}
+                    width={barStep - 4}
+                    height={barH}
+                    rx="2"
+                    fill={isG ? '#D97706' : '#0284C7'}
+                  />
                 );
               })}
             </svg>
-            <div className="text-xs text-slate-300 leading-relaxed">
-              In Sanskrit prosody (छन्दस्), a short vowel becomes heavy (गुरु · 2 mātrās) if followed by a consonant conjunct (संयोगादि) or ending in अनुस्वार/विसर्ग.
-            </div>
           </div>
 
-          {/* Reference Table of Classical Meters */}
+          <div className="bg-sky-50/70 border border-sky-200 rounded-xl p-5 space-y-2 text-sm text-slate-700">
+            <h3 className="text-base font-semibold text-sky-900">The rules (Lesson 12.1)</h3>
+            <p className="font-devanagari">
+              — गुरु (heavy): a long vowel (आ ई ऊ ॠ ए ऐ ओ औ), or anusvāra / visarga (ं ः), or a short vowel followed
+              by two or more consonants, even across a word break.
+            </p>
+            <p className="font-devanagari">˘ लघु (light): a short vowel (अ इ उ ऋ ऌ) followed by at most one consonant.</p>
+            <p className="font-devanagari">The last syllable of a pāda may be either; a chandrabindu (ँ) adds no weight.</p>
+          </div>
+
+          {/* Meters this scanner recognises */}
           <div className="bg-white border border-slate-200 rounded-xl p-6 space-y-3">
-            <h3 className="text-base font-semibold text-slate-900">
-              Major Vedic & Classical Meters (छन्दांसि)
-            </h3>
+            <h3 className="text-base font-semibold text-slate-900">Meters the scanner recognises</h3>
+            <p className="text-xs text-slate-500">
+              Anuṣṭubh (śloka) by its cadence — pādas of 8 syllables whose syllables 5–7 run ˘ — — in odd pādas and
+              ˘ — ˘ in even ones — and Gāyatrī as three pādas of about 8. The others by their exact pattern per pāda
+              (the last syllable is free):
+            </p>
             <div className="divide-y divide-slate-200 text-xs">
-              {[
-                { name: 'गायत्री (Gāyatrī)', count: '3 × 8 = 24', note: 'Most sacred Vedic meter (Ṛgveda)' },
-                { name: 'अनुष्टुप् (Anuṣṭubh)', count: '4 × 8 = 32', note: '90% of Bhagavad Gītā, Rāmāyaṇa, Mahābhārata' },
-                { name: 'त्रिष्टुभ् / इन्द्रवज्रा', count: '4 × 11 = 44', note: '40% of Ṛgveda + Kālidāsa mahākāvya' },
-                { name: 'जगती (Jagatī)', count: '4 × 12 = 48', note: 'Lively 12-syllable Vedic & classical cadence' },
-                { name: 'मन्दाक्रान्ता (Mandākrāntā)', count: '4 × 17 = 68', note: 'Slow-stepping meter of Kālidāsa’s Meghadūta' },
-                { name: 'शार्दूलविक्रीडितम्', count: '4 × 19 = 76', note: '"Tiger’s Play" — grand declamatory verse' },
-              ].map((m) => (
-                <div key={m.name} className="py-2.5 flex items-center justify-between gap-2">
-                  <div>
-                    <div className="font-semibold text-slate-900 font-devanagari">{m.name}</div>
-                    <div className="text-slate-500">{m.note}</div>
-                  </div>
-                  <span className="font-mono text-sky-700 font-semibold tabular-nums shrink-0">
-                    {m.count}
+              {NAMED_METERS.map((m) => (
+                <div key={m.name} className="py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
+                  <span className="font-semibold text-slate-900">
+                    {m.name} <span className="font-mono font-normal text-slate-500">· {m.pattern.length}</span>
+                  </span>
+                  <span className="font-mono text-sky-800 tracking-tight [overflow-wrap:anywhere]">
+                    {m.pattern.split('').map((w) => markFor(w === 'G' ? 'G' : 'L')).join(' ')}
                   </span>
                 </div>
               ))}
