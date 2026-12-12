@@ -13,6 +13,13 @@ interface ExercisePlayerProps {
   isCompleted: boolean;
 }
 
+/** Right-hand match tiles in a fixed order (alphabetical), remembering each one's pair. */
+const sortRightColumn = (exercise: CurriculumExercise) =>
+  (exercise.pairs ?? [])
+    .map((p, idx) => ({ text: p.right, origIdx: idx }))
+    .sort((a, b) => a.text.localeCompare(b.text));
+
+// App renders the player with key={exercise.id}, so each exercise starts from fresh state.
 export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
   exercise,
   exerciseIndex,
@@ -39,11 +46,15 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
   // Match state
   const [selectedLeft, setSelectedLeft] = useState<number | null>(null);
   const [matchedPairs, setMatchedPairs] = useState<Record<number, number>>({});
-  const [shuffledRight, setShuffledRight] = useState<{ text: string; origIdx: number }[]>([]);
+  const [shuffledRight, setShuffledRight] = useState<{ text: string; origIdx: number }[]>(() =>
+    sortRightColumn(exercise)
+  );
   const [matchError, setMatchError] = useState<boolean>(false);
 
   // Order state
-  const [availableOrderItems, setAvailableOrderItems] = useState<string[]>([]);
+  const [availableOrderItems, setAvailableOrderItems] = useState<string[]>(() =>
+    exercise.type === 'order' && exercise.orderItems ? scrambleOrderItems(exercise.orderItems) : []
+  );
   const [pickedOrderItems, setPickedOrderItems] = useState<string[]>([]);
   const [orderSubmitted, setOrderSubmitted] = useState<boolean>(false);
 
@@ -62,10 +73,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
     setOrderSubmitted(false);
 
     if (exercise.type === 'match' && exercise.pairs) {
-      const items = exercise.pairs.map((p, idx) => ({ text: p.right, origIdx: idx }));
-      // Deterministic shuffle based on exercise id
-      const rotated = [...items].sort((a, b) => a.text.localeCompare(b.text));
-      setShuffledRight(rotated);
+      setShuffledRight(sortRightColumn(exercise));
     }
 
     if (exercise.type === 'order' && exercise.orderItems) {

@@ -1371,7 +1371,7 @@ export function App() {
                   </div>
 
                   {/* Exercise Step Selector */}
-                  <div className="flex items-center gap-1.5">
+                  <div className="flex flex-wrap items-center gap-1.5">
                     {currentLesson.exercises.map((ex, eIdx) => {
                       const done = !!completedExercises[ex.id];
                       const active = selectedExerciseIdx === eIdx;
@@ -1399,6 +1399,7 @@ export function App() {
 
               {/* Interactive Exercise Stage */}
               <ExercisePlayer
+                key={currentExercise.id}
                 exercise={currentExercise}
                 exerciseIndex={selectedExerciseIdx}
                 totalExercises={currentLesson.exercises.length}
