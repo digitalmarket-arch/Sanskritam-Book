@@ -7,7 +7,8 @@
     "dev": "vite --port=3000 --host=0.0.0.0",
     "build": "vite build",
     "lint": "tsc --noEmit",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "import:app": "node scripts/importFromApp.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.511.0",
