@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Volume2, Play, RotateCcw, CheckCircle2, AlertTriangle, ArrowRight, Sparkles } from 'lucide-react';
 import { CurriculumExercise } from '../data/curriculumData';
 import { soundEngine } from '../utils/soundEngine';
+import { isSeparatorLine, memorizeMarker, scrambleOrderItems } from '../utils/exerciseText';
 
 interface ExercisePlayerProps {
   exercise: CurriculumExercise;
@@ -68,8 +69,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
     }
 
     if (exercise.type === 'order' && exercise.orderItems) {
-      const reversed = [...exercise.orderItems].reverse();
-      setAvailableOrderItems(reversed);
+      setAvailableOrderItems(scrambleOrderItems(exercise.orderItems));
       setPickedOrderItems([]);
     }
   }, [exercise]);
@@ -149,7 +149,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
 
   const resetOrder = () => {
     if (!exercise.orderItems) return;
-    setAvailableOrderItems([...exercise.orderItems].reverse());
+    setAvailableOrderItems(scrambleOrderItems(exercise.orderItems));
     setPickedOrderItems([]);
     setOrderSubmitted(false);
   };
@@ -275,7 +275,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
                 </div>
 
                 <div className="pt-3 border-t border-slate-200">
-                  <div className="text-xs text-slate-500">Presiding Deity / अधिष्ठातृ देवता</div>
+                  <div className="text-xs text-slate-500">Deity — traditional association (mnemonic)</div>
                   <div className="text-sm font-semibold text-slate-900 font-devanagari">
                     {exercise.deity}
                   </div>
@@ -330,7 +330,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
       {exercise.type === 'info_card' && (
         <div className="space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-4">
-            <h3 className="text-lg font-semibold text-slate-900 font-devanagari">
+            <h3 className="min-w-0 text-lg font-semibold text-slate-900 font-devanagari [overflow-wrap:anywhere]">
               {exercise.infoTitle}
             </h3>
             {exercise.audioSample && (
@@ -349,14 +349,17 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
           </div>
 
           <div className="divide-y divide-slate-200 border border-slate-200 rounded-lg bg-slate-50/50">
-            {exercise.infoLines?.map((line, idx) => (
+            {exercise.infoLines?.map((line, idx, all) =>
+              isSeparatorLine(line) ? (
+                <div key={idx} role="separator" className="h-1.5 bg-slate-200/80" />
+              ) : (
               <div
                 key={idx}
                 className="p-3.5 flex items-start justify-between gap-4 hover:bg-white transition-colors"
               >
-                <div className="text-sm text-slate-800 font-devanagari leading-relaxed">
+                <div className="min-w-0 text-sm text-slate-800 font-devanagari leading-relaxed whitespace-pre-wrap [overflow-wrap:anywhere]">
                   <span className="font-mono text-xs text-slate-400 mr-2.5 tabular-nums">
-                    {String(idx + 1).padStart(2, '0')}.
+                    {String(all.slice(0, idx + 1).filter((l) => !isSeparatorLine(l)).length).padStart(2, '0')}.
                   </span>
                   {line}
                 </div>
@@ -372,7 +375,8 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
                   <Volume2 className="w-4 h-4" />
                 </button>
               </div>
-            ))}
+              )
+            )}
           </div>
 
           {!isCompleted && (
@@ -415,13 +419,20 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
                 </button>
               </div>
               {memoryPhase === 'memorize' && (
-                <ul className="space-y-2">
-                  {exercise.memorizeItems?.map((item, i) => (
-                    <li key={i} className="text-sm font-medium text-slate-800 font-devanagari">
-                      • {item}
-                    </li>
-                  ))}
-                </ul>
+                <div className="space-y-2">
+                  {exercise.memorizeTitle && (
+                    <div className="text-sm font-semibold text-slate-900 font-devanagari [overflow-wrap:anywhere]">
+                      {exercise.memorizeTitle}
+                    </div>
+                  )}
+                  <ul className="space-y-2">
+                    {exercise.memorizeItems?.map((item, i) => (
+                      <li key={i} className="text-sm font-medium text-slate-800 font-devanagari [overflow-wrap:anywhere]">
+                        {memorizeMarker(item, i, exercise.memorizeOrdered)} {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               )}
             </div>
           )}
@@ -429,11 +440,17 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
           {/* Audio Prompt Button if present */}
           {exercise.audioPlayed && (
             <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg flex flex-wrap items-center justify-between gap-4">
-              <div>
+              <div className="min-w-0">
                 <div className="text-xs text-slate-500">श्रुति (Shruti) — Listen First</div>
-                <div className="text-sm font-medium text-slate-800 font-devanagari mt-0.5">
-                  Tap play to hear the Sanskrit sound: <span className="font-bold">{exercise.audioPlayed}</span>
-                </div>
+                {exercise.preText ? (
+                  <div className="text-sm font-medium text-slate-800 font-devanagari mt-0.5 whitespace-pre-line">
+                    {exercise.preText}
+                  </div>
+                ) : (
+                  <div className="text-sm font-medium text-slate-800 font-devanagari mt-0.5">
+                    Tap play to hear the Sanskrit sound: <span className="font-bold">{exercise.audioPlayed}</span>
+                  </div>
+                )}
               </div>
               <button
                 type="button"
@@ -450,7 +467,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
           )}
 
           {exercise.revealText && listeningRevealed && (
-            <div className="p-4 bg-sky-50/70 border border-sky-200 rounded-lg text-sm text-slate-800 font-devanagari">
+            <div className="p-4 bg-sky-50/70 border border-sky-200 rounded-lg text-sm text-slate-800 font-devanagari whitespace-pre-line">
               {exercise.revealText}
             </div>
           )}
@@ -458,7 +475,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
           {/* Question & Multiple Choice Options */}
           {(exercise.type !== 'memory' || memoryPhase === 'question') && (
             <div className="space-y-4">
-              <h3 className="text-base font-semibold text-slate-900 font-devanagari">
+              <h3 className="text-base font-semibold text-slate-900 font-devanagari [overflow-wrap:anywhere]">
                 {exercise.question}
               </h3>
 
@@ -482,7 +499,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
                       onClick={() => handleSelectQuizOption(idx)}
                       className={`p-4 rounded-lg border text-left transition-colors flex items-center justify-between gap-3 cursor-pointer ${btnStyle}`}
                     >
-                      <span className="text-sm font-devanagari">
+                      <span className="min-w-0 text-sm font-devanagari [overflow-wrap:anywhere]">
                         <span className="font-mono text-xs text-slate-400 mr-2">
                           {String.fromCharCode(65 + idx)}.
                         </span>
@@ -513,7 +530,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
       {exercise.type === 'match' && exercise.pairs && (
         <div className="space-y-5">
           <div className="flex items-center justify-between">
-            <h3 className="text-base font-semibold text-slate-900">{exercise.matchPrompt}</h3>
+            <h3 className="text-base font-semibold text-slate-900 font-devanagari">{exercise.matchPrompt}</h3>
             <span className="text-xs font-mono text-slate-500 tabular-nums">
               Matched: {Object.keys(matchedPairs).length} / {exercise.pairs.length}
             </span>
@@ -588,7 +605,18 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
       {exercise.type === 'order' && exercise.orderItems && (
         <div className="space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <h3 className="text-base font-semibold text-slate-900">{exercise.orderPrompt}</h3>
+            <h3 className="text-base font-semibold text-slate-900 font-devanagari">{exercise.orderPrompt}</h3>
+            <div className="flex items-center gap-2">
+            {exercise.audioSample && (
+              <button
+                type="button"
+                onClick={() => soundEngine.speakSanskrit(exercise.audioSample!)}
+                className="px-3 py-1.5 text-xs font-medium text-sky-700 hover:text-sky-900 border border-slate-200 rounded-lg flex items-center gap-1.5 cursor-pointer"
+              >
+                <Volume2 className="w-3.5 h-3.5" />
+                Listen
+              </button>
+            )}
             <button
               type="button"
               onClick={resetOrder}
@@ -597,6 +625,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
               <RotateCcw className="w-3.5 h-3.5" />
               Reset Sequence
             </button>
+            </div>
           </div>
 
           {/* Constructed Sequence */}

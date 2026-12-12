@@ -181,49 +181,45 @@ interface RecentSyllabusItem {
 const RECENT_STORAGE_KEY = 'sanskritam_recent_syllabus_v1';
 const BOOKMARKS_STORAGE_KEY = 'sanskritam_bookmarked_units_v1';
 
-const DEFAULT_BOOKMARK_ITEMS: RecentSyllabusItem[] = [
-  {
-    id: 'ch-13-unit-47',
-    chapterIdx: 12,
-    unitIdx: 1,
-    chapterNumber: 13,
-    unitNumber: 47,
-    title: 'Ṛgveda Sūktas / ऋग्वेद-सूक्तानि',
-    pageStart: 141,
-  },
-];
+/** A syllabus link to a unit, by unit number, with its current title and PDF page. */
+function syllabusItemForUnit(unitNumber: number, searchTerm?: string): RecentSyllabusItem | null {
+  for (let chapterIdx = 0; chapterIdx < CURRICULUM_CHAPTERS.length; chapterIdx++) {
+    const ch = CURRICULUM_CHAPTERS[chapterIdx];
+    const unitIdx = ch.units.findIndex((u) => u.number === unitNumber);
+    if (unitIdx < 0) continue;
+    const u = ch.units[unitIdx];
+    return {
+      id: `ch-${ch.number}-unit-${u.number}`,
+      chapterIdx,
+      unitIdx,
+      chapterNumber: ch.number,
+      unitNumber: u.number,
+      title: u.title,
+      pageStart: u.pageStart,
+      ...(searchTerm ? { searchTerm } : {}),
+    };
+  }
+  return null;
+}
 
-const DEFAULT_RECENT_ITEMS: RecentSyllabusItem[] = [
-  {
-    id: 'ch-1-unit-1',
-    chapterIdx: 0,
-    unitIdx: 0,
-    chapterNumber: 1,
-    unitNumber: 1,
-    title: 'अ & आ (a & aa)',
-    pageStart: 4,
-  },
-  {
-    id: 'ch-11-unit-30',
-    chapterIdx: 10,
-    unitIdx: 0,
-    chapterNumber: 11,
-    unitNumber: 30,
-    title: 'Maheshvara Sutras / माहेश्वराणि सूत्राणि',
-    pageStart: 69,
-    searchTerm: 'Maheshvara',
-  },
-  {
-    id: 'ch-17-unit-58',
-    chapterIdx: 16,
-    unitIdx: 0,
-    chapterNumber: 17,
-    unitNumber: 58,
-    title: 'The 10 Verb Classes / दशगणी',
-    pageStart: 170,
-    searchTerm: 'Dhatu',
-  },
-];
+/** Saved items keep only their unit and search term; titles, positions and pages follow the data. */
+function refreshSyllabusItems(items: unknown[]): RecentSyllabusItem[] {
+  return items
+    .map((item) => {
+      const saved = item as Partial<RecentSyllabusItem>;
+      return typeof saved?.unitNumber === 'number' ? syllabusItemForUnit(saved.unitNumber, saved.searchTerm) : null;
+    })
+    .filter((item): item is RecentSyllabusItem => item !== null)
+    .filter((item, i, all) => all.findIndex((other) => other.id === item.id) === i);
+}
+
+const DEFAULT_BOOKMARK_ITEMS: RecentSyllabusItem[] = refreshSyllabusItems([{ unitNumber: 47 }]);
+
+const DEFAULT_RECENT_ITEMS: RecentSyllabusItem[] = refreshSyllabusItems([
+  { unitNumber: 1 },
+  { unitNumber: 30, searchTerm: 'Maheshvara' },
+  { unitNumber: 58, searchTerm: 'Dhatu' },
+]);
 
 export function App() {
   const [activeTab, setActiveTab] = useState<WorkspaceTab>('curriculum');
@@ -259,7 +255,7 @@ export function App() {
       const saved = window.localStorage.getItem(RECENT_STORAGE_KEY);
       if (saved) {
         const parsed = JSON.parse(saved);
-        if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+        if (Array.isArray(parsed) && parsed.length > 0) return refreshSyllabusItems(parsed);
       }
     } catch {
       // ignore storage errors
@@ -280,7 +276,7 @@ export function App() {
       const saved = window.localStorage.getItem(BOOKMARKS_STORAGE_KEY);
       if (saved) {
         const parsed = JSON.parse(saved);
-        if (Array.isArray(parsed)) return parsed;
+        if (Array.isArray(parsed)) return refreshSyllabusItems(parsed);
       }
     } catch {
       // ignore storage errors

@@ -58,7 +58,10 @@ class SanskritSoundEngine {
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       try {
         window.speechSynthesis.cancel();
-        const cleanText = text.replace(/[✓•✦☉]/g, '').trim();
+        // Drop marks and emoji (the curriculum uses emoji as icons) so they are not read aloud.
+        const cleanText = text
+          .replace(/[✓•✦☉]|\p{Extended_Pictographic}|[\uFE0E\uFE0F\u20E3]/gu, '')
+          .trim();
         const utterance = new SpeechSynthesisUtterance(cleanText);
         const voices = window.speechSynthesis.getVoices();
         const indicVoice = voices.find(

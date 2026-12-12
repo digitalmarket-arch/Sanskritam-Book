@@ -1,6 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import { Download, Printer, Volume2, Eye, EyeOff, FileText, BookOpen, Search } from 'lucide-react';
 import { CURRICULUM_CHAPTERS, CurriculumChapter } from '../data/curriculumData';
+import { isSeparatorLine, memorizeMarker, scrambleOrderItems } from '../utils/exerciseText';
 import { soundEngine } from '../utils/soundEngine';
 
 export const PdfBookStudio: React.FC = () => {
@@ -317,9 +318,10 @@ export const PdfBookStudio: React.FC = () => {
                                         </div>
                                         <div className="italic text-slate-600">{ex.lore}</div>
                                         <div>
-                                          <span className="font-semibold">Deity: </span>
+                                          <span className="font-semibold">Deity (traditional association): </span>
                                           {ex.deity}
                                         </div>
+                                        <div className="text-slate-600">{ex.deityLore}</div>
                                         <div>
                                           <span className="font-semibold">Articulation: </span>
                                           {ex.articulationPoint}
@@ -334,11 +336,15 @@ export const PdfBookStudio: React.FC = () => {
                                           {ex.infoTitle}
                                         </div>
                                         <ul className="space-y-1.5 pl-3">
-                                          {ex.infoLines?.map((ln, i) => (
-                                            <li key={i} className="text-slate-800 leading-relaxed">
-                                              {ln}
-                                            </li>
-                                          ))}
+                                          {ex.infoLines?.map((ln, i) =>
+                                            isSeparatorLine(ln) ? (
+                                              <li key={i} role="separator" className="border-t border-slate-300" />
+                                            ) : (
+                                              <li key={i} className="text-slate-800 leading-relaxed whitespace-pre-wrap [overflow-wrap:anywhere]">
+                                                {ln}
+                                              </li>
+                                            )
+                                          )}
                                         </ul>
                                       </div>
                                     )}
@@ -359,17 +365,27 @@ export const PdfBookStudio: React.FC = () => {
                                       ex.type === 'listening' ||
                                       ex.type === 'memory') && (
                                       <div className="space-y-1.5 text-sm font-devanagari">
+                                        {ex.preText && (
+                                          <div className="text-xs text-slate-600 whitespace-pre-line">{ex.preText}</div>
+                                        )}
                                         {ex.memorizeItems && (
-                                          <div className="p-2.5 bg-slate-50 rounded border border-slate-200 text-xs space-y-1">
+                                          <div className="p-2.5 bg-slate-50 rounded border border-slate-200 text-xs space-y-1 [overflow-wrap:anywhere]">
                                             <div className="font-semibold text-slate-700">
-                                              Memorize ({ex.memorizeSeconds}s):
+                                              Memorize ({ex.memorizeSeconds}s){ex.memorizeTitle ? `: ${ex.memorizeTitle}` : ':'}
                                             </div>
                                             {ex.memorizeItems.map((m, mi) => (
-                                              <div key={mi}>• {m}</div>
+                                              <div key={mi}>
+                                                {memorizeMarker(m, mi, ex.memorizeOrdered)} {m}
+                                              </div>
                                             ))}
                                           </div>
                                         )}
-                                        <div className="font-semibold text-slate-900">
+                                        {ex.revealText && (
+                                          <div className="p-2.5 rounded border border-sky-200 bg-sky-50/60 text-xs whitespace-pre-line">
+                                            {ex.revealText}
+                                          </div>
+                                        )}
+                                        <div className="font-semibold text-slate-900 [overflow-wrap:anywhere]">
                                           Question: {ex.question}
                                         </div>
                                         <ul className="space-y-1 pl-4">
@@ -422,13 +438,23 @@ export const PdfBookStudio: React.FC = () => {
                                         <div className="font-semibold text-slate-900">
                                           {ex.orderPrompt}
                                         </div>
-                                        <ul className="space-y-1 pl-4">
-                                          {ex.orderItems?.map((it, iIdx) => (
-                                            <li key={iIdx} className="text-slate-800">
-                                              • {it}
-                                            </li>
-                                          ))}
-                                        </ul>
+                                        {showAnswerKeys ? (
+                                          <ol className="space-y-1 pl-4">
+                                            {ex.orderItems?.map((it, iIdx) => (
+                                              <li key={iIdx} className="text-emerald-800 font-semibold">
+                                                {iIdx + 1}. {it}
+                                              </li>
+                                            ))}
+                                          </ol>
+                                        ) : (
+                                          <ul className="space-y-1 pl-4">
+                                            {scrambleOrderItems(ex.orderItems ?? []).map((it, iIdx) => (
+                                              <li key={iIdx} className="text-slate-800">
+                                                • {it}
+                                              </li>
+                                            ))}
+                                          </ul>
+                                        )}
                                       </div>
                                     )}
                                   </div>
