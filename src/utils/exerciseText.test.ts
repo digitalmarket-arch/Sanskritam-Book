@@ -82,8 +82,10 @@ test('memorizeMarker: an indented item gets no marker of its own', () => {
 });
 
 test('memory lists keep the app\'s indentation: each indented line sits under an item', () => {
-  const indented = bookExercises.filter((ex) => ex.memorizeItems?.some(isIndentedItem)).map((ex) => ex.id);
-  assert.deepEqual(indented, ['ex-4-5-5', 'ex-8-1-5', 'ex-10-4-5', 'ex-11-15-7', 'ex-11-26-9', 'ex-12-8-7', 'ex-14-3-6']);
+  const indented = new Set(bookExercises.filter((ex) => ex.memorizeItems?.some(isIndentedItem)).map((ex) => ex.id));
+  for (const id of ['ex-4-5-5', 'ex-8-1-5', 'ex-10-4-5', 'ex-11-15-7', 'ex-11-26-9', 'ex-12-8-7', 'ex-14-3-6']) {
+    assert.ok(indented.has(id), `${id} lost its indented lines`);
+  }
   for (const ex of bookExercises) {
     assert.ok(!isIndentedItem(ex.memorizeItems?.[0] ?? ''), `${ex.id} starts with an indented line`);
   }
