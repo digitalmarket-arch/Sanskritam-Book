@@ -3192,11 +3192,11 @@ export const GENERATED_CHAPTERS: SourceChapter[] = [
                 "memorizeTitle": "📸 Sandhi types:",
                 "memorizeItems": [
                   "1. दीर्घ: same vowel merges long",
-                  "अ+अ=आ, इ+इ=ई, उ+उ=ऊ",
+                  "   अ+अ=आ, इ+इ=ई, उ+उ=ऊ",
                   "2. गुण: अ + इ/उ/ऋ",
-                  "अ+इ=ए, अ+उ=ओ, अ+ऋ=अर्",
+                  "   अ+इ=ए, अ+उ=ओ, अ+ऋ=अर्",
                   "3. वृद्धि: अ/आ + ए/ओ",
-                  "अ+ए=ऐ, अ+ओ=औ (सदा + एव = सदैव)"
+                  "   अ+ए=ऐ, अ+ओ=औ (सदा + एव = सदैव)"
                 ],
                 "memorizeSeconds": 8,
                 "question": "🧠 अ + ऋ = ?",
@@ -4329,13 +4329,13 @@ export const GENERATED_CHAPTERS: SourceChapter[] = [
                 "memorizeTitle": "📸 Panchatantra morals:",
                 "memorizeItems": [
                   "🦉 Unity is strength",
-                  "संघे शक्तिः",
+                  "   संघे शक्तिः",
                   "🐢 Heed wise friends (tortoise & geese)",
-                  "सुहृदां वचनं शृणु",
+                  "   सुहृदां वचनं शृणु",
                   "🦁 Think before you act",
-                  "अपरीक्षितं न कुर्यात्",
+                  "   अपरीक्षितं न कुर्यात्",
                   "🐦 The learned are honored everywhere",
-                  "विद्वान् सर्वत्र पूज्यते"
+                  "   विद्वान् सर्वत्र पूज्यते"
                 ],
                 "memorizeSeconds": 7,
                 "question": "🧠 संघे शक्तिः means:",
@@ -5166,11 +5166,11 @@ export const GENERATED_CHAPTERS: SourceChapter[] = [
                 "memorizeTitle": "📸 Three transformations (a modern reading):",
                 "memorizeItems": [
                   "1. असत् → सत् (Untruth → Truth)",
-                  "= Intellectual journey",
+                  "   = Intellectual journey",
                   "2. तमस् → ज्योतिस् (Dark → Light)",
-                  "= Moral journey",
+                  "   = Moral journey",
                   "3. मृत्यु → अमृत (Death → Immortal)",
-                  "= Spiritual journey"
+                  "   = Spiritual journey"
                 ],
                 "memorizeSeconds": 7,
                 "question": "🧠 How many transformations in this prayer?",
@@ -6891,14 +6891,14 @@ export const GENERATED_CHAPTERS: SourceChapter[] = [
                 "memorizeTitle": "📸 Three operations of Pāṇinian grammar:",
                 "memorizeItems": [
                   "• लोप (lopa) = DELETE",
-                  "→ अदर्शनं लोपः",
-                  "→ नदी + स् → नदी (स् dropped)",
+                  "  → अदर्शनं लोपः",
+                  "  → नदी + स् → नदी (स् dropped)",
                   "• आगम (āgama) = INSERT",
-                  "→ marked by it-letters showing position",
-                  "→ अ-गच्छत् (अट् inserted at front)",
+                  "  → marked by it-letters showing position",
+                  "  → अ-गच्छत् (अट् inserted at front)",
                   "• आदेश (ādeśa) = SUBSTITUTE",
-                  "→ one sound replaces another",
-                  "→ इ + अ → य (yaṇ ādeśa)",
+                  "  → one sound replaces another",
+                  "  → इ + अ → य (yaṇ ādeśa)",
                   "Besides affixation and doubling, every change = one of these three."
                 ],
                 "memorizeSeconds": 10,
@@ -8743,18 +8743,18 @@ export const GENERATED_CHAPTERS: SourceChapter[] = [
                 "memorizeTitle": "📸 RULE-RESOLUTION HIERARCHY (Pāṇini's \"compiler\"):",
                 "memorizeItems": [
                   "1. Apavāda > Utsarga",
-                  "(specific beats general)",
+                  "   (specific beats general)",
                   "2. Antaraṅga > Bahiraṅga",
-                  "(internal beats external)",
+                  "   (internal beats external)",
                   "3. In 8.2-8.4 zone:",
-                  "पूर्वत्रासिद्धम्",
-                  "(a later rule is not-yet-applied for earlier ones)",
+                  "   पूर्वत्रासिद्धम्",
+                  "   (a later rule is not-yet-applied for earlier ones)",
                   "4. Sthānivad-bhāva (1.1.56)",
-                  "(substitute = original for further rules)",
+                  "   (substitute = original for further rules)",
                   "5. Vipratiṣedha (1.4.2)",
-                  "(later rule wins — last resort)",
+                  "   (later rule wins — last resort)",
                   "+ AVYAYA = indeclinables",
-                  "(च, वा, हि, एव, तत्र, यथा...)",
+                  "  (च, वा, हि, एव, तत्र, यथा...)",
                   "Panini's decision algorithm — 2,500 years before computer science."
                 ],
                 "memorizeSeconds": 12,
@@ -9915,9 +9915,9 @@ export const GENERATED_CHAPTERS: SourceChapter[] = [
                   "3. Read grammatical cases (gen = \"of\", loc = \"before/in\", nom = \"is/becomes\")",
                   "4. Apply paribhāṣā for ambiguities",
                   "\"इको यणचि\" =",
-                  "→ \"OF इक् (इ उ ऋ ऌ)\"",
-                  "→ \"[becomes] यण् (य व र ल)\"",
-                  "→ \"BEFORE अच् (any vowel)\"",
+                  "  → \"OF इक् (इ उ ऋ ऌ)\"",
+                  "  → \"[becomes] यण् (य व र ल)\"",
+                  "  → \"BEFORE अच् (any vowel)\"",
                   "5 syllables → covers 4 sound changes."
                 ],
                 "memorizeSeconds": 12,
@@ -10883,11 +10883,11 @@ export const GENERATED_CHAPTERS: SourceChapter[] = [
                 "memorizeTitle": "📸 Yoga-sūtra 1.1–1.3:",
                 "memorizeItems": [
                   "1.1 अथ योगानुशासनम्",
-                  "\"Now, the teaching of yoga.\"",
+                  "   \"Now, the teaching of yoga.\"",
                   "1.2 योगश्चित्तवृत्तिनिरोधः",
-                  "\"Yoga is the stilling of the mind's fluctuations.\"",
+                  "   \"Yoga is the stilling of the mind's fluctuations.\"",
                   "1.3 तदा द्रष्टुः स्वरूपेऽवस्थानम्",
-                  "\"Then the seer abides in its own nature.\""
+                  "   \"Then the seer abides in its own nature.\""
                 ],
                 "memorizeSeconds": 10,
                 "question": "🧠 Which sūtra defines yoga?",

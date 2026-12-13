@@ -2,7 +2,7 @@
 // Run with `npm test` (node:test; Node strips the TypeScript types itself).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { isSeparatorLine, memorizeMarker, scrambleOrderItems } from './exerciseText.ts';
+import { isIndentedItem, isSeparatorLine, memorizeMarker, scrambleOrderItems } from './exerciseText.ts';
 import { GENERATED_CHAPTERS } from '../data/generated/curriculum.ts';
 
 const bookExercises = GENERATED_CHAPTERS.flatMap((c) => c.units.flatMap((u) => u.lessons.flatMap((l) => l.exercises)));
@@ -62,6 +62,39 @@ test('memorizeMarker: no krama list in the book is numbered twice', () => {
   }
   const sutras = bookExercises.find((ex) => ex.id === 'ex-11-1-4');
   assert.deepEqual(sutras?.memorizeItems?.map((item, i) => rendered(item, i, true)), ['1. अ इ उ ण्', '2. ऋ ऌ क्', '3. ए ओ ङ्', '4. ऐ औ च्']);
+});
+
+test('isIndentedItem: a line with leading spaces continues the item above it', () => {
+  assert.equal(isIndentedItem('   संघे शक्तिः'), true);
+  assert.equal(isIndentedItem('  → अदर्शनं लोपः'), true);
+  assert.equal(isIndentedItem('\t"Now, the teaching of yoga."'), true);
+  assert.equal(isIndentedItem('🦉 Unity is strength'), false);
+  assert.equal(isIndentedItem('1. दीर्घ: same vowel merges long'), false);
+  assert.equal(isIndentedItem('   '), false);
+  assert.equal(isIndentedItem(''), false);
+});
+
+test('memorizeMarker: an indented item gets no marker of its own', () => {
+  assert.equal(memorizeMarker('   अ+अ=आ, इ+इ=ई, उ+उ=ऊ', 1), '');
+  assert.equal(memorizeMarker('  → अदर्शनं लोपः', 1), '');
+  assert.equal(memorizeMarker('   = Intellectual journey', 1), '');
+  assert.equal(memorizeMarker('   संघे शक्तिः', 1, true), '');
+});
+
+test('memory lists keep the app\'s indentation: each indented line sits under an item', () => {
+  const indented = bookExercises.filter((ex) => ex.memorizeItems?.some(isIndentedItem)).map((ex) => ex.id);
+  assert.deepEqual(indented, ['ex-4-5-5', 'ex-8-1-5', 'ex-10-4-5', 'ex-11-15-7', 'ex-11-26-9', 'ex-12-8-7', 'ex-14-3-6']);
+  for (const ex of bookExercises) {
+    assert.ok(!isIndentedItem(ex.memorizeItems?.[0] ?? ''), `${ex.id} starts with an indented line`);
+  }
+  // Lesson 8.1 Ex.5: four morals, each English line with its Sanskrit maxim under it.
+  const morals = bookExercises.find((ex) => ex.id === 'ex-8-1-5')?.memorizeItems ?? [];
+  assert.deepEqual(morals.map((item, i) => [memorizeMarker(item, i), item.trim()]), [
+    ['•', '🦉 Unity is strength'], ['', 'संघे शक्तिः'],
+    ['•', '🐢 Heed wise friends (tortoise & geese)'], ['', 'सुहृदां वचनं शृणु'],
+    ['•', '🦁 Think before you act'], ['', 'अपरीक्षितं न कुर्यात्'],
+    ['•', '🐦 The learned are honored everywhere'], ['', 'विद्वान् सर्वत्र पूज्यते'],
+  ]);
 });
 
 test('scrambleOrderItems: the same tiles, never the answer, its reverse or a rotation of it', () => {

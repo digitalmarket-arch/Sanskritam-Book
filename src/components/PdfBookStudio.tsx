@@ -1,7 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import { Download, Printer, Volume2, Eye, EyeOff, FileText, BookOpen, Search } from 'lucide-react';
 import { CURRICULUM_CHAPTERS, CURRICULUM_STATS, CurriculumChapter } from '../data/curriculumData';
-import { isSeparatorLine, memorizeMarker, scrambleOrderItems } from '../utils/exerciseText';
+import { isIndentedItem, isSeparatorLine, memorizeMarker, scrambleOrderItems } from '../utils/exerciseText';
 import { soundEngine } from '../utils/soundEngine';
 
 const PAGES = CURRICULUM_STATS.pdfPages;
@@ -382,11 +382,15 @@ export const PdfBookStudio: React.FC = () => {
                                             <div className="font-semibold text-slate-700">
                                               Memorize ({ex.memorizeSeconds}s){ex.memorizeTitle ? `: ${ex.memorizeTitle}` : ':'}
                                             </div>
-                                            {ex.memorizeItems.map((m, mi) => (
-                                              <div key={mi}>
-                                                {memorizeMarker(m, mi, ex.memorizeOrdered)} {m}
-                                              </div>
-                                            ))}
+                                            {ex.memorizeItems.map((m, mi) => {
+                                              const marker = memorizeMarker(m, mi, ex.memorizeOrdered);
+                                              return (
+                                                <div key={mi} className={isIndentedItem(m) ? 'pl-5' : undefined}>
+                                                  {marker && `${marker} `}
+                                                  {m.trim()}
+                                                </div>
+                                              );
+                                            })}
                                           </div>
                                         )}
                                         {ex.revealText && (

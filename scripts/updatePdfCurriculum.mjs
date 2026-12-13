@@ -61,8 +61,9 @@ function loadGeneratedData() {
   return { chapters: GENERATED_CHAPTERS, source: GENERATED_SOURCE };
 }
 
-/** The marker (number, bullet or none) in front of a memory-list item, as the web book shows it. */
-const { memorizeMarker } = loadTsModule(TEXT_HELPERS_FILE);
+/** The marker (number, bullet or none) in front of a memory-list item, and whether the item is
+ *  an indented line that belongs to the item above it — as the web book shows them. */
+const { memorizeMarker, isIndentedItem } = loadTsModule(TEXT_HELPERS_FILE);
 
 function countBook(chapters) {
   const units = chapters.flatMap((c) => c.units);
@@ -337,7 +338,8 @@ function typeset({ chapters, source }, knownIndex) {
           if (ex.memorizeTitle) para(ex.memorizeTitle, { style: 'bold', indent: 10, after: 0.1 });
           ex.memorizeItems.forEach((item, i) => {
             const marker = memorizeMarker(item, i, ex.memorizeOrdered);
-            para(marker ? `${marker} ${item}` : item, { indent: 10, after: 0.02 });
+            if (isIndentedItem(item)) para(item.trim(), { indent: 28, after: 0.02 });
+            else para(marker ? `${marker} ${item}` : item, { indent: 10, after: 0.02 });
           });
           doc.moveDown(0.25);
         }

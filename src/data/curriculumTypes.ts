@@ -41,6 +41,7 @@ export interface CurriculumExercise {
   audioPlayed?: string;
   revealText?: string;
   memorizeTitle?: string;
+  /** Lines to memorize. A line with leading spaces belongs to the item above it. */
   memorizeItems?: string[];
   /** Show memorizeItems as a numbered sequence (krama). */
   memorizeOrdered?: boolean;

@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Volume2, Play, RotateCcw, CheckCircle2, AlertTriangle, ArrowRight, Sparkles } from 'lucide-react';
 import { CurriculumExercise } from '../data/curriculumData';
 import { soundEngine } from '../utils/soundEngine';
-import { isSeparatorLine, memorizeMarker, scrambleOrderItems } from '../utils/exerciseText';
+import { isIndentedItem, isSeparatorLine, memorizeMarker, scrambleOrderItems } from '../utils/exerciseText';
 
 interface ExercisePlayerProps {
   exercise: CurriculumExercise;
@@ -433,12 +433,21 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
                       {exercise.memorizeTitle}
                     </div>
                   )}
-                  <ul className="space-y-2">
-                    {exercise.memorizeItems?.map((item, i) => (
-                      <li key={i} className="text-sm font-medium text-slate-800 font-devanagari [overflow-wrap:anywhere]">
-                        {memorizeMarker(item, i, exercise.memorizeOrdered)} {item}
-                      </li>
-                    ))}
+                  <ul>
+                    {exercise.memorizeItems?.map((item, i) => {
+                      const marker = memorizeMarker(item, i, exercise.memorizeOrdered);
+                      return (
+                        <li
+                          key={i}
+                          className={`text-sm font-medium text-slate-800 font-devanagari [overflow-wrap:anywhere] ${
+                            isIndentedItem(item) ? 'mt-0.5 pl-6' : 'mt-2 first:mt-0'
+                          }`}
+                        >
+                          {marker && `${marker} `}
+                          {item.trim()}
+                        </li>
+                      );
+                    })}
                   </ul>
                 </div>
               )}

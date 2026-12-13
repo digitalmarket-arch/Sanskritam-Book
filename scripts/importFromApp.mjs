@@ -36,7 +36,8 @@
  *     dhyan       → meditation  duration → durationSeconds, first line → sanskritPrompt,
  *                               lines without Latin letters → hindiPrompt, the rest → englishPrompt
  *     shruti      → listening   preText, audio → audioPlayed, revealText, q/options/answer
- *     smriti      → memory      showText: first line → memorizeTitle, other lines → memorizeItems,
+ *     smriti      → memory      showText: first line → memorizeTitle, other non-empty lines → memorizeItems
+ *                               (indentation kept: an indented line belongs to the item above it),
  *                               showTime → memorizeSeconds, q/options/answer
  *     krama       → memory      title → memorizeTitle, sequence → memorizeItems (numbered), q/options/answer
  *     listen_pick → listening   prompt → question, tiles → options, correctIndex = index of the answer tile
@@ -221,12 +222,14 @@ function mapExercise(ex, lessonId, index) {
     case 'smriti': {
       check(ex.showTime > 0, where, 'missing showTime');
       const { heading, body } = headingAndBody(ex.showText);
+      // Body lines keep their leading spaces: the app shows showText verbatim, and an indented
+      // line (a moral's Sanskrit, a rule's examples, a sūtra's translation) sits under its item.
       const items = body.length > 0 ? body : [heading];
       return {
         ...base,
         type: 'memory',
         ...(body.length > 0 && { memorizeTitle: heading }),
-        memorizeItems: items.map((l) => l.trim()),
+        memorizeItems: [...items],
         memorizeSeconds: ex.showTime,
         ...choiceFields(ex, where),
       };
