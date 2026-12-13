@@ -59,6 +59,12 @@ export const scrambleOrderItems = (items: string[]) => {
   return [items[1], items[0], ...items.slice(2)];
 };
 
-/** Bullet for a memorize item, unless it already starts with its own number or bullet. */
-export const memorizeMarker = (item: string, index: number, ordered?: boolean) =>
-  ordered ? `${index + 1}.` : /^\s*(\d+[.)]|[•·*–—-])\s/u.test(item) ? '' : '•';
+/**
+ * The marker in front of a memorize item ('' for none). A step of an ordered (krama) list
+ * gets its number, unless it already starts with that number ("1. अ इ उ ण्"); any other
+ * item gets a bullet, unless it already starts with its own number or bullet.
+ */
+export const memorizeMarker = (item: string, index: number, ordered?: boolean) => {
+  if (ordered) return new RegExp(`^\\s*${index + 1}[.)]\\s`, 'u').test(item) ? '' : `${index + 1}.`;
+  return /^\s*(\d+[.)]|[•·*–—-])\s/u.test(item) ? '' : '•';
+};

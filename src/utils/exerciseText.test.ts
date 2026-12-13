@@ -29,9 +29,39 @@ test('memorizeMarker: an unordered item gets a bullet unless it brings its own n
   assert.equal(memorizeMarker('1.1 अथ योगानुशासनम्', 0), '•');
 });
 
+/** A memory-list line as the player, the book view and the PDF print it. */
+const rendered = (item: string, index: number, ordered?: boolean) => {
+  const marker = memorizeMarker(item, index, ordered);
+  return marker ? `${marker} ${item}` : item;
+};
+
 test('memorizeMarker: an ordered (krama) item is numbered by its position', () => {
   assert.equal(memorizeMarker('अ इ उ ण्', 0, true), '1.');
   assert.equal(memorizeMarker('ऋ ऌ क्', 1, true), '2.');
+});
+
+test('memorizeMarker: an ordered item that starts with its own position is not numbered again', () => {
+  assert.equal(rendered('1. अ इ उ ण्', 0, true), '1. अ इ उ ण्');
+  assert.equal(rendered('2. ऋ ऌ क्', 1, true), '2. ऋ ऌ क्');
+  assert.equal(rendered('10) दशमी', 9, true), '10) दशमी');
+  // Any other leading number is part of the item.
+  assert.equal(rendered('2. ऋ ऌ क्', 0, true), '1. 2. ऋ ऌ क्');
+  assert.equal(rendered('10. दशमी', 0, true), '1. 10. दशमी');
+  assert.equal(rendered('1 भू — शप् (-अ-)', 0, true), '1. 1 भू — शप् (-अ-)');
+});
+
+test('memorizeMarker: no krama list in the book is numbered twice', () => {
+  const krama = bookExercises.filter((ex) => ex.type === 'memory' && ex.memorizeOrdered);
+  assert.ok(krama.length > 0);
+  for (const ex of krama) {
+    (ex.memorizeItems ?? []).forEach((item, i) => {
+      const line = rendered(item, i, true);
+      assert.ok(line.startsWith(`${i + 1}.`) || line.startsWith(`${i + 1})`), `${ex.id}: ${line}`);
+      assert.doesNotMatch(line, /^\s*\d+[.)]\s+\d+[.)]\s/u, ex.id);
+    });
+  }
+  const sutras = bookExercises.find((ex) => ex.id === 'ex-11-1-4');
+  assert.deepEqual(sutras?.memorizeItems?.map((item, i) => rendered(item, i, true)), ['1. अ इ उ ण्', '2. ऋ ऌ क्', '3. ए ओ ङ्', '4. ऐ औ च्']);
 });
 
 test('scrambleOrderItems: the same tiles, never the answer, its reverse or a rotation of it', () => {
