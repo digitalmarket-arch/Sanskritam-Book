@@ -30,17 +30,28 @@ Do not edit these files by hand. The next import overwrites them:
 | `Sanskritam-Curriculum.pdf` and `public/Sanskritam-Curriculum.pdf` | `npm run pdf` |
 | `src/data/generated/pdfPageIndex.ts` (PDF page numbers) | `npm run pdf` |
 
-`public/Sanskritam-Curriculum-Original-137p.pdf` is the old Word export. It
-is kept for reference only, and nothing changes it.
+`archive/Sanskritam-Curriculum-Original-137p.pdf` is the old Word export,
+kept for reference only, and nothing changes it. It is out of date: it was
+written before the app's lessons were fact-checked, so some of its statements
+are wrong. It is not part of the website: only the files in `public/` are
+published.
 
 ## Run the web book on your computer
 
 You need [Node.js](https://nodejs.org) version **22.18 or later**. The tests
 use a feature that older versions lack.
 
-```bash
-npm install
-```
+Install the packages with **one** of these commands:
+
+- `bun install` installs the exact versions recorded in `bun.lock`, the
+  lockfile this project came with from Google AI Studio. Use it before you
+  re-typeset the PDF, so the pages come out the same. It needs
+  [Bun](https://bun.sh).
+- `npm install` also works, but npm does not read `bun.lock`, so it may pick
+  newer versions of some packages. That is fine for running and building the
+  site, but a newer font or PDF package can move line breaks in the PDF.
+
+Then start the site:
 
 ```bash
 npm run dev
@@ -79,7 +90,7 @@ npm run build
 ```
 
 - `npm test` runs the tests in `src/**/*.test.ts`. They cover the
-  exercise-text rules and the alphabet data.
+  exercise-text rules, the alphabet data and the choice of reading voice.
 - `npm run lint` checks the TypeScript types.
 - `npm run build` makes the site in `dist/`.
 
@@ -91,6 +102,12 @@ The web book has no accounts and no server of its own.
   only.
 - **Fonts** load from Google Fonts. So when the page opens, Google sees your
   IP address, as with any website that uses Google Fonts.
+- **Reading aloud** (the Listen buttons, choosing a letter in the Phonetics
+  Lab) uses your browser's own text-to-speech. The web book prefers a voice
+  that runs on your device. If the browser has only an online voice for Hindi
+  or Sanskrit (for example Chrome's "Google" voices or Edge's "Online" voices),
+  the text being read is sent to the browser maker to be spoken. That text is
+  lesson content, not anything about you.
 - **The microphone** is used only after you press the voice-command button.
   Voice commands use your browser's own speech recognition. In Chrome, that
   sends the audio to Google to turn it into text. If you never press the

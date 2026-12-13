@@ -10,7 +10,7 @@
  * Writes  Sanskritam-Curriculum.pdf and public/Sanskritam-Curriculum.pdf (identical files)
  *         src/data/generated/pdfPageIndex.ts (the page each chapter, unit and lesson starts on;
  *         the site uses it for its "PDF p." references and page counts)
- * Leaves  public/Sanskritam-Curriculum-Original-137p.pdf (the old Word export) untouched.
+ * Leaves  archive/Sanskritam-Curriculum-Original-137p.pdf (the old Word export) untouched.
  *
  * The whole book — cover, contents and all chapters — is typeset from the data, with every
  * answer marked ✓. It is laid out twice: the first pass finds the page numbers, the second
