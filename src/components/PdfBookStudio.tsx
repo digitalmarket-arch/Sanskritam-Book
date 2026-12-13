@@ -317,7 +317,13 @@ export const PdfBookStudio: React.FC = () => {
                                           <span className="text-4xl font-bold text-slate-900">
                                             {ex.letter}
                                           </span>
-                                          <span className="text-slate-600">
+                                          <span className="min-w-0 text-slate-600 [overflow-wrap:anywhere]">
+                                            {ex.transliteration && (
+                                              <>
+                                                <span className="font-semibold text-slate-900">{ex.transliteration}</span>
+                                                {' · '}
+                                              </>
+                                            )}
                                             {ex.pronunciationGuide} · {ex.hindiExample}
                                           </span>
                                         </div>
@@ -335,6 +341,17 @@ export const PdfBookStudio: React.FC = () => {
                                           <span className="font-semibold">Articulation: </span>
                                           {ex.articulationPoint}
                                         </div>
+                                        {ex.articulationDetail && (
+                                          <div className="text-slate-600">{ex.articulationDetail}</div>
+                                        )}
+                                        {ex.exampleWords && ex.exampleWords.length > 0 && (
+                                          <div>
+                                            <span className="font-semibold">Example words: </span>
+                                            {ex.exampleWords
+                                              .map((w) => `${w.sanskrit} (${w.translit}) — ${w.meaning}`)
+                                              .join(' · ')}
+                                          </div>
+                                        )}
                                       </div>
                                     )}
 
