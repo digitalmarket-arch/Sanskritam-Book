@@ -2,7 +2,13 @@
 // Run with `npm test` (node:test; Node strips the TypeScript types itself).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { isSeparatorLine, memorizeMarker } from './exerciseText.ts';
+import { isSeparatorLine, memorizeMarker, scrambleOrderItems } from './exerciseText.ts';
+import { GENERATED_CHAPTERS } from '../data/generated/curriculum.ts';
+
+const bookExercises = GENERATED_CHAPTERS.flatMap((c) => c.units.flatMap((u) => u.lessons.flatMap((l) => l.exercises)));
+
+/** The answer rotated to start at each item (rotation 0 is the answer itself). */
+const rotations = (items: string[]) => items.map((_, k) => [...items.slice(k), ...items.slice(0, k)]);
 
 test('isSeparatorLine: box-drawing rules are dividers; text and blank lines are not', () => {
   assert.equal(isSeparatorLine('══════════'), true);
@@ -26,4 +32,46 @@ test('memorizeMarker: an unordered item gets a bullet unless it brings its own n
 test('memorizeMarker: an ordered (krama) item is numbered by its position', () => {
   assert.equal(memorizeMarker('अ इ उ ण्', 0, true), '1.');
   assert.equal(memorizeMarker('ऋ ऌ क्', 1, true), '2.');
+});
+
+test('scrambleOrderItems: the same tiles, never the answer, its reverse or a rotation of it', () => {
+  const answer = ['अ (a)', 'आ (aa)', 'इ (i)', 'ई (ee)'];
+  const tiles = scrambleOrderItems(answer);
+  assert.deepEqual([...tiles].sort(), [...answer].sort());
+  for (const order of [...rotations(answer), [...answer].reverse()]) assert.notDeepEqual(tiles, order);
+});
+
+test('scrambleOrderItems: the same items always give the same tiles, and the input is not changed', () => {
+  const answer = ['क-वर्ग', 'च-वर्ग', 'ट-वर्ग', 'त-वर्ग', 'प-वर्ग'];
+  const copy = [...answer];
+  assert.deepEqual(scrambleOrderItems(answer), scrambleOrderItems(copy));
+  assert.deepEqual(answer, copy);
+});
+
+test('scrambleOrderItems: three items leave the two orders that are neither reversed nor rotated', () => {
+  for (const answer of [['a', 'b', 'c'], ['असतो मा सद्गमय', 'तमसो मा ज्योतिर्गमय', 'मृत्योर्मा अमृतं गमय']]) {
+    const positions = scrambleOrderItems(answer).map((t) => answer.indexOf(t) + 1).join(',');
+    assert.ok(positions === '1,3,2' || positions === '2,1,3', positions);
+  }
+});
+
+test('scrambleOrderItems: two items can only be swapped, and one stays put', () => {
+  assert.deepEqual(scrambleOrderItems(['a', 'b']), ['b', 'a']);
+  assert.deepEqual(scrambleOrderItems(['a']), ['a']);
+  assert.deepEqual(scrambleOrderItems([]), []);
+});
+
+test('scrambleOrderItems: no tap-in-order exercise in the book is solved by tapping straight across', () => {
+  const orderExercises = bookExercises.filter((ex) => ex.type === 'order');
+  assert.ok(orderExercises.length > 0);
+  for (const ex of orderExercises) {
+    const answer = ex.orderItems ?? [];
+    const tiles = scrambleOrderItems(answer);
+    assert.deepEqual([...tiles].sort(), [...answer].sort(), ex.id);
+    assert.notDeepEqual(tiles, answer, `${ex.id}: left to right`);
+    assert.notDeepEqual([...tiles].reverse(), answer, `${ex.id}: right to left`);
+    if (answer.length >= 3) {
+      for (const order of rotations(answer)) assert.notDeepEqual(tiles, order, `${ex.id}: a rotation`);
+    }
+  }
 });
