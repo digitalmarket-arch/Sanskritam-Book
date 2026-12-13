@@ -1,4 +1,5 @@
-// Small text helpers shared by the interactive player and the typeset book view.
+// Small text helpers shared by the interactive player, the typeset book view and the PDF
+// script (scripts/updatePdfCurriculum.mjs loads this file, so keep it free of imports).
 
 /** A line made only of box-drawing rules (═══) is a divider, not content. */
 export const isSeparatorLine = (line: string) => /^[\s═─━]+$/u.test(line) && line.trim().length > 0;

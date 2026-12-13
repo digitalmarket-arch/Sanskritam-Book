@@ -5,6 +5,8 @@
  *   Usage:  node scripts/updatePdfCurriculum.mjs      (or: npm run pdf)
  *
  * Reads   src/data/generated/curriculum.ts  (written by scripts/importFromApp.mjs from SanskritamApp)
+ *         src/utils/exerciseText.ts         (the web book's marker rule for memory lists, so the
+ *                                            PDF numbers and bullets them exactly as the site does)
  * Writes  Sanskritam-Curriculum.pdf and public/Sanskritam-Curriculum.pdf (identical files)
  *         src/data/generated/pdfPageIndex.ts (the page each chapter, unit and lesson starts on;
  *         the site uses it for its "PDF p." references and page counts)
@@ -36,22 +38,31 @@ import PDFDocument from 'pdfkit';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_FILE = path.join(ROOT, 'src/data/generated/curriculum.ts');
 const INDEX_FILE = path.join(ROOT, 'src/data/generated/pdfPageIndex.ts');
+const TEXT_HELPERS_FILE = path.join(ROOT, 'src/utils/exerciseText.ts');
 const OUTPUTS = [path.join(ROOT, 'Sanskritam-Curriculum.pdf'), path.join(ROOT, 'public/Sanskritam-Curriculum.pdf')];
 
 // ─── Data ────────────────────────────────────────────────────────────────────
+
+/** Transpile one of the book's dependency-free TS modules and return its exports. */
+function loadTsModule(file) {
+  const { outputText } = ts.transpileModule(fs.readFileSync(file, 'utf8'), {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
+  });
+  const module = { exports: {} };
+  vm.runInNewContext(outputText, { module, exports: module.exports }, { filename: file });
+  return module.exports;
+}
 
 function loadGeneratedData() {
   if (!fs.existsSync(DATA_FILE)) {
     throw new Error(`${path.relative(ROOT, DATA_FILE)} is missing — run \`npm run import:app -- <path-to-SanskritamApp>\` first`);
   }
-  const { outputText } = ts.transpileModule(fs.readFileSync(DATA_FILE, 'utf8'), {
-    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
-  });
-  const module = { exports: {} };
-  vm.runInNewContext(outputText, { module, exports: module.exports }, { filename: DATA_FILE });
-  const { GENERATED_CHAPTERS, GENERATED_SOURCE } = JSON.parse(JSON.stringify(module.exports));
+  const { GENERATED_CHAPTERS, GENERATED_SOURCE } = JSON.parse(JSON.stringify(loadTsModule(DATA_FILE)));
   return { chapters: GENERATED_CHAPTERS, source: GENERATED_SOURCE };
 }
+
+/** The marker (number, bullet or none) in front of a memory-list item, as the web book shows it. */
+const { memorizeMarker } = loadTsModule(TEXT_HELPERS_FILE);
 
 function countBook(chapters) {
   const units = chapters.flatMap((c) => c.units);
@@ -325,9 +336,8 @@ function typeset({ chapters, source }, knownIndex) {
           label(`MEMORIZE (${ex.memorizeSeconds} s)`, COLORS.memory);
           if (ex.memorizeTitle) para(ex.memorizeTitle, { style: 'bold', indent: 10, after: 0.1 });
           ex.memorizeItems.forEach((item, i) => {
-            // Items that already start with their own number or bullet keep it.
-            const marker = ex.memorizeOrdered ? `${i + 1}. ` : /^\s*(\d+[.)]|[•·*–—-])\s/u.test(item) ? '' : '• ';
-            para(`${marker}${item}`, { indent: 10, after: 0.02 });
+            const marker = memorizeMarker(item, i, ex.memorizeOrdered);
+            para(marker ? `${marker} ${item}` : item, { indent: 10, after: 0.02 });
           });
           doc.moveDown(0.25);
         }
