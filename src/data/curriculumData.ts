@@ -40,7 +40,7 @@ export const CURRICULUM_STATS = (() => {
 // importer, so their logic and data match the app's fact-checked versions.
 
 export { VARNAMALA_PHONEMES, VARNAMALA_COUNTS, ARTICULATION_PLACES } from './varnamala';
-export type { PhonemeEntry, ArticulationPlace, LetterCardMnemonic } from './varnamala';
+export type { PhonemeEntry, ArticulationPlace, LetterCardMnemonic, ElementAssociation } from './varnamala';
 
 export { MAHESHVARA_SUTRAS, FAMOUS_PRATYAHARAS, expandPratyahara } from './app/pratyahara';
 export type { MaheshvaraSutra, FamousPratyahara, Pratyahara } from './app/pratyahara';

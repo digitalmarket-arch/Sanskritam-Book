@@ -3,8 +3,10 @@
 //
 // Only phonetic facts live here. Meanings and deity associations are not facts about
 // the letters: they come from the app's letter cards in Lessons 1.1–2.8 (25 letters),
-// which present them as traditional mnemonics. Letters without a card get none.
-import { GENERATED_CHAPTERS } from './generated/curriculum';
+// which present them as traditional mnemonics, and the elements of the four semivowels
+// come from Lesson 2.6's match exercise (ल and व have no letter card). Both are read
+// from the generated curriculum. Other letters get none.
+import { GENERATED_CHAPTERS } from './generated/curriculum.ts';
 
 export type ArticulationPlace = 'kantha' | 'talu' | 'murdha' | 'danta' | 'oshtha' | 'nasika';
 
@@ -27,6 +29,16 @@ export interface LetterCardMnemonic {
   words: { sanskrit: string; translit: string; meaning: string }[];
 }
 
+/** The element a lesson's match exercise pairs a semivowel with (Lesson 2.6: ल → Earth). */
+export interface ElementAssociation {
+  /** Lesson whose match exercise teaches it, e.g. '2.6'. */
+  lesson: string;
+  /** That exercise's prompt, e.g. 'Semi-vowels = Elements'. */
+  prompt: string;
+  /** The element as the exercise's tile gives it, e.g. 'Earth / पृथ्वी 🌍'. */
+  element: string;
+}
+
 export interface PhonemeEntry {
   devanagari: string;
   iast: string;
@@ -40,9 +52,11 @@ export interface PhonemeEntry {
   examples: string[];
   /** The app's letter card for this sound, when the course has one. */
   card?: LetterCardMnemonic;
+  /** The element the course pairs this sound with (the four semivowels). */
+  element?: ElementAssociation;
 }
 
-type StaticPhoneme = Omit<PhonemeEntry, 'card'>;
+type StaticPhoneme = Omit<PhonemeEntry, 'card' | 'element'>;
 
 const SHORT = 'Hrasva — short vowel (ह्रस्व)';
 const LONG = 'Dīrgha — long vowel (दीर्घ)';
@@ -129,36 +143,63 @@ const STATIC_PHONEMES: StaticPhoneme[] = [
   { devanagari: 'ह', iast: 'ha', ipaHint: "ha (as in 'hello')", category: 'sibilant', places: ['kantha'], voicing: 'Ūṣman — voiced aspirate (ऊष्म)', lesson: '2.7', examples: [] },
 ];
 
-/** The app's letter cards from Chapters 1–2 (Lessons 1.1–2.8), by letter. */
+/** The lessons of Chapters 1–2 (Lessons 1.1–2.8), where the course teaches the letters. */
+const LETTER_LESSONS = GENERATED_CHAPTERS.filter((c) => c.number <= 2).flatMap((c) => c.units.flatMap((u) => u.lessons));
+
+/** The app's letter cards from Chapters 1–2, by letter. */
 function letterCards(): Map<string, LetterCardMnemonic> {
   const cards = new Map<string, LetterCardMnemonic>();
-  for (const chapter of GENERATED_CHAPTERS.filter((c) => c.number <= 2)) {
-    for (const unit of chapter.units) {
-      for (const lesson of unit.lessons) {
-        for (const ex of lesson.exercises) {
-          if (ex.type !== 'letter_card' || !ex.letter || cards.has(ex.letter)) continue;
-          cards.set(ex.letter, {
-            lesson: lesson.number,
-            pronunciation: ex.pronunciationGuide ?? '',
-            meaning: ex.meaning ?? '',
-            deity: ex.deity ?? '',
-            deityNote: ex.deityLore ?? '',
-            words: ex.exampleWords ?? [],
-          });
-        }
-      }
+  for (const lesson of LETTER_LESSONS) {
+    for (const ex of lesson.exercises) {
+      if (ex.type !== 'letter_card' || !ex.letter || cards.has(ex.letter)) continue;
+      cards.set(ex.letter, {
+        lesson: lesson.number,
+        pronunciation: ex.pronunciationGuide ?? '',
+        meaning: ex.meaning ?? '',
+        deity: ex.deity ?? '',
+        deityNote: ex.deityLore ?? '',
+        words: ex.exampleWords ?? [],
+      });
     }
   }
   return cards;
 }
 
+/**
+ * The element of each semivowel, from the match exercise of the lesson that teaches them
+ * (Lesson 2.6, "Semi-vowels = Elements"), by letter: its left tile names the letter,
+ * "ल (la)", and its right tile the element, "Earth / पृथ्वी 🌍".
+ */
+function semivowelElements(): Map<string, ElementAssociation> {
+  const taughtIn = new Map(STATIC_PHONEMES.filter((p) => p.category === 'semivowel').map((p) => [p.devanagari, p.lesson]));
+  const elements = new Map<string, ElementAssociation>();
+  for (const lesson of LETTER_LESSONS) {
+    for (const ex of lesson.exercises) {
+      if (ex.type !== 'match' || !/element/iu.test(ex.matchPrompt ?? '')) continue;
+      for (const { left, right } of ex.pairs ?? []) {
+        const letter = left.trim().split(/\s/u)[0];
+        if (taughtIn.get(letter) !== lesson.number || elements.has(letter)) continue;
+        elements.set(letter, {
+          lesson: lesson.number,
+          prompt: (ex.matchPrompt ?? '').replace(/:\s*$/u, ''),
+          element: right,
+        });
+      }
+    }
+  }
+  return elements;
+}
+
 const CARDS = letterCards();
+const ELEMENTS = semivowelElements();
 
 export const VARNAMALA_PHONEMES: PhonemeEntry[] = STATIC_PHONEMES.map((p) => {
   const card = CARDS.get(p.devanagari);
-  if (!card) return p;
+  const element = ELEMENTS.get(p.devanagari);
+  const entry: PhonemeEntry = element ? { ...p, element } : p;
+  if (!card) return entry;
   return {
-    ...p,
+    ...entry,
     lesson: card.lesson,
     ipaHint: card.pronunciation || p.ipaHint,
     examples: card.words.map((w) => `${w.sanskrit} (${w.translit}) — ${w.meaning}`),

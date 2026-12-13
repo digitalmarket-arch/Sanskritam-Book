@@ -41,7 +41,7 @@ export const PhoneticsLab: React.FC = () => {
     soundEngine.speakSanskrit(p.devanagari);
   };
 
-  const card = activePhoneme.card;
+  const { card, element } = activePhoneme;
 
   return (
     <div className="space-y-8">
@@ -277,10 +277,25 @@ export const PhoneticsLab: React.FC = () => {
                   </p>
                 </div>
               ) : (
-                <p className="text-xs text-slate-500">
-                  The course teaches no mnemonic or deity association for this sound; learn it by its place and
-                  manner of articulation (Lesson {activePhoneme.lesson}).
-                </p>
+                !element && (
+                  <p className="text-xs text-slate-500">
+                    The course has no letter card for {activePhoneme.devanagari}, so there is no mnemonic or deity
+                    association to show; learn it by its place and manner of articulation (Lesson {activePhoneme.lesson}).
+                  </p>
+                )
+              )}
+              {element && (
+                <div className="rounded-lg border border-emerald-200 bg-emerald-50/60 p-3 space-y-1.5">
+                  <div className="text-xs font-mono text-emerald-800">
+                    ELEMENT ASSOCIATION · LESSON {element.lesson}
+                  </div>
+                  <div className="font-semibold text-slate-900 font-devanagari">{element.element}</div>
+                  <p className="text-[11px] text-slate-500">
+                    From Lesson {element.lesson}’s match exercise “{element.prompt}”
+                    {card ? '' : `; the course has no letter card for ${activePhoneme.devanagari}`}. A memory aid used in
+                    teaching, not a phonetic property of the sound.
+                  </p>
+                </div>
               )}
               {activePhoneme.examples.length > 0 && (
                 <div>
