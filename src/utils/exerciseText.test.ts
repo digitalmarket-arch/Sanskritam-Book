@@ -35,6 +35,26 @@ const rendered = (item: string, index: number, ordered?: boolean) => {
   return marker ? `${marker} ${item}` : item;
 };
 
+test('memorizeMarker: an item that brings its own ✦ or + bullet gets no second one', () => {
+  assert.equal(rendered('✦ All sounds, all sandhi, all cases', 0), '✦ All sounds, all sandhi, all cases');
+  assert.equal(rendered('+ AVYAYA = indeclinables', 3), '+ AVYAYA = indeclinables');
+  // Only as a marker: followed by a space, at the start of the line.
+  assert.equal(rendered('+5 XP for each lesson', 0), '• +5 XP for each lesson');
+  assert.equal(rendered('A + B', 0), '• A + B');
+});
+
+test('memorizeMarker: no unordered memory list in the book shows two markers on a line', () => {
+  const lists = bookExercises.filter((ex) => ex.type === 'memory' && !ex.memorizeOrdered);
+  assert.ok(lists.length > 0);
+  for (const ex of lists) {
+    (ex.memorizeItems ?? []).forEach((item, i) => {
+      assert.doesNotMatch(rendered(item, i), /^• [•·*–—✦+-]\s/u, `${ex.id}: ${item}`);
+    });
+  }
+  const goal = bookExercises.find((ex) => ex.id === 'ex-12-9-8');
+  assert.ok(goal?.memorizeItems?.some((item) => item.startsWith('✦ ')), 'ex-12-9-8 still has its ✦ items');
+});
+
 test('memorizeMarker: an ordered (krama) item is numbered by its position', () => {
   assert.equal(memorizeMarker('अ इ उ ण्', 0, true), '1.');
   assert.equal(memorizeMarker('ऋ ऌ क्', 1, true), '2.');

@@ -70,10 +70,10 @@ export const isIndentedItem = (item: string) => /^\s+\S/u.test(item);
  * The marker in front of a memorize item ('' for none). An indented item gets none (see
  * isIndentedItem). A step of an ordered (krama) list gets its number, unless it already
  * starts with that number ("1. अ इ उ ण्"); any other item gets a bullet, unless it already
- * starts with its own number or bullet.
+ * starts with its own number or bullet (•, ·, *, a dash, ✦ or +, followed by a space).
  */
 export const memorizeMarker = (item: string, index: number, ordered?: boolean) => {
   if (isIndentedItem(item)) return '';
   if (ordered) return new RegExp(`^\\s*${index + 1}[.)]\\s`, 'u').test(item) ? '' : `${index + 1}.`;
-  return /^\s*(\d+[.)]|[•·*–—-])\s/u.test(item) ? '' : '•';
+  return /^\s*(\d+[.)]|[•·*–—✦+-])\s/u.test(item) ? '' : '•';
 };
