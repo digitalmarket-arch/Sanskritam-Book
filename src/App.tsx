@@ -390,9 +390,19 @@ export function App() {
 
   const hasStarted = SAVED.returning || completedCount > 0 || recentItems.length > 0;
 
-  const openCurrentLesson = () => {
+  /** Bring a part of the page into view, once React has drawn it. */
+  const scrollToPart = (id: string) =>
+    window.setTimeout(() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' }), 0);
+
+  /** Open a page of the book and go to it: on a phone it starts far below the buttons. */
+  const openTab = (tab: WorkspaceTab) => {
+    setActiveTab(tab);
+    scrollToPart('page');
+  };
+
+  const openLesson = () => {
     setActiveTab('curriculum');
-    window.setTimeout(() => document.getElementById('lesson')?.scrollIntoView({ behavior: 'smooth' }), 0);
+    scrollToPart('lesson');
   };
 
   const selectChapter = (cIdx: number, uIdx = 0) => {
@@ -400,7 +410,7 @@ export function App() {
     setSelectedUnitIdx(uIdx);
     setSelectedLessonIdx(0);
     setSelectedExerciseIdx(0);
-    setActiveTab('curriculum');
+    openLesson();
     recordRecentNavigation(cIdx, uIdx, chapterFilter);
   };
 
@@ -865,6 +875,7 @@ export function App() {
           onClick={(e) => {
             e.preventDefault();
             setActiveTab('curriculum');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
           className="text-lg font-bold tracking-tight text-slate-900 font-display whitespace-nowrap shrink-0"
         >
@@ -877,7 +888,7 @@ export function App() {
             href="#curriculum"
             onClick={(e) => {
               e.preventDefault();
-              setActiveTab('curriculum');
+              openTab('curriculum');
             }}
             className={`transition-colors whitespace-nowrap shrink-0 ${
               activeTab === 'curriculum'
@@ -891,7 +902,7 @@ export function App() {
             href="#phonetics"
             onClick={(e) => {
               e.preventDefault();
-              setActiveTab('phonetics');
+              openTab('phonetics');
             }}
             className={`transition-colors whitespace-nowrap shrink-0 ${
               activeTab === 'phonetics'
@@ -905,7 +916,7 @@ export function App() {
             href="#panini"
             onClick={(e) => {
               e.preventDefault();
-              setActiveTab('panini');
+              openTab('panini');
             }}
             className={`transition-colors whitespace-nowrap shrink-0 ${
               activeTab === 'panini'
@@ -919,7 +930,7 @@ export function App() {
             href="#chandas"
             onClick={(e) => {
               e.preventDefault();
-              setActiveTab('chandas');
+              openTab('chandas');
             }}
             className={`transition-colors whitespace-nowrap shrink-0 ${
               activeTab === 'chandas'
@@ -933,7 +944,7 @@ export function App() {
             href="#pdf-book"
             onClick={(e) => {
               e.preventDefault();
-              setActiveTab('pdf_book');
+              openTab('pdf_book');
             }}
             className={`transition-colors whitespace-nowrap shrink-0 ${
               activeTab === 'pdf_book'
@@ -949,9 +960,7 @@ export function App() {
         <div className="flex items-center gap-3 shrink-0">
           <button
             type="button"
-            onClick={() => {
-              setActiveTab('pdf_book');
-            }}
+            onClick={() => openTab('pdf_book')}
             className="px-4 py-2 text-xs font-semibold text-white bg-slate-900 rounded-lg hover:bg-slate-800 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
             Open {CURRICULUM_STATS.chapters}-Chapter PDF
@@ -982,7 +991,8 @@ export function App() {
                 </div>
 
                 <h1 className="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
-                  संस्कृतम् — Complete {CURRICULUM_STATS.chapters}-Chapter Interactive Curriculum
+                  संस्कृतम् — Complete{' '}
+                  <span className="whitespace-nowrap">{CURRICULUM_STATS.chapters}-Chapter</span> Interactive Curriculum
                 </h1>
 
                 <p className="text-base text-slate-600 max-w-2xl leading-relaxed">
@@ -1001,7 +1011,7 @@ export function App() {
               <div className="pt-1 flex flex-wrap items-center gap-3">
                 <button
                   type="button"
-                  onClick={openCurrentLesson}
+                  onClick={openLesson}
                   className="px-4 py-2.5 text-xs font-semibold text-white bg-slate-900 hover:bg-slate-800 rounded-lg transition-colors flex items-center gap-2 whitespace-nowrap shrink-0 cursor-pointer"
                 >
                   <Clock className="w-3.5 h-3.5 text-sky-400" />
@@ -1033,7 +1043,7 @@ export function App() {
                     <button
                       key={item.id}
                       type="button"
-                      onClick={() => setActiveTab(item.id as WorkspaceTab)}
+                      onClick={() => openTab(item.id as WorkspaceTab)}
                       className={`px-3.5 py-2 text-xs font-semibold rounded-lg border transition-colors flex items-center gap-2 whitespace-nowrap shrink-0 cursor-pointer ${
                         active
                           ? 'bg-sky-700 text-white border-sky-700'
@@ -1083,7 +1093,7 @@ export function App() {
                   </a>
                   <button
                     type="button"
-                    onClick={() => setActiveTab('pdf_book')}
+                    onClick={() => openTab('pdf_book')}
                     className="px-3 py-2 text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-100 rounded-lg whitespace-nowrap shrink-0 cursor-pointer"
                   >
                     Read in Browser
@@ -1107,6 +1117,7 @@ export function App() {
           </div>
         </section>
 
+        <div id="page" className="scroll-mt-24">
         {/* TAB 1: GUIDED CURRICULUM SANDBOX (TWO-ZONE SPLIT) */}
         {activeTab === 'curriculum' && (
           <section id="curriculum" className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -1606,7 +1617,7 @@ export function App() {
                               setSelectedUnitIdx(item.unitIdx);
                               setSelectedLessonIdx(0);
                               setSelectedExerciseIdx(0);
-                              setActiveTab('curriculum');
+                              openLesson();
                               recordRecentNavigation(item.chapterIdx, item.unitIdx);
                             }}
                             className={`group flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-lg border text-xs transition-colors cursor-pointer ${
@@ -1724,6 +1735,7 @@ export function App() {
 
         {/* TAB 6: PARADIGMS & SENTENCE BUILDER */}
         {activeTab === 'paradigms' && <ParadigmExplorer />}
+        </div>
       </main>
 
       {/* Quiet Editorial Footer */}

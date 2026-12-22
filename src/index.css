@@ -2,10 +2,11 @@
 
 @layer base {
   :root {
-    --font-display: 'Fraunces', 'Noto Serif Devanagari', Georgia, serif;
+    /* Not Fraunces: it draws the macron of ā ī ū over the next letter ("Sut̄ras"). */
+    --font-display: 'Source Serif 4', 'Noto Serif Devanagari', Georgia, serif;
     --font-sans: 'Plus Jakarta Sans', 'Noto Serif Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
     --font-mono: 'IBM Plex Mono', monospace;
-    --font-devanagari: 'Noto Serif Devanagari', 'Fraunces', serif;
+    --font-devanagari: 'Noto Serif Devanagari', 'Source Serif 4', serif;
   }
 
   body {
