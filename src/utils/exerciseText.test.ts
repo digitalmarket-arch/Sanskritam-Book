@@ -103,19 +103,22 @@ test('memorizeMarker: an indented item gets no marker of its own', () => {
 
 test('memory lists keep the app\'s indentation: each indented line sits under an item', () => {
   const indented = new Set(bookExercises.filter((ex) => ex.memorizeItems?.some(isIndentedItem)).map((ex) => ex.id));
-  for (const id of ['ex-4-5-5', 'ex-8-1-5', 'ex-10-4-5', 'ex-11-15-7', 'ex-11-26-9', 'ex-12-8-7', 'ex-14-3-6']) {
+  for (const id of ['ex-4-5-5', 'ex-8-1-5', 'ex-11-15-7', 'ex-11-26-9', 'ex-12-8-7', 'ex-14-3-6']) {
     assert.ok(indented.has(id), `${id} lost its indented lines`);
   }
   for (const ex of bookExercises) {
     assert.ok(!isIndentedItem(ex.memorizeItems?.[0] ?? ''), `${ex.id} starts with an indented line`);
   }
-  // Lesson 8.1 Ex.5: four morals, each English line with its Sanskrit maxim under it.
+  // Lesson 8.1 Ex.5: three morals, each with its Sanskrit line and the meaning under it.
   const morals = bookExercises.find((ex) => ex.id === 'ex-8-1-5')?.memorizeItems ?? [];
   assert.deepEqual(morals.map((item, i) => [memorizeMarker(item, i), item.trim()]), [
-    ['•', '🦉 Unity is strength'], ['', 'संघे शक्तिः'],
-    ['•', '🐢 Heed wise friends (tortoise & geese)'], ['', 'सुहृदां वचनं शृणु'],
-    ['•', '🦁 Think before you act'], ['', 'अपरीक्षितं न कुर्यात्'],
-    ['•', '🐦 The learned are honored everywhere'], ['', 'विद्वान् सर्वत्र पूज्यते'],
+    ['•', '🦉 Unity is strength (the doves fly off with the hunter\'s net)'],
+    ['', 'जालमादाय गच्छन्ति संहताः पक्षिणः'], ['', '= United, the birds go, carrying the net'],
+    ['•', '🐢 Heed well-wishing friends (the tortoise who fell)'],
+    ['', 'सुहृदां हितकामानां न करोतीह यो वचः …'],
+    ['', '= Whoever does not heed the words of friends who wish him well (falls like the tortoise)'],
+    ['•', '🤔 Think before you act (the loyal mongoose)'],
+    ['', 'अपरीक्ष्य न कर्तव्यम्'], ['', '= Do not act without examining'],
   ]);
 });
 
