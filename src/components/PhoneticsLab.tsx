@@ -1,36 +1,47 @@
 import React, { useState } from 'react';
 import { Volume2 } from 'lucide-react';
-import { VARNAMALA_PHONEMES, PhonemeEntry } from '../data/curriculumData';
+import {
+  VARNAMALA_PHONEMES,
+  VARNAMALA_COUNTS,
+  ARTICULATION_PLACES,
+  ArticulationPlace,
+  PhonemeEntry,
+} from '../data/curriculumData';
 import { soundEngine } from '../utils/soundEngine';
 
-const ARTICULATION_ZONES: {
-  id: 'all' | PhonemeEntry['articulation'];
-  label: string;
-  sanskrit: string;
-  coords: { x: number; y: number };
-}[] = [
-  { id: 'all', label: 'All 46 Sounds', sanskrit: 'सम्पूर्ण वर्णमाला', coords: { x: 200, y: 140 } },
-  { id: 'Kantha (Throat)', label: 'Throat', sanskrit: 'कण्ठ (Kantha)', coords: { x: 255, y: 215 } },
-  { id: 'Taalu (Palate)', label: 'Palate', sanskrit: 'तालु (Taalu)', coords: { x: 215, y: 120 } },
-  { id: 'Moordhaa (Roof)', label: 'Roof / Retroflex', sanskrit: 'मूर्धा (Moordhaa)', coords: { x: 175, y: 102 } },
-  { id: 'Danta (Teeth)', label: 'Teeth / Dental', sanskrit: 'दन्त (Danta)', coords: { x: 132, y: 138 } },
-  { id: 'Oshtha (Lips)', label: 'Lips / Labial', sanskrit: 'ओष्ठ (Oshtha)', coords: { x: 102, y: 152 } },
-  { id: 'Compound', label: 'Blended / Guna-Vriddhi', sanskrit: 'कण्ठतालु / कण्ठोष्ठ', coords: { x: 195, y: 165 } },
+type ZoneId = 'all' | ArticulationPlace;
+
+const placeLabel = (id: ArticulationPlace) => {
+  const place = ARTICULATION_PLACES.find((p) => p.id === id);
+  return place ? `${place.label} / ${place.sanskrit}` : id;
+};
+
+/** Nodes of the stylised vocal tract, one per place of articulation. */
+const TRACT_NODES: { id: ArticulationPlace; x: number; y: number; label: string }[] = [
+  { id: 'kantha', x: 255, y: 205, label: '1. कण्ठ (Throat)' },
+  { id: 'talu', x: 215, y: 118, label: '2. तालु (Palate)' },
+  { id: 'murdha', x: 170, y: 98, label: '3. मूर्धा (Roof)' },
+  { id: 'danta', x: 128, y: 136, label: '4. दन्त (Teeth)' },
+  { id: 'oshtha', x: 96, y: 155, label: '5. ओष्ठ (Lips)' },
+  { id: 'nasika', x: 112, y: 52, label: '6. नासिका (Nose)' },
 ];
 
 export const PhoneticsLab: React.FC = () => {
-  const [selectedZone, setSelectedZone] = useState<'all' | PhonemeEntry['articulation']>('all');
+  const [selectedZone, setSelectedZone] = useState<ZoneId>('all');
   const [activePhoneme, setActivePhoneme] = useState<PhonemeEntry>(VARNAMALA_PHONEMES[0]);
 
   const filteredPhonemes =
     selectedZone === 'all'
       ? VARNAMALA_PHONEMES
-      : VARNAMALA_PHONEMES.filter((p) => p.articulation === selectedZone);
+      : VARNAMALA_PHONEMES.filter((p) => p.places.includes(selectedZone));
+  const total = VARNAMALA_PHONEMES.length;
 
   const handleSelectPhoneme = (p: PhonemeEntry) => {
     setActivePhoneme(p);
     soundEngine.speakSanskrit(p.devanagari);
   };
+
+  const { card, element } = activePhoneme;
 
   return (
     <div className="space-y-8">
@@ -38,20 +49,21 @@ export const PhoneticsLab: React.FC = () => {
       <div className="border-b border-slate-200 pb-5 flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
           <div className="text-xs font-mono text-slate-500">
-            CHAPTERS 1 & 2 · SCIENTIFIC PHONETIC MATRIX (46 VARNAS)
+            CHAPTERS 1 & 2 · VARṆAMĀLĀ — {VARNAMALA_COUNTS.letters} LETTERS + {VARNAMALA_COUNTS.ayogavaha} AYOGAVĀHA (LESSON 2.8)
           </div>
           <h2 className="text-2xl font-bold text-slate-900 mt-1">
-            Interactive Varnamala & Vocal Tract Articulation Lab
+            Interactive Varṇamālā & Vocal Tract Articulation Lab
           </h2>
         </div>
 
-        {/* Interactive Filter Segmented Control */}
+        {/* Place-of-articulation filter */}
         <div className="flex flex-wrap items-center gap-1 p-1 bg-slate-100 rounded-lg">
-          {ARTICULATION_ZONES.map((z) => (
+          {[{ id: 'all' as ZoneId, label: `All ${total}` }, ...ARTICULATION_PLACES.map((p) => ({ id: p.id as ZoneId, label: p.label }))].map((z) => (
             <button
               key={z.id}
               type="button"
               onClick={() => setSelectedZone(z.id)}
+              aria-pressed={selectedZone === z.id}
               className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                 selectedZone === z.id
                   ? 'bg-white text-slate-900 shadow-sm'
@@ -64,17 +76,17 @@ export const PhoneticsLab: React.FC = () => {
         </div>
       </div>
 
-      {/* Two-Zone Sandbox Layout: Left 65% Interactive Phoneme Matrix, Right 35% Vocal Tract Diagram & Specimen Deck */}
+      {/* Two-Zone Sandbox Layout */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        {/* Left Zone: Interactive 46-Sound Matrix */}
+        {/* Left Zone: the sounds */}
         <div className="lg:col-span-7 space-y-6">
-          <div className="bg-white border border-slate-200 rounded-xl p-6">
-            <div className="flex items-center justify-between mb-4">
+          <div className="bg-white border border-slate-200 rounded-xl p-4 sm:p-6">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
               <h3 className="text-base font-semibold text-slate-900">
-                Tap any Sanskrit letter to hear its resonance & inspect articulation
+                Tap any sound to hear it and see where it is made
               </h3>
               <span className="text-xs font-mono text-slate-500 tabular-nums">
-                Showing {filteredPhonemes.length} of 46 sounds
+                Showing {filteredPhonemes.length} of {total} sounds
               </span>
             </div>
 
@@ -86,6 +98,7 @@ export const PhoneticsLab: React.FC = () => {
                     key={p.devanagari}
                     type="button"
                     onClick={() => handleSelectPhoneme(p)}
+                    aria-pressed={isSelected}
                     className={`p-3 rounded-lg border text-center transition-colors cursor-pointer flex flex-col items-center justify-center ${
                       isSelected
                         ? 'border-sky-600 bg-sky-50 text-sky-950 font-bold'
@@ -98,10 +111,14 @@ export const PhoneticsLab: React.FC = () => {
                 );
               })}
             </div>
+            <p className="text-xs text-slate-500 mt-4">
+              {VARNAMALA_COUNTS.letters} letters — 13 vowels (with the rare ॠ and ऌ) and 33 consonants — plus the
+              ayogavāha अं and अः, which lean on a vowel and are not vowels themselves (Lessons 1.8 and 2.8).
+            </p>
           </div>
 
           {/* 5x5 Stop Consonant Reference Grid */}
-          <div className="bg-white border border-slate-200 rounded-xl p-6">
+          <div className="bg-white border border-slate-200 rounded-xl p-4 sm:p-6">
             <div className="flex items-center justify-between mb-3">
               <h3 className="text-sm font-semibold text-slate-900">
                 The 5×5 Stop Consonant Architecture (पञ्च वर्ग · 25 स्पर्श व्यञ्जन)
@@ -159,17 +176,16 @@ export const PhoneticsLab: React.FC = () => {
           </div>
         </div>
 
-        {/* Right Zone: Interactive Anatomical Vocal Tract SVG + Selected Phoneme Inspector */}
+        {/* Right Zone: vocal tract + selected sound */}
         <div className="lg:col-span-5 space-y-6">
-          {/* Vocal Tract SVG Visualizer */}
           <div className="bg-slate-900 text-slate-100 rounded-xl p-6 border border-slate-800">
-            <div className="flex items-center justify-between mb-3">
-              <div>
+            <div className="flex items-center justify-between gap-3 mb-3">
+              <div className="min-w-0">
                 <div className="text-xs font-mono text-sky-400">
-                  VOCAL TRACT RESONANCE MAP (उच्चारण स्थान)
+                  VOCAL TRACT MAP (उच्चारण स्थान)
                 </div>
-                <div className="text-sm font-semibold text-white mt-0.5">
-                  Active Point: {activePhoneme.articulation}
+                <div className="text-sm font-semibold text-white mt-0.5 font-devanagari">
+                  {activePhoneme.places.map(placeLabel).join(' + ')}
                 </div>
               </div>
               <button
@@ -186,66 +202,27 @@ export const PhoneticsLab: React.FC = () => {
               viewBox="0 0 360 260"
               className="w-full h-56 bg-slate-950/70 rounded-lg border border-slate-800"
               role="img"
-              aria-label="Sanskrit Vocal Tract Articulation Diagram"
+              aria-label={`Vocal tract: ${activePhoneme.devanagari} is made at ${activePhoneme.places.map(placeLabel).join(' and ')}`}
             >
-              {/* Coordinate Grid */}
               <line x1="0" y1="65" x2="360" y2="65" stroke="#1E293B" strokeDasharray="3 3" />
               <line x1="0" y1="130" x2="360" y2="130" stroke="#1E293B" strokeDasharray="3 3" />
               <line x1="0" y1="195" x2="360" y2="195" stroke="#1E293B" strokeDasharray="3 3" />
-
-              {/* Stylized Vocal Tract Profile Outline */}
               <path
                 d="M 95 90 Q 150 65 225 85 Q 285 110 285 185 L 285 245 M 100 150 Q 140 120 190 120 Q 245 125 255 215 L 255 245"
                 fill="none"
                 stroke="#475569"
                 strokeWidth="2.5"
               />
-              {/* Tongue Curve */}
-              <path
-                d="M 118 162 Q 175 135 230 175"
-                fill="none"
-                stroke="#64748B"
-                strokeWidth="2"
-                strokeDasharray="4 2"
-              />
-
-              {/* 5 Articulation Nodes */}
-              {[
-                { id: 'Kantha (Throat)', x: 255, y: 205, label: '1. कण्ठ (Throat)' },
-                { id: 'Taalu (Palate)', x: 215, y: 118, label: '2. तालु (Palate)' },
-                { id: 'Moordhaa (Roof)', x: 170, y: 98, label: '3. मूर्धा (Roof)' },
-                { id: 'Danta (Teeth)', x: 128, y: 136, label: '4. दन्त (Teeth)' },
-                { id: 'Oshtha (Lips)', x: 96, y: 155, label: '5. ओष्ठ (Lips)' },
-              ].map((node) => {
-                const isActive =
-                  activePhoneme.articulation === node.id ||
-                  (activePhoneme.articulation === 'Compound' &&
-                    (node.id === 'Kantha (Throat)' ||
-                      node.id === 'Taalu (Palate)' ||
-                      node.id === 'Oshtha (Lips)'));
-
+              <path d="M 118 162 Q 175 135 230 175" fill="none" stroke="#64748B" strokeWidth="2" strokeDasharray="4 2" />
+              <path d="M 92 78 Q 100 45 135 40" fill="none" stroke="#475569" strokeWidth="2" />
+              {TRACT_NODES.map((node) => {
+                const isActive = activePhoneme.places.includes(node.id);
                 return (
-                  <g
-                    key={node.id}
-                    onClick={() => setSelectedZone(node.id as PhonemeEntry['articulation'])}
-                    className="cursor-pointer"
-                  >
+                  <g key={node.id} onClick={() => setSelectedZone(node.id)} className="cursor-pointer">
                     {isActive && (
-                      <circle
-                        cx={node.x}
-                        cy={node.y}
-                        r="16"
-                        fill="rgba(14, 165, 233, 0.22)"
-                        stroke="#38BDF8"
-                        strokeWidth="1.5"
-                      />
+                      <circle cx={node.x} cy={node.y} r="16" fill="rgba(14, 165, 233, 0.22)" stroke="#38BDF8" strokeWidth="1.5" />
                     )}
-                    <circle
-                      cx={node.x}
-                      cy={node.y}
-                      r={isActive ? '7' : '5'}
-                      fill={isActive ? '#38BDF8' : '#64748B'}
-                    />
+                    <circle cx={node.x} cy={node.y} r={isActive ? '7' : '5'} fill={isActive ? '#38BDF8' : '#64748B'} />
                     <text
                       x={node.x + (node.x < 150 ? -8 : 12)}
                       y={node.y + 4}
@@ -262,60 +239,83 @@ export const PhoneticsLab: React.FC = () => {
             </svg>
           </div>
 
-          {/* Detailed Phoneme Card */}
+          {/* Selected sound */}
           <div className="bg-white border border-slate-200 rounded-xl p-6 space-y-4">
             <div className="flex items-start justify-between gap-4 border-b border-slate-200 pb-4">
-              <div className="flex items-baseline gap-4">
+              <div className="flex items-baseline gap-4 min-w-0">
                 <span className="text-5xl font-bold text-slate-900 font-devanagari">
                   {activePhoneme.devanagari}
                 </span>
-                <div>
-                  <div className="text-lg font-semibold text-sky-700 font-mono">
+                <div className="min-w-0">
+                  <div className="text-lg font-semibold text-sky-700 font-mono [overflow-wrap:anywhere]">
                     {activePhoneme.iast} · {activePhoneme.ipaHint}
                   </div>
-                  <div className="text-xs text-slate-500 mt-0.5">
-                    {activePhoneme.articulation} · {activePhoneme.voicing}
+                  <div className="text-xs text-slate-500 mt-0.5 font-devanagari">
+                    {activePhoneme.voicing} · Lesson {activePhoneme.lesson}
                   </div>
                 </div>
               </div>
             </div>
 
             <div className="space-y-3 text-sm">
-              {activePhoneme.meaning && (
-                <div>
-                  <span className="text-xs text-slate-500 block">
-                    Meaning association{activePhoneme.lesson ? ` (Lesson ${activePhoneme.lesson})` : ''}
-                  </span>
-                  <span className="font-semibold text-slate-900 font-devanagari">
-                    {activePhoneme.meaning}
-                  </span>
+              {card ? (
+                <div className="rounded-lg border border-amber-200 bg-amber-50/60 p-3 space-y-2">
+                  <div className="text-xs font-mono text-amber-800">
+                    TRADITIONAL MNEMONIC · LESSON {card.lesson} LETTER CARD
+                  </div>
+                  <div>
+                    <span className="text-xs text-slate-500 block">Meaning association</span>
+                    <span className="font-semibold text-slate-900 font-devanagari">{card.meaning}</span>
+                  </div>
+                  <div>
+                    <span className="text-xs text-slate-500 block">Deity association</span>
+                    <span className="font-medium text-slate-800 font-devanagari">{card.deity}</span>
+                    <p className="text-xs text-slate-600 mt-1 leading-relaxed font-devanagari">{card.deityNote}</p>
+                  </div>
+                  <p className="text-[11px] text-slate-500">
+                    A memory aid used in teaching, not a phonetic property of the sound.
+                  </p>
+                </div>
+              ) : (
+                !element && (
+                  <p className="text-xs text-slate-500">
+                    The course has no letter card for {activePhoneme.devanagari}, so there is no mnemonic or deity
+                    association to show; learn it by its place and manner of articulation (Lesson {activePhoneme.lesson}).
+                  </p>
+                )
+              )}
+              {element && (
+                <div className="rounded-lg border border-emerald-200 bg-emerald-50/60 p-3 space-y-1.5">
+                  <div className="text-xs font-mono text-emerald-800">
+                    ELEMENT ASSOCIATION · LESSON {element.lesson}
+                  </div>
+                  <div className="font-semibold text-slate-900 font-devanagari">{element.element}</div>
+                  <p className="text-[11px] text-slate-500">
+                    From Lesson {element.lesson}’s match exercise “{element.prompt}”
+                    {card ? '' : `; the course has no letter card for ${activePhoneme.devanagari}`}. A memory aid used in
+                    teaching, not a phonetic property of the sound.
+                  </p>
                 </div>
               )}
-              {activePhoneme.deity && (
+              {activePhoneme.examples.length > 0 && (
                 <div>
-                  <span className="text-xs text-slate-500 block">Deity association (as the letter card gives it)</span>
-                  <span className="font-medium text-slate-800 font-devanagari">
-                    {activePhoneme.deity}
+                  <span className="text-xs text-slate-500 block mb-1.5">
+                    Example words (click to pronounce):
                   </span>
+                  <div className="flex flex-wrap gap-2">
+                    {activePhoneme.examples.map((ex, i) => (
+                      <button
+                        key={i}
+                        type="button"
+                        onClick={() => soundEngine.speakSanskrit(ex.split('(')[0])}
+                        className="px-3 py-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:border-sky-600 text-xs font-devanagari text-slate-800 transition-colors cursor-pointer"
+                      >
+                        {ex}
+                      </button>
+                    ))}
+                  </div>
                 </div>
               )}
-              <div>
-                <span className="text-xs text-slate-500 block mb-1.5">
-                  Example Words (Click to pronounce):
-                </span>
-                <div className="flex flex-wrap gap-2">
-                  {activePhoneme.examples.map((ex, i) => (
-                    <button
-                      key={i}
-                      type="button"
-                      onClick={() => soundEngine.speakSanskrit(ex.split('(')[0])}
-                      className="px-3 py-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:border-sky-600 text-xs font-devanagari text-slate-800 transition-colors cursor-pointer"
-                    >
-                      {ex}
-                    </button>
-                  ))}
-                </div>
-              </div>
             </div>
           </div>
         </div>

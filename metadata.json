@@ -1,5 +1,5 @@
 {
   "name": "Sanskritam — Complete Interactive Curriculum",
-  "description": "Interactive Sanskrit learning platform featuring all 17 chapters, 60 units, 101 lessons, and 545 exercises, from Varnamala phonetics to Panini's Ashtadhyayi, Chandas prosody, Vedic Sanskrit, Darshana, poetics, the scientific shastras and the Dhatupatha.",
+  "description": "Interactive Sanskrit learning platform featuring all 17 chapters, 60 units, 101 lessons, and 545 exercises, from the Varnamala and Panini's Ashtadhyayi to Chandas prosody, Vedic hymns, philosophy, poetics, the sciences and the Dhatupatha.",
   "requestFramePermissions": ["microphone"]
 }

@@ -1,11 +1,60 @@
 import React, { useState } from 'react';
 import { Volume2 } from 'lucide-react';
-import { NOUN_TABLES, VERB_TABLES } from '../data/curriculumData';
+import { DECLENSION_TABLES, VERB_BHU_TABLES, ParadigmTable } from '../data/curriculumData';
 import { soundEngine } from '../utils/soundEngine';
 
+const NUMBERS = [
+  { en: 'Singular', sa: 'एकवचनम्' },
+  { en: 'Dual', sa: 'द्विवचनम्' },
+  { en: 'Plural', sa: 'बहुवचनम्' },
+];
+
+/** One of the app's paradigm tables (src/data/app/labReference.ts); every form plays on tap. */
+const ParadigmTableView: React.FC<{ table: ParadigmTable; firstColumn: string }> = ({ table, firstColumn }) => (
+  <div className="overflow-x-auto">
+    <table className="w-full text-left border-collapse text-sm">
+      <thead>
+        <tr className="border-b border-slate-200 text-xs font-mono text-slate-500">
+          <th className="py-2 pr-2">{firstColumn}</th>
+          {NUMBERS.map((n) => (
+            <th key={n.en} className="py-2 px-2">
+              {n.en} <span className="font-devanagari font-normal">({n.sa})</span>
+            </th>
+          ))}
+        </tr>
+      </thead>
+      <tbody className="divide-y divide-slate-200 font-devanagari">
+        {table.rows.map((row) => {
+          const [sanskrit, english] = row.label.split(' · ');
+          return (
+            <tr key={row.label} className="hover:bg-slate-50">
+              <td className="py-2.5 pr-2 text-xs font-medium text-slate-700">
+                <div>{sanskrit}</div>
+                <div className="font-sans text-slate-500">{english}</div>
+              </td>
+              {row.forms.map((form, cIdx) => (
+                <td key={cIdx} className="py-2 px-2">
+                  <button
+                    type="button"
+                    onClick={() => soundEngine.speakSanskrit(form.replace(/^हे /, ''))}
+                    aria-label={`${english} ${NUMBERS[cIdx].en.toLowerCase()}: ${form}. Play`}
+                    className="text-left font-semibold text-slate-900 hover:text-sky-700 transition-colors cursor-pointer"
+                  >
+                    {form}
+                  </button>
+                </td>
+              ))}
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+);
+
 export const ParadigmExplorer: React.FC = () => {
-  const [selectedNounId, setSelectedNounId] = useState<string>(NOUN_TABLES[0].id);
-  const [selectedVerbId, setSelectedVerbId] = useState<string>(VERB_TABLES[0].id);
+  const [selectedNounId, setSelectedNounId] = useState<string>(DECLENSION_TABLES[0].id);
+  const [selectedVerbId, setSelectedVerbId] = useState<string>(VERB_BHU_TABLES[0].id);
 
   // Interactive 5-Step Sentence Composer (Unit 39 · रचना)
   const [subjectChoice, setSubjectChoice] = useState<number>(0);
@@ -50,8 +99,8 @@ export const ParadigmExplorer: React.FC = () => {
     },
   ];
 
-  const activeNoun = NOUN_TABLES.find((t) => t.id === selectedNounId) || NOUN_TABLES[0];
-  const activeVerb = VERB_TABLES.find((t) => t.id === selectedVerbId) || VERB_TABLES[0];
+  const activeNoun = DECLENSION_TABLES.find((t) => t.id === selectedNounId) || DECLENSION_TABLES[0];
+  const activeVerb = VERB_BHU_TABLES.find((t) => t.id === selectedVerbId) || VERB_BHU_TABLES[0];
 
   const sub = SUBJECTS[subjectChoice];
   const obj = OBJECTS[objectChoice];
@@ -169,10 +218,10 @@ export const ParadigmExplorer: React.FC = () => {
               <h3 className="text-base font-semibold text-slate-900 font-devanagari">
                 {activeNoun.title}
               </h3>
-              <p className="text-xs text-slate-500">{activeNoun.subtitle}</p>
+              <p className="text-xs text-slate-500 font-devanagari">{activeNoun.subtitle}</p>
             </div>
             <div className="flex flex-wrap gap-1 bg-slate-100 p-1 rounded-lg">
-              {NOUN_TABLES.map((t) => (
+              {DECLENSION_TABLES.map((t) => (
                 <button
                   key={t.id}
                   type="button"
@@ -183,44 +232,13 @@ export const ParadigmExplorer: React.FC = () => {
                       : 'text-slate-600 hover:text-slate-900'
                   }`}
                 >
-                  {t.title}
+                  <span className="font-devanagari">{t.title}</span>
                 </button>
               ))}
             </div>
           </div>
 
-          <div className="overflow-x-auto">
-            <table className="w-full text-left border-collapse text-sm">
-              <thead>
-                <tr className="border-b border-slate-200 text-xs font-mono text-slate-500">
-                  <th className="py-2 pr-2">विभक्ति (Case)</th>
-                  <th className="py-2 px-2">एकवचन (1)</th>
-                  <th className="py-2 px-2">द्विवचन (2)</th>
-                  <th className="py-2 pl-2">बहुवचन (3+)</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-200 font-devanagari">
-                {activeNoun.rows.map((row) => (
-                  <tr key={row.label} className="hover:bg-slate-50">
-                    <td className="py-2.5 pr-2 font-sans text-xs font-medium text-slate-700">
-                      {row.label}
-                    </td>
-                    {row.forms.map((cell, cIdx) => (
-                      <td key={cIdx} className="py-2 px-2">
-                        <button
-                          type="button"
-                          onClick={() => soundEngine.speakSanskrit(cell)}
-                          className="text-left font-semibold text-slate-900 hover:text-sky-700 transition-colors cursor-pointer"
-                        >
-                          {cell}
-                        </button>
-                      </td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <ParadigmTableView table={activeNoun} firstColumn="विभक्तिः (Case)" />
         </div>
 
         {/* Verb Conjugations */}
@@ -228,12 +246,12 @@ export const ParadigmExplorer: React.FC = () => {
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
               <h3 className="text-base font-semibold text-slate-900 font-devanagari">
-                {activeVerb.title}
+                {activeVerb.title} <span className="font-sans font-normal text-slate-500">("to be, become")</span>
               </h3>
               <p className="text-xs text-slate-500 font-devanagari">{activeVerb.subtitle}</p>
             </div>
             <div className="flex flex-wrap gap-1 bg-slate-100 p-1 rounded-lg">
-              {VERB_TABLES.map((v) => (
+              {VERB_BHU_TABLES.map((v) => (
                 <button
                   key={v.id}
                   type="button"
@@ -244,44 +262,13 @@ export const ParadigmExplorer: React.FC = () => {
                       : 'text-slate-600 hover:text-slate-900'
                   }`}
                 >
-                  {v.title.split('· ').pop()}
+                  <span className="font-devanagari">{v.title.replace('√भू · ', '')}</span>
                 </button>
               ))}
             </div>
           </div>
 
-          <div className="overflow-x-auto">
-            <table className="w-full text-left border-collapse text-sm">
-              <thead>
-                <tr className="border-b border-slate-200 text-xs font-mono text-slate-500">
-                  <th className="py-2 pr-2">पुरुष (Person)</th>
-                  <th className="py-2 px-2">एकवचन (Sg)</th>
-                  <th className="py-2 px-2">द्विवचन (Du)</th>
-                  <th className="py-2 pl-2">बहुवचन (Pl)</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-200 font-devanagari">
-                {activeVerb.rows.map((row) => (
-                  <tr key={row.label} className="hover:bg-slate-50">
-                    <td className="py-3 pr-2 font-sans text-xs font-medium text-slate-700">
-                      {row.label}
-                    </td>
-                    {row.forms.map((cell, cIdx) => (
-                      <td key={cIdx} className="py-3 px-2">
-                        <button
-                          type="button"
-                          onClick={() => soundEngine.speakSanskrit(cell)}
-                          className="text-base font-semibold text-slate-900 hover:text-sky-700 transition-colors cursor-pointer"
-                        >
-                          {cell}
-                        </button>
-                      </td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <ParadigmTableView table={activeVerb} firstColumn="पुरुषः (Person)" />
 
           <div className="p-3.5 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-600 leading-relaxed">
             <span className="font-semibold text-slate-900">Top 12 Verb Roots (धातवः) to Swap: </span>

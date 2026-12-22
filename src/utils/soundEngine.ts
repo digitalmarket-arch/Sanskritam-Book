@@ -1,6 +1,7 @@
 // Sound & Pronunciation Engine for Sanskritam
 // Combines Web Speech API (hi-IN / sa-IN) with Web Audio API formant/bell synthesis
 // and master volume / mute control.
+import { pickIndicVoice } from './speechVoice';
 
 class SanskritSoundEngine {
   private ctx: AudioContext | null = null;
@@ -58,16 +59,12 @@ class SanskritSoundEngine {
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       try {
         window.speechSynthesis.cancel();
-        const cleanText = text.replace(/[✓•✦☉]/g, '').trim();
+        // Drop marks and emoji (the curriculum uses emoji as icons) so they are not read aloud.
+        const cleanText = text
+          .replace(/[✓•✦☉]|\p{Extended_Pictographic}|[\uFE0E\uFE0F\u20E3]/gu, '')
+          .trim();
         const utterance = new SpeechSynthesisUtterance(cleanText);
-        const voices = window.speechSynthesis.getVoices();
-        const indicVoice = voices.find(
-          (v) =>
-            v.lang.toLowerCase().includes('sa') ||
-            v.lang.toLowerCase().includes('hi-in') ||
-            v.lang.toLowerCase().includes('hi') ||
-            v.lang.toLowerCase().includes('mr')
-        );
+        const indicVoice = pickIndicVoice(window.speechSynthesis.getVoices());
         if (indicVoice) {
           utterance.voice = indicVoice;
           utterance.lang = indicVoice.lang;

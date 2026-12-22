@@ -1,35 +1,29 @@
 import React, { useState, useMemo } from 'react';
 import { Download, Printer, Volume2, Eye, EyeOff, FileText, BookOpen, Search } from 'lucide-react';
-import {
-  CURRICULUM_CHAPTERS,
-  CURRICULUM_TOTALS,
-  CurriculumChapter,
-  PDF_PAGE_COUNT,
-} from '../data/curriculumData';
+import { CURRICULUM_CHAPTERS, CURRICULUM_STATS, CurriculumChapter } from '../data/curriculumData';
+import { isIndentedItem, isSeparatorLine, memorizeMarker, scrambleOrderItems } from '../utils/exerciseText';
 import { soundEngine } from '../utils/soundEngine';
-import { scrambled } from '../utils/scramble';
 
-/** The śāstra chapters (13–17) were added after the core course. */
-const FIRST_NEW_CHAPTER = 13;
-const NEW_CHAPTERS = CURRICULUM_CHAPTERS.filter((c) => c.number >= FIRST_NEW_CHAPTER);
-const NEW_UNITS = NEW_CHAPTERS.flatMap((c) => c.units);
-const ALL_UNITS = CURRICULUM_CHAPTERS.flatMap((c) => c.units);
-const NEW_FIRST_PAGE = NEW_UNITS[0]?.pageStart || 1;
-const unitRange = (units: { number: number }[]) =>
-  `${Math.min(...units.map((u) => u.number))}–${Math.max(...units.map((u) => u.number))}`;
-const QUESTION_TYPES = ['quiz', 'listening', 'memory', 'listen_pick', 'recital'];
+const PAGES = CURRICULUM_STATS.pdfPages;
+const LAST_CHAPTER = CURRICULUM_CHAPTERS[CURRICULUM_CHAPTERS.length - 1]?.number ?? CURRICULUM_STATS.chapters;
+/** Chapters 13 onwards (Vol. IV): the default selection, as before. */
+const ADVANCED = CURRICULUM_CHAPTERS.filter((c) => c.number >= 13);
+const ADVANCED_FIRST_PAGE = ADVANCED[0]?.units[0]?.pageStart ?? 1;
+const ADVANCED_UNITS = ADVANCED.flatMap((c) => c.units.map((u) => u.number));
+const ALL_UNITS = CURRICULUM_CHAPTERS.flatMap((c) => c.units.map((u) => u.number));
+const DOWNLOAD_NAME = `Sanskritam-Curriculum-${CURRICULUM_STATS.chapters}-Chapters.pdf`;
 
 export const PdfBookStudio: React.FC = () => {
   const [viewMode, setViewMode] = useState<'book_pages' | 'embedded_pdf'>('book_pages');
-  const [selectedChapterNum, setSelectedChapterNum] = useState<number | 'all' | 'new_only'>('new_only');
+  const [selectedChapterNum, setSelectedChapterNum] = useState<number | 'all' | 'advanced'>('advanced');
   const [showAnswerKeys, setShowAnswerKeys] = useState<boolean>(true);
   const [searchQuery, setSearchQuery] = useState<string>('');
-  const [pdfPageAnchor, setPdfPageAnchor] = useState<number>(NEW_FIRST_PAGE);
+  const [pdfPageAnchor, setPdfPageAnchor] = useState<number>(ADVANCED_FIRST_PAGE);
 
   const visibleChapters: CurriculumChapter[] = useMemo(() => {
     let list = CURRICULUM_CHAPTERS;
-    if (selectedChapterNum === 'new_only') {
-      list = NEW_CHAPTERS;
+    if (selectedChapterNum === 'advanced') {
+      list = ADVANCED;
     } else if (typeof selectedChapterNum === 'number') {
       list = CURRICULUM_CHAPTERS.filter((c) => c.number === selectedChapterNum);
     }
@@ -72,7 +66,7 @@ export const PdfBookStudio: React.FC = () => {
       <div className="border-b border-slate-200 pb-5 flex flex-col lg:flex-row lg:items-end justify-between gap-4">
         <div>
           <div className="text-xs font-mono text-slate-500 tabular-nums">
-            SANSKRITAM — COMPLETE CURRICULUM PDF EDITION · {CURRICULUM_TOTALS.chapters} CHAPTERS · {CURRICULUM_TOTALS.units} UNITS · {PDF_PAGE_COUNT} PAGES
+            SANSKRITAM — COMPLETE CURRICULUM PDF EDITION · {CURRICULUM_STATS.chapters} CHAPTERS · {CURRICULUM_STATS.units} UNITS · {CURRICULUM_STATS.lessons} LESSONS · {PAGES} PAGES
           </div>
           <h2 className="text-2xl font-bold text-slate-900 mt-1">
             Curriculum PDF Book Viewer & Export Studio
@@ -104,7 +98,7 @@ export const PdfBookStudio: React.FC = () => {
               }`}
             >
               <FileText className="w-3.5 h-3.5" />
-              Embedded PDF File ({PDF_PAGE_COUNT}p)
+              Embedded PDF File ({PAGES}p)
             </button>
           </div>
 
@@ -130,11 +124,11 @@ export const PdfBookStudio: React.FC = () => {
 
           <a
             href="/Sanskritam-Curriculum.pdf"
-            download="Sanskritam-Curriculum-17-Chapters.pdf"
+            download={DOWNLOAD_NAME}
             className="px-4 py-2 text-xs font-semibold text-white bg-sky-700 hover:bg-sky-800 rounded-lg flex items-center gap-1.5 whitespace-nowrap shrink-0"
           >
             <Download className="w-3.5 h-3.5" />
-            Download PDF ({PDF_PAGE_COUNT} Pages)
+            Download PDF ({PAGES} Pages)
           </a>
         </div>
       </div>
@@ -149,16 +143,16 @@ export const PdfBookStudio: React.FC = () => {
               <button
                 type="button"
                 onClick={() => {
-                  setSelectedChapterNum('new_only');
-                  setPdfPageAnchor(NEW_FIRST_PAGE);
+                  setSelectedChapterNum('advanced');
+                  setPdfPageAnchor(ADVANCED_FIRST_PAGE);
                 }}
                 className={`px-3 py-1.5 text-xs font-semibold rounded-lg border transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                  selectedChapterNum === 'new_only'
+                  selectedChapterNum === 'advanced'
                     ? 'border-sky-600 bg-sky-700 text-white'
                     : 'border-slate-200 bg-slate-50 text-slate-700 hover:bg-white'
                 }`}
               >
-                New Chapters {FIRST_NEW_CHAPTER}–{CURRICULUM_TOTALS.chapters} (Units {unitRange(NEW_UNITS)} · p.{NEW_FIRST_PAGE}–{PDF_PAGE_COUNT})
+                Vol. IV · Ch. 13–{LAST_CHAPTER} (Units {Math.min(...ADVANCED_UNITS)}–{Math.max(...ADVANCED_UNITS)} · p.{ADVANCED_FIRST_PAGE}–{PAGES})
               </button>
               <button
                 type="button"
@@ -172,7 +166,7 @@ export const PdfBookStudio: React.FC = () => {
                     : 'border-slate-200 bg-slate-50 text-slate-700 hover:bg-white'
                 }`}
               >
-                All {CURRICULUM_TOTALS.chapters} Chapters (Units {unitRange(ALL_UNITS)} · p.1–{PDF_PAGE_COUNT})
+                All {CURRICULUM_STATS.chapters} Chapters (Units {Math.min(...ALL_UNITS)}–{Math.max(...ALL_UNITS)} · p.1–{PAGES})
               </button>
             </div>
 
@@ -191,7 +185,7 @@ export const PdfBookStudio: React.FC = () => {
           {viewMode === 'embedded_pdf' ? (
             <div className="bg-white border border-slate-200 rounded-xl overflow-hidden">
               <div className="px-6 py-3 bg-slate-900 text-slate-100 flex items-center justify-between text-xs font-mono">
-                <span>FILE: /Sanskritam-Curriculum.pdf ({PDF_PAGE_COUNT} Pages · Chapters 1–{CURRICULUM_TOTALS.chapters})</span>
+                <span>FILE: /Sanskritam-Curriculum.pdf ({PAGES} Pages · Chapters 1–{LAST_CHAPTER})</span>
                 <div className="flex items-center gap-3">
                   <button
                     type="button"
@@ -202,10 +196,10 @@ export const PdfBookStudio: React.FC = () => {
                   </button>
                   <button
                     type="button"
-                    onClick={() => setPdfPageAnchor(NEW_FIRST_PAGE)}
+                    onClick={() => setPdfPageAnchor(ADVANCED_FIRST_PAGE)}
                     className="text-emerald-400 hover:underline cursor-pointer"
                   >
-                    Jump to New Ch.{FIRST_NEW_CHAPTER}–{CURRICULUM_TOTALS.chapters} (p.{NEW_FIRST_PAGE})
+                    Jump to Ch.13–{LAST_CHAPTER} (p.{ADVANCED_FIRST_PAGE})
                   </button>
                 </div>
               </div>
@@ -217,16 +211,16 @@ export const PdfBookStudio: React.FC = () => {
               >
                 <div className="p-8 text-center space-y-4">
                   <p className="text-sm text-slate-600">
-                    Your browser’s inline PDF plugin is restricted in this sandboxed frame. Use the button below to download the complete {PDF_PAGE_COUNT}-page PDF directly, or switch to the Typeset Book Pages view.
+                    Your browser’s inline PDF plugin is restricted in this sandboxed frame. Use the button below to download the complete {PAGES}-page PDF directly, or switch to the Typeset Book Pages view.
                   </p>
                   <div className="flex items-center justify-center gap-3">
                     <a
                       href="/Sanskritam-Curriculum.pdf"
-                      download="Sanskritam-Curriculum-17-Chapters.pdf"
+                      download={DOWNLOAD_NAME}
                       className="px-4 py-2 text-xs font-semibold text-white bg-sky-700 hover:bg-sky-800 rounded-lg inline-flex items-center gap-1.5"
                     >
                       <Download className="w-4 h-4" />
-                      Download Updated PDF ({PDF_PAGE_COUNT} Pages)
+                      Download PDF ({PAGES} Pages)
                     </a>
                     <button
                       type="button"
@@ -249,7 +243,7 @@ export const PdfBookStudio: React.FC = () => {
                 >
                   {/* Top-Right Running Header matching PDF */}
                   <div className="flex items-center justify-between text-xs text-slate-400 font-mono border-b border-slate-100 pb-3">
-                    <span>CHAPTER {String(ch.number).padStart(2, '0')} OF {CURRICULUM_TOTALS.chapters}</span>
+                    <span>CHAPTER {String(ch.number).padStart(2, '0')} OF {CURRICULUM_STATS.chapters}</span>
                     <span>Sanskritam — Complete Curriculum</span>
                   </div>
 
@@ -323,7 +317,13 @@ export const PdfBookStudio: React.FC = () => {
                                           <span className="text-4xl font-bold text-slate-900">
                                             {ex.letter}
                                           </span>
-                                          <span className="text-slate-600">
+                                          <span className="min-w-0 text-slate-600 [overflow-wrap:anywhere]">
+                                            {ex.transliteration && (
+                                              <>
+                                                <span className="font-semibold text-slate-900">{ex.transliteration}</span>
+                                                {' · '}
+                                              </>
+                                            )}
                                             {ex.pronunciationGuide} · {ex.hindiExample}
                                           </span>
                                         </div>
@@ -332,28 +332,25 @@ export const PdfBookStudio: React.FC = () => {
                                           {ex.meaning}
                                         </div>
                                         <div className="italic text-slate-600">{ex.lore}</div>
-                                        {ex.deity && (
-                                          <div>
-                                            <span className="font-semibold">Deity: </span>
-                                            {ex.deity}
-                                            {ex.deityLore && <div className="italic text-slate-600">{ex.deityLore}</div>}
-                                          </div>
-                                        )}
+                                        <div>
+                                          <span className="font-semibold">Deity (traditional association): </span>
+                                          {ex.deity}
+                                        </div>
+                                        <div className="text-slate-600">{ex.deityLore}</div>
                                         <div>
                                           <span className="font-semibold">Articulation: </span>
                                           {ex.articulationPoint}
-                                          {ex.articulationDetail && (
-                                            <div className="italic text-slate-600">{ex.articulationDetail}</div>
-                                          )}
                                         </div>
-                                        {ex.exampleWords && (
-                                          <ul className="pl-4">
-                                            {ex.exampleWords.map((w, wi) => (
-                                              <li key={wi}>
-                                                • {w.sanskrit} ({w.translit}) — {w.meaning}
-                                              </li>
-                                            ))}
-                                          </ul>
+                                        {ex.articulationDetail && (
+                                          <div className="text-slate-600">{ex.articulationDetail}</div>
+                                        )}
+                                        {ex.exampleWords && ex.exampleWords.length > 0 && (
+                                          <div>
+                                            <span className="font-semibold">Example words: </span>
+                                            {ex.exampleWords
+                                              .map((w) => `${w.sanskrit} (${w.translit}) — ${w.meaning}`)
+                                              .join(' · ')}
+                                          </div>
                                         )}
                                       </div>
                                     )}
@@ -364,13 +361,17 @@ export const PdfBookStudio: React.FC = () => {
                                         <div className="font-semibold text-slate-900">
                                           {ex.infoTitle}
                                         </div>
-                                        <div className="space-y-1 pl-3">
-                                          {ex.infoLines?.map((ln, i) => (
-                                            <div key={i} className="text-slate-800 leading-relaxed whitespace-pre-wrap">
-                                              {ln}
-                                            </div>
-                                          ))}
-                                        </div>
+                                        <ul className="space-y-1.5 pl-3">
+                                          {ex.infoLines?.map((ln, i) =>
+                                            isSeparatorLine(ln) ? (
+                                              <li key={i} role="separator" className="border-t border-slate-300" />
+                                            ) : (
+                                              <li key={i} className="text-slate-800 leading-relaxed whitespace-pre-wrap [overflow-wrap:anywhere]">
+                                                {ln}
+                                              </li>
+                                            )
+                                          )}
+                                        </ul>
                                       </div>
                                     )}
 
@@ -380,44 +381,41 @@ export const PdfBookStudio: React.FC = () => {
                                         <div className="font-semibold">
                                           Duration: {ex.durationSeconds} seconds · {ex.sanskritPrompt}
                                         </div>
-                                        <div className="text-slate-700 whitespace-pre-line">{ex.bodyText}</div>
+                                        <div className="text-slate-700">{ex.hindiPrompt}</div>
+                                        <div className="text-slate-600">{ex.englishPrompt}</div>
                                       </div>
                                     )}
 
-                                    {/* Questions (quiz, listening, memory, listen & pick, recital) in Book View */}
-                                    {QUESTION_TYPES.includes(ex.type) && (
+                                    {/* Quiz / Listening / Memory in Book View */}
+                                    {(ex.type === 'quiz' ||
+                                      ex.type === 'listening' ||
+                                      ex.type === 'memory') && (
                                       <div className="space-y-1.5 text-sm font-devanagari">
-                                        {ex.preText && <div className="text-slate-700 whitespace-pre-line">{ex.preText}</div>}
-                                        {ex.audioPlayed && (
-                                          <div className="text-xs text-slate-500">Audio played: {ex.audioPlayed}</div>
+                                        {ex.preText && (
+                                          <div className="text-xs text-slate-600 whitespace-pre-line">{ex.preText}</div>
+                                        )}
+                                        {ex.memorizeItems && (
+                                          <div className="p-2.5 bg-slate-50 rounded border border-slate-200 text-xs space-y-1 [overflow-wrap:anywhere]">
+                                            <div className="font-semibold text-slate-700">
+                                              Memorize ({ex.memorizeSeconds}s){ex.memorizeTitle ? `: ${ex.memorizeTitle}` : ':'}
+                                            </div>
+                                            {ex.memorizeItems.map((m, mi) => {
+                                              const marker = memorizeMarker(m, mi, ex.memorizeOrdered);
+                                              return (
+                                                <div key={mi} className={isIndentedItem(m) ? 'pl-5' : undefined}>
+                                                  {marker && `${marker} `}
+                                                  {m.trim()}
+                                                </div>
+                                              );
+                                            })}
+                                          </div>
                                         )}
                                         {ex.revealText && (
-                                          <div className="text-slate-700 whitespace-pre-line">
-                                            <span className="font-semibold">Reveal text: </span>
+                                          <div className="p-2.5 rounded border border-sky-200 bg-sky-50/60 text-xs whitespace-pre-line">
                                             {ex.revealText}
                                           </div>
                                         )}
-                                        {ex.memorizeItems && (
-                                          <div className="p-2.5 bg-slate-50 rounded border border-slate-200 text-xs space-y-1">
-                                            <div className="font-semibold text-slate-700">
-                                              Memorize (shown {ex.memorizeSeconds}s){ex.memorizeTitle ? ` — ${ex.memorizeTitle}` : ':'}
-                                            </div>
-                                            {ex.memorizeItems.map((m, mi) => (
-                                              <div key={mi} className="whitespace-pre-wrap">• {m}</div>
-                                            ))}
-                                          </div>
-                                        )}
-                                        {ex.sequenceItems && (
-                                          <div className="p-2.5 bg-slate-50 rounded border border-slate-200 text-xs space-y-1">
-                                            <div className="font-semibold text-slate-700">{ex.sequenceTitle}</div>
-                                            {ex.sequenceItems.map((m, mi) => (
-                                              <div key={mi}>
-                                                {mi + 1}. {m}
-                                              </div>
-                                            ))}
-                                          </div>
-                                        )}
-                                        <div className="font-semibold text-slate-900">
+                                        <div className="font-semibold text-slate-900 [overflow-wrap:anywhere]">
                                           Question: {ex.question}
                                         </div>
                                         <ul className="space-y-1 pl-4">
@@ -464,22 +462,29 @@ export const PdfBookStudio: React.FC = () => {
                                       </div>
                                     )}
 
-                                    {/* Tap in Order in Book View: the answer key shows the order */}
-                                    {ex.type === 'order' && ex.orderItems && (
+                                    {/* Order / Sequence Recital in Book View */}
+                                    {ex.type === 'order' && (
                                       <div className="space-y-1.5 text-sm font-devanagari">
                                         <div className="font-semibold text-slate-900">
-                                          Task: {ex.orderPrompt}
+                                          {ex.orderPrompt}
                                         </div>
-                                        <div className="text-xs text-slate-500">
-                                          {showAnswerKeys ? 'Correct order:' : 'Put these in order:'}
-                                        </div>
-                                        <ul className="space-y-1 pl-4">
-                                          {(showAnswerKeys ? ex.orderItems : scrambled(ex.orderItems, ex.id)).map((it, iIdx) => (
-                                            <li key={iIdx} className={showAnswerKeys ? 'text-emerald-800' : 'text-slate-800'}>
-                                              {showAnswerKeys ? `${iIdx + 1}.` : '•'} {it}
-                                            </li>
-                                          ))}
-                                        </ul>
+                                        {showAnswerKeys ? (
+                                          <ol className="space-y-1 pl-4">
+                                            {ex.orderItems?.map((it, iIdx) => (
+                                              <li key={iIdx} className="text-emerald-800 font-semibold">
+                                                {iIdx + 1}. {it}
+                                              </li>
+                                            ))}
+                                          </ol>
+                                        ) : (
+                                          <ul className="space-y-1 pl-4">
+                                            {scrambleOrderItems(ex.orderItems ?? []).map((it, iIdx) => (
+                                              <li key={iIdx} className="text-slate-800">
+                                                • {it}
+                                              </li>
+                                            ))}
+                                          </ul>
+                                        )}
                                       </div>
                                     )}
                                   </div>
@@ -504,13 +509,14 @@ export const PdfBookStudio: React.FC = () => {
               <h3 className="text-base font-semibold text-slate-900">
                 Complete Table of Contents
               </h3>
-              <p className="text-xs text-slate-500">{CURRICULUM_TOTALS.chapters} Chapters · {CURRICULUM_TOTALS.units} Units · {PDF_PAGE_COUNT} PDF Pages</p>
+              <p className="text-xs text-slate-500">
+                {CURRICULUM_STATS.chapters} Chapters · {CURRICULUM_STATS.units} Units · {CURRICULUM_STATS.lessons} Lessons · {PAGES} PDF Pages
+              </p>
             </div>
           </div>
 
           <div className="divide-y divide-slate-200 max-h-[640px] overflow-y-auto pr-1">
             {CURRICULUM_CHAPTERS.map((ch) => {
-              const isNew = ch.number >= FIRST_NEW_CHAPTER;
               const isSelected = selectedChapterNum === ch.number;
               return (
                 <div key={ch.id} className="py-2.5 first:pt-0 last:pb-0">
@@ -524,9 +530,7 @@ export const PdfBookStudio: React.FC = () => {
                     }`}
                   >
                     <div className="flex items-center justify-between text-xs font-mono tabular-nums">
-                      <span className={isNew ? 'text-sky-700 font-bold' : 'text-slate-500'}>
-                        CH.{String(ch.number).padStart(2, '0')} {isNew ? '· NEW MODULE' : ''}
-                      </span>
+                      <span className="text-slate-500">CH.{String(ch.number).padStart(2, '0')}</span>
                       <span className="text-slate-400">p.{ch.units[0]?.pageStart}</span>
                     </div>
                     <div className="text-sm font-semibold text-slate-900 font-devanagari mt-0.5">

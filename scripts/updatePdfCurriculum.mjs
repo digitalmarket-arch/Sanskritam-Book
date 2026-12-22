@@ -1,543 +1,489 @@
 #!/usr/bin/env node
 /**
- * Typeset the complete curriculum PDF from the book's data.
+ * updatePdfCurriculum.mjs — typeset Sanskritam-Curriculum.pdf from the book's data.
  *
- * Writes Sanskritam-Curriculum.pdf and public/Sanskritam-Curriculum.pdf, plus
- * src/data/pdfLayout.ts (the page each unit starts on, which the web book
- * shows next to every unit).
+ *   Usage:  node scripts/updatePdfCurriculum.mjs      (or: npm run pdf)
  *
- * The chapters come from src/data/curriculumData.ts, which builds them from the
- * SanskritamApp curriculum (copied in by scripts/syncFromApp.mjs). So the PDF,
- * the web book and the app all show the same corrected text. Nothing in here
- * is course content; to change the text, change the app and re-sync.
+ * Reads   src/data/generated/curriculum.ts  (written by scripts/importFromApp.mjs from SanskritamApp)
+ *         src/utils/exerciseText.ts         (the web book's marker rule for memory lists, so the
+ *                                            PDF numbers and bullets them exactly as the site does)
+ * Writes  Sanskritam-Curriculum.pdf and public/Sanskritam-Curriculum.pdf (identical files)
+ *         src/data/generated/pdfPageIndex.ts (the page each chapter, unit and lesson starts on;
+ *         the site uses it for its "PDF p." references and page counts)
+ * Leaves  archive/Sanskritam-Curriculum-Original-137p.pdf (the old Word export) untouched.
  *
- * Usage: node scripts/updatePdfCurriculum.mjs
+ * The whole book — cover, contents and all chapters — is typeset from the data, with every
+ * answer marked ✓. It is laid out twice: the first pass finds the page numbers, the second
+ * prints them in the contents. The output is deterministic for the same data.
  *
- * Fonts are the open-licence (OFL) Noto families installed as dev
- * dependencies (@expo-google-fonts/noto-sans-*). Each character is set in the
- * first font that has it: Devanagari in Noto Sans Devanagari, Latin and IAST
- * in Noto Sans, arrows and prosody marks in the Math / Symbols fonts. All
- * runs on a line share one baseline.
+ * Fonts are embedded (subset) from npm packages, so the script runs the same anywhere:
+ *   Noto Sans (regular, bold, italic) — Latin, IAST diacritics and Devanagari (the Google
+ *     Fonts build of Noto Sans includes Devanagari, shaped by fontkit: conjuncts, reph,
+ *     pre-base ि, nukta and candrabindu all render correctly);
+ *   Noto Sans Math, Noto Sans Symbols, Noto Sans Symbols 2 — fallbacks, chosen per
+ *     character, for arrows, √, box rules, ⏑, ✓, ✦ and similar signs.
+ * (The previous version embedded only Noto Sans Devanagari, which has no glyphs for most
+ * Latin text, so every English word in the appended chapters printed as empty boxes.)
+ * Colour emoji cannot be embedded in a PDF text font, so emoji are left out of the print
+ * edition; the web book shows them.
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import vm from 'node:vm';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
+import ts from 'typescript';
 import PDFDocument from 'pdfkit';
 
-const require = createRequire(import.meta.url);
-const fontkit = require('@pdf-lib/fontkit');
-const { loadTs } = require('./lib/loadTs.cjs');
-const { contentHash } = require('./lib/contentHash.cjs');
-
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const OUTPUTS = ['Sanskritam-Curriculum.pdf', 'public/Sanskritam-Curriculum.pdf'].map((f) => path.join(ROOT, f));
-const LAYOUT_FILE = path.join(ROOT, 'src/data/pdfLayout.ts');
+const DATA_FILE = path.join(ROOT, 'src/data/generated/curriculum.ts');
+const INDEX_FILE = path.join(ROOT, 'src/data/generated/pdfPageIndex.ts');
+const TEXT_HELPERS_FILE = path.join(ROOT, 'src/utils/exerciseText.ts');
+const OUTPUTS = [path.join(ROOT, 'Sanskritam-Curriculum.pdf'), path.join(ROOT, 'public/Sanskritam-Curriculum.pdf')];
 
-const { CURRICULUM_CHAPTERS, CURRICULUM_TOTALS } = loadTs(path.join(ROOT, 'src/data/curriculumData.ts'));
-const { APP_SOURCE } = loadTs(path.join(ROOT, 'src/data/app/source.ts'));
+// ─── Data ────────────────────────────────────────────────────────────────────
 
-// ─── Fonts ───────────────────────────────────────────────────
+/** Transpile one of the book's dependency-free TS modules and return its exports. */
+function loadTsModule(file) {
+  const { outputText } = ts.transpileModule(fs.readFileSync(file, 'utf8'), {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
+  });
+  const module = { exports: {} };
+  vm.runInNewContext(outputText, { module, exports: module.exports }, { filename: file });
+  return module.exports;
+}
 
-const FONT_MODULES = {
-  deva: '@expo-google-fonts/noto-sans-devanagari/400Regular/NotoSansDevanagari_400Regular.ttf',
-  devaBold: '@expo-google-fonts/noto-sans-devanagari/700Bold/NotoSansDevanagari_700Bold.ttf',
-  sans: '@expo-google-fonts/noto-sans/400Regular/NotoSans_400Regular.ttf',
-  sansBold: '@expo-google-fonts/noto-sans/700Bold/NotoSans_700Bold.ttf',
-  math: '@expo-google-fonts/noto-sans-math/400Regular/NotoSansMath_400Regular.ttf',
-  symbols: '@expo-google-fonts/noto-sans-symbols/400Regular/NotoSansSymbols_400Regular.ttf',
-  symbols2: '@expo-google-fonts/noto-sans-symbols-2/400Regular/NotoSansSymbols2_400Regular.ttf',
+function loadGeneratedData() {
+  if (!fs.existsSync(DATA_FILE)) {
+    throw new Error(`${path.relative(ROOT, DATA_FILE)} is missing — run \`npm run import:app -- <path-to-SanskritamApp>\` first`);
+  }
+  const { GENERATED_CHAPTERS, GENERATED_SOURCE } = JSON.parse(JSON.stringify(loadTsModule(DATA_FILE)));
+  return { chapters: GENERATED_CHAPTERS, source: GENERATED_SOURCE };
+}
+
+/** The marker (number, bullet or none) in front of a memory-list item, and whether the item is
+ *  an indented line that belongs to the item above it — as the web book shows them. */
+const { memorizeMarker, isIndentedItem } = loadTsModule(TEXT_HELPERS_FILE);
+
+function countBook(chapters) {
+  const units = chapters.flatMap((c) => c.units);
+  const lessons = units.flatMap((u) => u.lessons);
+  return { chapters: chapters.length, units: units.length, lessons: lessons.length, exercises: lessons.reduce((n, l) => n + l.exercises.length, 0) };
+}
+
+// ─── Fonts ───────────────────────────────────────────────────────────────────
+
+const require = createRequire(import.meta.url);
+const fontFile = (pkg, file) => path.join(path.dirname(require.resolve(`${pkg}/package.json`)), file);
+const FONT_FILES = {
+  regular: fontFile('@expo-google-fonts/noto-sans', '400Regular/NotoSans_400Regular.ttf'),
+  bold: fontFile('@expo-google-fonts/noto-sans', '700Bold/NotoSans_700Bold.ttf'),
+  italic: fontFile('@expo-google-fonts/noto-sans', '400Regular_Italic/NotoSans_400Regular_Italic.ttf'),
+  math: fontFile('@expo-google-fonts/noto-sans-math', '400Regular/NotoSansMath_400Regular.ttf'),
+  symbols: fontFile('@expo-google-fonts/noto-sans-symbols', '400Regular/NotoSansSymbols_400Regular.ttf'),
+  symbols2: fontFile('@expo-google-fonts/noto-sans-symbols-2', '400Regular/NotoSansSymbols2_400Regular.ttf'),
 };
-const FONTS = Object.fromEntries(
-  Object.entries(FONT_MODULES).map(([name, mod]) => {
-    const file = require.resolve(mod);
-    return [name, { file, face: fontkit.create(fs.readFileSync(file)) }];
-  }),
-);
-const has = (font, cp) => FONTS[font].face.hasGlyphForCodePoint(cp);
+const FALLBACK_FONTS = ['math', 'symbols', 'symbols2'];
+// Every embedded font gets Noto Sans's vertical metrics, so runs in different fonts
+// share one baseline and line height (pdfkit positions each run by its own font's ascender).
+const METRICS = { ascender: 1069, descender: -293, lineGap: 0 };
 
-const isDevanagari = (cp) =>
-  (cp >= 0x0900 && cp <= 0x097f) || (cp >= 0xa8e0 && cp <= 0xa8ff) || (cp >= 0x1cd0 && cp <= 0x1cff);
-/** Marks that belong to the character before them. */
-const isCombining = (cp) => (cp >= 0x0300 && cp <= 0x036f) || cp === 0x200c || cp === 0x200d || cp === 0xfe0f;
-/** Characters every text font has; they stay in the current run so a line does not flip fonts on a space. */
-const NEUTRAL = /[\s0-9.,;:!?'"()[\]\-–—/·…‘’“”=+&%]/u;
-const missing = new Set();
+// ─── Text ────────────────────────────────────────────────────────────────────
 
-function pickFont(cp, bold) {
-  if (isDevanagari(cp) || cp === 0x25cc) return bold ? 'devaBold' : 'deva';
-  for (const name of bold ? ['sansBold', 'devaBold', 'math', 'symbols', 'symbols2'] : ['sans', 'deva', 'math', 'symbols', 'symbols2']) {
-    if (has(name, cp)) return name;
-  }
-  return null;
+/**
+ * Emoji (supplementary-plane pictographs, default-emoji symbols, and any symbol written
+ * with the emoji variation selector) plus their joiners and modifiers. Text symbols such
+ * as → ↔ √ ✓ ✦ ♪ stay; they are printed from the fallback fonts.
+ */
+const EMOJI = /(?:[\u{1F000}-\u{1FAFF}]|\p{Emoji_Presentation}|\p{Extended_Pictographic}(?=️))[︎️⃣]*(?:‍(?:[\u{1F000}-\u{1FAFF}]|\p{Extended_Pictographic})[︎️]*)*[ \t]?/gu;
+
+function clean(text) {
+  return String(text ?? '')
+    .normalize('NFC')
+    .replace(/\t/g, '    ')
+    .replace(EMOJI, '')
+    .replace(/[︎️⃣]/g, '')
+    .replace(/\(\s*\)/g, '')
+    .replace(/[ \t]+$/u, '');
 }
 
-/** Split text into runs, each set in one font. */
-function fontRuns(text, bold) {
-  const runs = [];
-  for (const ch of text) {
-    const cp = ch.codePointAt(0);
-    const last = runs[runs.length - 1];
-    let font;
-    if (last && (isCombining(cp) || (NEUTRAL.test(ch) && has(last.font, cp)))) font = last.font;
-    else font = pickFont(cp, bold);
-    if (!font) {
-      missing.add(`U+${cp.toString(16).toUpperCase()} ${ch}`);
-      continue;
-    }
-    if (last && last.font === font) last.text += ch;
-    else runs.push({ font, text: ch });
-  }
-  return runs;
-}
+const SEPARATOR = /^[\s═─━]+$/u;
 
-// ─── Page geometry & styles ──────────────────────────────────
+// ─── Layout constants ────────────────────────────────────────────────────────
 
-const PAGE = { width: 595.28, height: 841.89 };
-const MARGIN = { top: 64, bottom: 64, left: 60, right: 60 };
-const TEXT_WIDTH = PAGE.width - MARGIN.left - MARGIN.right;
-const BOTTOM = PAGE.height - MARGIN.bottom;
-const RUNNING_HEAD = 'Sanskritam — Complete Curriculum';
-
-const INK = '#111827';
-const BODY = '#1F2937';
-const MUTED = '#6B7280';
-const LABEL = '#92400E';
-const CORRECT = '#065F46';
-
-const STYLES = {
-  coverDeva: { size: 40, bold: true, color: INK, align: 'center' },
-  coverTitle: { size: 22, bold: true, color: INK, align: 'center' },
-  coverText: { size: 12, color: '#374151', align: 'center' },
-  coverSmall: { size: 9.5, color: MUTED, align: 'center' },
-  tocTitle: { size: 18, bold: true, color: INK },
-  chapter: { size: 18, bold: true, color: INK },
-  chapterSub: { size: 11, color: '#4B5563' },
-  unit: { size: 14, bold: true, color: INK },
-  unitSub: { size: 10, color: MUTED },
-  lesson: { size: 12, bold: true, color: INK },
-  lessonSub: { size: 9.5, color: MUTED },
-  label: { size: 9, bold: true, color: LABEL },
-  body: { size: 10, color: BODY },
-  strong: { size: 10, bold: true, color: INK },
-  muted: { size: 9, color: MUTED },
-  letter: { size: 28, bold: true, color: INK },
-  option: { size: 10, color: BODY, indent: 14 },
-  correct: { size: 10, bold: true, color: CORRECT, indent: 14 },
-  item: { size: 10, color: BODY, indent: 14 },
+const PAGE = { size: 'A4', margins: { top: 66, bottom: 62, left: 58, right: 58 } };
+const COLORS = {
+  ink: '#111827', body: '#1F2937', muted: '#4B5563', faint: '#6B7280', rule: '#E5E7EB',
+  label: '#92400E', accent: '#0369A1', correct: '#065F46', memory: '#6D28D9',
 };
-/** Line height and baseline as multiples of the font size (room for Devanagari marks above and below). */
-const LINE = 1.6;
-const BASELINE = 1.12;
 
-// ─── Layout engine ───────────────────────────────────────────
+/** Lay out the whole book. With `knownIndex` (from a previous pass) the contents get real page numbers. */
+function typeset({ chapters, source }, knownIndex) {
+  const doc = new PDFDocument({
+    size: PAGE.size,
+    margins: PAGE.margins,
+    autoFirstPage: false,
+    bufferPages: true,
+    lang: 'en',
+    displayTitle: true,
+    info: {
+      Title: 'Sanskritam — Complete Curriculum',
+      Author: 'Sanskritam',
+      Subject: (() => {
+        const n = countBook(chapters);
+        return `${n.chapters} chapters, ${n.units} units, ${n.lessons} lessons and ${n.exercises} exercises, typeset from SanskritamApp@${source.commit}`;
+      })(),
+      Keywords: 'Sanskrit, Devanagari, Varnamala, Panini, Ashtadhyayi, Chandas, Dhatupatha, curriculum',
+      CreationDate: source.date ? new Date(source.date) : new Date(0),
+      ModDate: source.date ? new Date(source.date) : new Date(0),
+    },
+  });
 
-class Typesetter {
-  constructor(doc) {
-    this.doc = doc;
-    this.y = MARGIN.top;
+  // Fonts, coverage and unified metrics.
+  const covers = {};
+  for (const [name, file] of Object.entries(FONT_FILES)) {
+    doc.registerFont(name, file);
+    doc.font(name);
+    Object.assign(doc._font, METRICS);
+    const face = doc._font.font;
+    // fontkit caches one glyph object per glyph id, with the code points of its first use.
+    // Noto Sans builds ऐ from the े glyph, so laying out ऐ first would leave the cached े
+    // without a code point, and every later े + ं / ः would shape as a broken cluster (◌).
+    // Creating each mapped glyph from its own code point first keeps the cache correct.
+    for (const cp of face.characterSet) face.glyphForCodePoint(cp);
+    covers[name] = (cp) => face.hasGlyphForCodePoint(cp);
   }
+  const missing = new Map();
+  const fallbackUse = new Map();
 
-  newPage() {
-    this.doc.addPage({ size: 'A4', margin: 0 });
-    this.y = MARGIN.top;
-  }
-
-  get pageNumber() {
-    return this.doc.bufferedPageRange().count;
-  }
-
-  ensureSpace(height) {
-    if (this.y + height > BOTTOM) this.newPage();
-  }
-
-  space(points) {
-    this.y += points;
-  }
-
-  rule() {
-    this.ensureSpace(12);
-    this.doc.moveTo(MARGIN.left, this.y).lineTo(PAGE.width - MARGIN.right, this.y).strokeColor('#E5E7EB').lineWidth(0.75).stroke();
-    this.y += 6;
-  }
-
-  width(font, size, text) {
-    return this.doc.font(FONTS[font].file).fontSize(size).widthOfString(text);
-  }
-
-  /** Width of text set in its fallback fonts. */
-  measure(text, size, bold) {
-    return fontRuns(text, bold).reduce((n, r) => n + this.width(r.font, size, r.text), 0);
-  }
-
-  /** Draw one line (no wrapping, no page breaks) with its top at y; returns its width. */
-  drawLine(text, x, y, size, bold, color) {
-    let cursor = x;
-    for (const run of fontRuns(text, bold)) {
-      this.doc
-        .font(FONTS[run.font].file)
-        .fontSize(size)
-        .fillColor(color)
-        .text(run.text, cursor, y, { lineBreak: false, baseline: -size * BASELINE });
-      cursor += this.width(run.font, size, run.text);
+  /** Split text into runs that one font can render; the style's Noto Sans first, then fallbacks. */
+  function runsOf(text, style) {
+    const runs = [];
+    for (const ch of text) {
+      const cp = ch.codePointAt(0);
+      let font = covers[style](cp) ? style : null;
+      // Combining marks and joiners stay with the run they modify.
+      if (!font && runs.length && /[\p{M}‌‍]/u.test(ch)) font = runs[runs.length - 1].font;
+      if (!font) font = FALLBACK_FONTS.find((f) => covers[f](cp)) ?? null;
+      if (!font) {
+        missing.set(ch, (missing.get(ch) ?? 0) + 1);
+        continue;
+      }
+      if (font !== style) fallbackUse.set(ch, font);
+      const last = runs[runs.length - 1];
+      if (last && last.font === font) last.text += ch;
+      else runs.push({ font, text: ch });
     }
-    return cursor - x;
+    return runs;
   }
 
-  /** Break one paragraph (no newlines) into lines of atoms that fit the width. */
-  layout(text, style, width) {
-    const size = style.size;
-    // Words: runs cut after each space; a word may span several fonts.
-    const words = [];
-    let word = [];
-    for (const run of fontRuns(text, !!style.bold)) {
-      for (const piece of run.text.match(/\S+\s*|\s+/gu) ?? []) {
-        word.push({ font: run.font, text: piece, width: this.width(run.font, size, piece) });
-        if (/\s$/u.test(piece)) {
-          words.push(word);
-          word = [];
+  const left = PAGE.margins.left;
+  const contentWidth = () => doc.page.width - PAGE.margins.left - PAGE.margins.right;
+  const bottom = () => doc.page.height - PAGE.margins.bottom;
+
+  /** A wrapped paragraph of mixed-script text. Returns false when there was nothing to print. */
+  function para(text, { style = 'regular', size = 9.5, color = COLORS.body, indent = 0, gap = 1.8, after = 0.25, goTo } = {}) {
+    const cleaned = clean(text);
+    const leading = cleaned.match(/^ */)[0].length;
+    const runs = runsOf(cleaned.trimStart(), style);
+    if (runs.length === 0) return false;
+    const inset = indent + Math.min(leading, 12) * 2.6;
+    const width = contentWidth() - inset;
+    doc.x = left + inset;
+    runs.forEach((run, i) => {
+      doc.font(run.font).fontSize(size).fillColor(color);
+      doc.text(run.text, { width, continued: i < runs.length - 1, lineGap: gap, ...(goTo && { goTo }) });
+    });
+    doc.x = left;
+    if (after) doc.moveDown(after);
+    return true;
+  }
+
+  /** Mixed-script text on one line at a fixed position (headers, footers, contents numbers). */
+  function lineAt(text, x, y, { style = 'regular', size = 8.5, color = COLORS.faint, align = 'left', width } = {}) {
+    const { x: savedX, y: savedY } = doc;
+    const runs = runsOf(clean(text), style);
+    const widths = runs.map((r) => doc.font(r.font).fontSize(size).widthOfString(r.text));
+    const total = widths.reduce((a, b) => a + b, 0);
+    let cx = align === 'right' ? x + width - total : align === 'center' ? x + (width - total) / 2 : x;
+    runs.forEach((run, i) => {
+      doc.font(run.font).fontSize(size).fillColor(color).text(run.text, cx, y, { lineBreak: false });
+      cx += widths[i];
+    });
+    doc.x = savedX;
+    doc.y = savedY;
+  }
+
+  function rule(color = COLORS.rule, width = 0.6, inset = 0) {
+    const y = doc.y + 2;
+    doc.moveTo(left + inset, y).lineTo(left + contentWidth(), y).lineWidth(width).strokeColor(color).stroke();
+    doc.y = y + 5;
+  }
+
+  function ensureSpace(height) {
+    if (doc.y + height > bottom()) doc.addPage();
+  }
+
+  // ── Page bookkeeping ──
+  let pageNumber = 0;
+  let runningHead = '';
+  const heads = [];
+  doc.on('pageAdded', () => {
+    pageNumber += 1;
+    heads[pageNumber] = runningHead;
+  });
+  const index = { totalPages: 0, contentsPage: 0, chapters: {}, units: {}, lessons: {} };
+  const pageOf = (map, key) => (knownIndex ? String(knownIndex[map][key]) : '000');
+
+  // ── Cover ──
+  const stats = countBook(chapters);
+  doc.addPage();
+  doc.y = 210;
+  para('संस्कृतम् · Sanskritam', { style: 'bold', size: 34, color: COLORS.ink, after: 0.2 });
+  para('Complete Curriculum', { size: 18, color: COLORS.muted, after: 1.2 });
+  para(`${stats.chapters} chapters · ${stats.units} units · ${stats.lessons} lessons · ${stats.exercises} exercises`, { style: 'bold', size: 12, color: COLORS.accent, after: 0.6 });
+  para('From the Varṇamālā and first words to Pāṇini’s Aṣṭādhyāyī, Chandas, Vedic Sanskrit, Darśana, poetics, the sciences and the Dhātupāṭha.', { size: 11, color: COLORS.body, after: 2.2 });
+  para(`Typeset from the SanskritamApp curriculum (commit ${source.commit}${source.date ? `, ${source.date.slice(0, 10)}` : ''}), the same data as the interactive book. Correct answers are marked ✓; emoji used as icons in the app are omitted here.`, { size: 9, color: COLORS.faint });
+
+  // ── Contents ──
+  runningHead = 'Contents';
+  doc.addPage();
+  index.contentsPage = pageNumber;
+  para('Contents', { style: 'bold', size: 20, color: COLORS.ink, after: 0.6 });
+  const numberWidth = 34;
+  const tocLine = (text, page, { style, size, color, indent, before = 0, goTo }) => {
+    if (before) doc.moveDown(before);
+    ensureSpace(size * 3.4); // room for an entry that wraps onto a second line
+    const y = doc.y;
+    const startPage = pageNumber;
+    const x0 = left + indent;
+    const width = contentWidth() - indent - numberWidth - 8;
+    const runs = runsOf(clean(text), style);
+    doc.x = x0;
+    runs.forEach((run, i) => {
+      doc.font(run.font).fontSize(size).fillColor(color);
+      doc.text(run.text, { width, continued: i < runs.length - 1, lineGap: 1.2, goTo });
+    });
+    if (pageNumber === startPage) {
+      lineAt(page, left + contentWidth() - numberWidth, y, { style, size, color, align: 'right', width: numberWidth });
+    }
+    doc.x = left;
+  };
+  for (const ch of chapters) {
+    tocLine(`Chapter ${ch.number} · ${ch.title} / ${ch.sanskritTitle}`, pageOf('chapters', ch.number), { style: 'bold', size: 10.5, color: COLORS.ink, indent: 0, before: 0.45, goTo: `ch-${ch.number}` });
+    for (const u of ch.units) {
+      tocLine(`Unit ${u.number} · ${u.title}`, pageOf('units', u.number), { style: 'regular', size: 9.2, color: COLORS.body, indent: 14, goTo: `unit-${u.number}` });
+      for (const l of u.lessons) {
+        tocLine(`${l.number}  ${l.title}`, pageOf('lessons', l.number), { style: 'regular', size: 8.2, color: COLORS.faint, indent: 30, goTo: `lesson-${l.number}` });
+      }
+    }
+  }
+
+  // ── Exercises ──
+  const label = (text, color = COLORS.label) => para(text, { style: 'bold', size: 7.8, color, after: 0.15 });
+  const field = (name, value, opts = {}) => para(`${name}: ${value}`, { after: 0.15, ...opts });
+  const multiline = (text, opts) => {
+    for (const line of String(text ?? '').split('\n')) {
+      if (line.trim()) para(line, { after: 0, ...opts });
+      else doc.moveDown(0.25);
+    }
+    doc.moveDown(0.25);
+  };
+  const options = (ex) => {
+    (ex.options ?? []).forEach((opt, i) => {
+      const correct = i === ex.correctIndex;
+      para(`${String.fromCharCode(65 + i)}. ${opt}${correct ? '  ✓' : ''}`, {
+        style: correct ? 'bold' : 'regular', color: correct ? COLORS.correct : COLORS.body, indent: 10, after: 0.05,
+      });
+    });
+    doc.moveDown(0.2);
+  };
+
+  function exercise(ex) {
+    ensureSpace(64);
+    rule();
+    label(ex.title);
+    switch (ex.type) {
+      case 'meditation':
+        para(ex.sanskritPrompt, { style: 'bold', size: 10.5, color: COLORS.ink, after: 0.1 });
+        para(`Duration: ${ex.durationSeconds} seconds`, { size: 8.5, color: COLORS.faint, after: 0.15 });
+        para(ex.hindiPrompt);
+        para(ex.englishPrompt, { color: COLORS.muted });
+        break;
+      case 'letter_card':
+        para(`${ex.letter}   ${ex.transliteration} · ${ex.pronunciationGuide} · ${ex.hindiExample}`, { style: 'bold', size: 15, color: COLORS.ink, after: 0.2 });
+        field('Meaning', ex.meaning, { style: 'bold' });
+        para(ex.lore, { style: 'italic', color: COLORS.muted });
+        field('Deity (traditional association)', ex.deity, { style: 'bold' });
+        para(ex.deityLore, { color: COLORS.muted });
+        field('Articulation', ex.articulationPoint, { style: 'bold' });
+        para(ex.articulationDetail, { color: COLORS.muted });
+        field('Example words', (ex.exampleWords ?? []).map((w) => `${w.sanskrit} (${w.translit}) — ${w.meaning}`).join(' · '));
+        break;
+      case 'info_card':
+        para(ex.infoTitle, { style: 'bold', size: 10.5, color: COLORS.ink, after: 0.2 });
+        for (const line of ex.infoLines ?? []) {
+          if (SEPARATOR.test(line)) rule('#CBD5E1', 0.5);
+          else para(line, { after: 0.05 });
         }
-      }
+        doc.moveDown(0.2);
+        break;
+      case 'listening':
+      case 'quiz':
+      case 'memory':
+        if (ex.preText) multiline(ex.preText, { size: 8.8, color: COLORS.muted });
+        if (ex.audioPlayed) para(`♪ Listen: ${ex.audioPlayed}`, { size: 8.8, color: COLORS.accent, after: 0.15 });
+        if (ex.memorizeItems?.length) {
+          label(`MEMORIZE (${ex.memorizeSeconds} s)`, COLORS.memory);
+          if (ex.memorizeTitle) para(ex.memorizeTitle, { style: 'bold', indent: 10, after: 0.1 });
+          ex.memorizeItems.forEach((item, i) => {
+            const marker = memorizeMarker(item, i, ex.memorizeOrdered);
+            if (isIndentedItem(item)) para(item.trim(), { indent: 28, after: 0.02 });
+            else para(marker ? `${marker} ${item}` : item, { indent: 10, after: 0.02 });
+          });
+          doc.moveDown(0.25);
+        }
+        if (ex.revealText) multiline(ex.revealText, { size: 9, color: COLORS.muted, indent: 10 });
+        para(`Question: ${ex.question}`, { style: 'bold', color: COLORS.ink, after: 0.15 });
+        options(ex);
+        break;
+      case 'match':
+        para(`Prompt: ${ex.matchPrompt}`, { style: 'bold', color: COLORS.ink, after: 0.15 });
+        for (const p of ex.pairs ?? []) para(`• ${p.left}  →  ${p.right}`, { indent: 10, after: 0.05 });
+        doc.moveDown(0.2);
+        break;
+      case 'order':
+        para(ex.orderPrompt, { style: 'bold', color: COLORS.ink, after: 0.15 });
+        (ex.orderItems ?? []).forEach((item, i) => para(`${i + 1}. ${item}`, { indent: 10, after: 0.05 }));
+        doc.moveDown(0.2);
+        break;
+      default:
+        throw new Error(`Unknown exercise type ${ex.type} (${ex.id})`);
     }
-    if (word.length) words.push(word);
-
-    const lines = [];
-    let line = [];
-    let lineWidth = 0;
-    const trailing = (atoms) => {
-      const last = atoms[atoms.length - 1];
-      const trimmed = last.text.replace(/\s+$/u, '');
-      return last.width - (trimmed ? this.width(last.font, size, trimmed) : 0);
-    };
-    for (let w of words) {
-      let wWidth = w.reduce((n, a) => n + a.width, 0);
-      if (line.length && lineWidth + wWidth - trailing(w) > width) {
-        lines.push(line);
-        line = [];
-        lineWidth = 0;
-      }
-      // A word wider than the whole line is cut between grapheme clusters.
-      while (wWidth - trailing(w) > width) {
-        const [head, rest] = this.cutWord(w, width, size);
-        lines.push(head);
-        w = rest;
-        wWidth = w.reduce((n, a) => n + a.width, 0);
-      }
-      line.push(...w);
-      lineWidth += wWidth;
-    }
-    if (line.length) lines.push(line);
-    return lines;
   }
 
-  cutWord(atoms, width, size) {
-    const segmenter = new Intl.Segmenter('hi', { granularity: 'grapheme' });
-    const head = [];
-    let used = 0;
-    for (let i = 0; i < atoms.length; i++) {
-      const atom = atoms[i];
-      let taken = '';
-      for (const { segment } of segmenter.segment(atom.text)) {
-        const next = this.width(atom.font, size, taken + segment);
-        if (used + next > width && (head.length || taken)) {
-          if (taken) head.push({ ...atom, text: taken, width: this.width(atom.font, size, taken) });
-          const restText = atom.text.slice(taken.length);
-          const rest = [{ ...atom, text: restText, width: this.width(atom.font, size, restText) }, ...atoms.slice(i + 1)];
-          return [head, rest];
-        }
-        taken += segment;
+  // ── Chapters ──
+  for (const ch of chapters) {
+    const chUnits = ch.units;
+    const chLessons = chUnits.flatMap((u) => u.lessons);
+    runningHead = `Chapter ${ch.number} · ${ch.title} / ${ch.sanskritTitle}`;
+    doc.addPage();
+    index.chapters[ch.number] = pageNumber;
+    doc.addNamedDestination(`ch-${ch.number}`);
+    const chapterOutline = doc.outline.addItem(`Chapter ${ch.number} — ${ch.title} / ${ch.sanskritTitle}`);
+    label(`CHAPTER ${ch.number} OF ${chapters.length}`, COLORS.accent);
+    para(`${ch.title} / ${ch.sanskritTitle}`, { style: 'bold', size: 22, color: COLORS.ink, after: 0.2 });
+    para(ch.subtitle, { size: 11, color: COLORS.muted, after: 0.3 });
+    para(`Units ${chUnits.map((u) => u.number).join(', ')} · ${chLessons.length} lessons · ${chLessons.reduce((n, l) => n + l.exercises.length, 0)} exercises`, { size: 8.8, color: COLORS.faint, after: 0.8 });
+
+    for (const u of chUnits) {
+      ensureSpace(130);
+      index.units[u.number] = pageNumber;
+      doc.addNamedDestination(`unit-${u.number}`);
+      const unitOutline = chapterOutline.addItem(`Unit ${u.number} — ${u.title}`);
+      rule('#94A3B8', 0.9);
+      label(`UNIT ${u.number}`, COLORS.accent);
+      para(u.title, { style: 'bold', size: 14.5, color: COLORS.ink, after: 0.1 });
+      para(u.subtitle, { style: 'italic', size: 10, color: COLORS.muted, after: 0.6 });
+
+      for (const l of u.lessons) {
+        ensureSpace(100);
+        index.lessons[l.number] = pageNumber;
+        doc.addNamedDestination(`lesson-${l.number}`);
+        unitOutline.addItem(`Lesson ${l.number} — ${l.title}`);
+        para(`Lesson ${l.number} — ${l.title}`, { style: 'bold', size: 12, color: COLORS.ink, after: 0.1 });
+        para(l.subtitle, { size: 9.2, color: COLORS.faint, after: 0.45 });
+        for (const ex of l.exercises) exercise(ex);
+        doc.moveDown(0.5);
       }
-      head.push(atom);
-      used += atom.width;
     }
-    return [head, []];
   }
 
-  /** Set a paragraph; `\n` starts a new line. Returns the page it started on. */
-  paragraph(text, styleName, extra = {}) {
-    const style = { ...STYLES[styleName], ...extra };
-    const size = style.size;
-    const lineHeight = size * LINE;
-    const startPage = (() => {
-      this.ensureSpace(lineHeight * (style.keepLines ?? 1));
-      return this.pageNumber;
-    })();
-    for (const raw of String(text).split('\n')) {
-      // Leading spaces in the course text are indentation.
-      const lead = raw.match(/^ */)[0].length;
-      const indent = (style.indent ?? 0) + lead * size * 0.3;
-      const lines = this.layout(raw.slice(lead) || ' ', style, TEXT_WIDTH - indent);
-      for (const atoms of lines) {
-        this.ensureSpace(lineHeight);
-        while (atoms.length && /^\s+$/u.test(atoms[atoms.length - 1].text)) atoms.pop();
-        const last = atoms[atoms.length - 1];
-        if (last) {
-          const trimmed = last.text.replace(/\s+$/u, '');
-          atoms[atoms.length - 1] = { ...last, text: trimmed, width: this.width(last.font, size, trimmed) };
-        }
-        const total = atoms.reduce((n, a) => n + a.width, 0);
-        let x = MARGIN.left + indent;
-        if (style.align === 'center') x = MARGIN.left + (TEXT_WIDTH - total) / 2;
-        if (style.align === 'right') x = MARGIN.left + TEXT_WIDTH - total;
-        for (const atom of atoms) {
-          if (atom.text) {
-            this.doc
-              .font(FONTS[atom.font].file)
-              .fontSize(size)
-              .fillColor(style.color)
-              .text(atom.text, x, this.y, { lineBreak: false, baseline: -size * BASELINE });
-          }
-          x += atom.width;
-        }
-        this.y += lineHeight;
-      }
-    }
-    this.y += style.after ?? size * 0.25;
-    return startPage;
+  // ── Running heads and folios ──
+  index.totalPages = pageNumber;
+  const range = doc.bufferedPageRange();
+  for (let i = range.start; i < range.start + range.count; i++) {
+    const n = i - range.start + 1;
+    if (n === 1) continue; // cover
+    doc.switchToPage(i);
+    const width = contentWidth();
+    lineAt(heads[n] ?? '', left, 30, { size: 8, color: COLORS.faint, width });
+    lineAt('Sanskritam — Complete Curriculum', left, 30, { size: 8, color: COLORS.faint, align: 'right', width });
+    doc.moveTo(left, 44).lineTo(left + width, 44).lineWidth(0.5).strokeColor(COLORS.rule).stroke();
+    lineAt(`Page ${n} of ${pageNumber}`, left, doc.page.height - 38, { size: 8, color: COLORS.faint, align: 'center', width });
   }
+  if (doc.bufferedPageRange().count !== pageNumber) throw new Error('Decorating pages added pages');
+  return { doc, index, missing, fallbackUse };
 }
 
-// ─── Exercises → paragraphs (the layout of the original content export) ──
-
-function options(t, ex) {
-  for (const [i, opt] of (ex.options ?? []).entries()) {
-    const letter = String.fromCharCode(65 + i);
-    if (i === ex.correctIndex) t.paragraph(`${letter}. ${opt}  ✓ CORRECT`, 'correct', { after: 1 });
-    else t.paragraph(`${letter}. ${opt}`, 'option', { after: 1 });
-  }
+function render(doc) {
+  return new Promise((resolve, reject) => {
+    const chunks = [];
+    doc.on('data', (c) => chunks.push(c));
+    doc.on('end', () => resolve(Buffer.concat(chunks)));
+    doc.on('error', reject);
+    doc.end();
+  });
 }
 
-function exercise(t, ex) {
-  t.ensureSpace(60);
-  t.rule();
-  t.paragraph(ex.title, 'label', { keepLines: 3 });
-  const audio = () => ex.audioPlayed && t.paragraph(`Audio played: ${ex.audioPlayed}`, 'muted');
-  switch (ex.type) {
-    case 'meditation':
-      t.paragraph(`Duration: ${ex.durationSeconds} seconds`, 'muted');
-      t.paragraph(ex.sanskritPrompt, 'strong');
-      if (ex.bodyText) t.paragraph(ex.bodyText, 'body');
-      break;
-    case 'letter_card':
-      t.paragraph(ex.letter, 'letter', { after: 0 });
-      t.paragraph([ex.pronunciationGuide, ex.hindiExample].filter(Boolean).join(' · '), 'body');
-      t.paragraph(`Meaning: ${ex.meaning}`, 'strong');
-      if (ex.lore) t.paragraph(ex.lore, 'body');
-      if (ex.deity) {
-        t.paragraph(`Deity: ${ex.deity}`, 'strong');
-        if (ex.deityLore) t.paragraph(ex.deityLore, 'body');
-      }
-      t.paragraph(`Articulation: ${ex.articulationPoint}`, 'strong');
-      if (ex.articulationDetail) t.paragraph(ex.articulationDetail, 'body');
-      if (ex.exampleWords?.length) {
-        t.paragraph('Example words:', 'strong');
-        for (const w of ex.exampleWords) t.paragraph(`• ${w.sanskrit} (${w.translit}) — ${w.meaning}`, 'item', { after: 1 });
-      }
-      break;
-    case 'info_card':
-      if (ex.audioSample) t.paragraph(`Audio played: ${ex.audioSample}`, 'muted');
-      if (ex.infoTitle) t.paragraph(ex.infoTitle, 'strong');
-      for (const line of ex.infoLines ?? []) t.paragraph(line, 'body', { after: 1.5 });
-      break;
-    case 'listening':
-      if (ex.preText) t.paragraph(ex.preText, 'body');
-      audio();
-      if (ex.revealText) {
-        t.paragraph('Reveal text:', 'strong');
-        t.paragraph(ex.revealText, 'body');
-      }
-      t.paragraph(`Question: ${ex.question}`, 'strong');
-      options(t, ex);
-      break;
-    case 'quiz':
-      t.paragraph(`Question: ${ex.question}`, 'strong');
-      audio();
-      options(t, ex);
-      break;
-    case 'memory':
-      t.paragraph(`Memorize (shown ${ex.memorizeSeconds}s):`, 'muted');
-      if (ex.memorizeTitle) t.paragraph(ex.memorizeTitle, 'strong');
-      for (const item of ex.memorizeItems ?? []) t.paragraph(`• ${item}`, 'item', { after: 1 });
-      t.paragraph(`Question: ${ex.question}`, 'strong');
-      options(t, ex);
-      break;
-    case 'match':
-      t.paragraph(`Prompt: ${ex.matchPrompt}`, 'strong');
-      for (const p of ex.pairs ?? []) t.paragraph(`• ${p.left} → ${p.right}`, 'item', { after: 1 });
-      break;
-    case 'listen_pick':
-      t.paragraph(`Prompt: ${ex.question}`, 'strong');
-      audio();
-      options(t, ex);
-      break;
-    case 'recital':
-      t.paragraph(ex.sequenceTitle, 'strong');
-      for (const [i, item] of (ex.sequenceItems ?? []).entries()) t.paragraph(`${i + 1}. ${item}`, 'item', { after: 1 });
-      audio();
-      t.paragraph(`Question: ${ex.question}`, 'strong');
-      options(t, ex);
-      break;
-    case 'order':
-      t.paragraph(`Task: ${ex.orderPrompt}`, 'strong');
-      t.paragraph('Correct order:', 'muted');
-      for (const [i, item] of (ex.orderItems ?? []).entries()) t.paragraph(`${i + 1}. ${item}`, 'item', { after: 1 });
-      audio();
-      break;
-    default:
-      throw new Error(`Unknown exercise type ${ex.type} (${ex.id})`);
-  }
-  t.space(4);
-}
-
-// ─── Document ────────────────────────────────────────────────
-
-const TOC_LINE = 15;
-const TOC_HEADING = 40;
-const TOC_FIRST_CAPACITY = Math.floor((BOTTOM - MARGIN.top - TOC_HEADING) / TOC_LINE);
-const TOC_CAPACITY = Math.floor((BOTTOM - MARGIN.top) / TOC_LINE);
-const tocPagesFor = (entries) =>
-  entries <= TOC_FIRST_CAPACITY ? 1 : 1 + Math.ceil((entries - TOC_FIRST_CAPACITY) / TOC_CAPACITY);
-
-function truncate(t, text, size, bold, width) {
-  if (t.measure(text, size, bold) <= width) return text;
-  const chars = Array.from(text);
-  while (chars.length > 1 && t.measure(`${chars.join('')}…`, size, bold) > width) chars.pop();
-  return `${chars.join('').trimEnd()}…`;
+function writeIndex(index, source) {
+  const body = [
+    '// AUTO-GENERATED by scripts/updatePdfCurriculum.mjs — do not edit by hand.',
+    `// Pages of Sanskritam-Curriculum.pdf (typeset from SanskritamApp@${source.commit}).`,
+    '',
+    'export interface PdfPageIndex {',
+    '  totalPages: number;',
+    '  contentsPage: number;',
+    '  chapters: Record<number, number>;',
+    '  units: Record<number, number>;',
+    '  lessons: Record<string, number>;',
+    '}',
+    '',
+    `export const PDF_PAGE_INDEX: PdfPageIndex = ${JSON.stringify(index, null, 2)};`,
+    '',
+  ].join('\n');
+  fs.mkdirSync(path.dirname(INDEX_FILE), { recursive: true });
+  fs.writeFileSync(INDEX_FILE, body);
 }
 
 async function main() {
-  const doc = new PDFDocument({ size: 'A4', margin: 0, bufferPages: true, autoFirstPage: true });
-  const chunks = [];
-  doc.on('data', (c) => chunks.push(c));
-  const done = new Promise((resolve) => doc.on('end', resolve));
-
-  const totals = CURRICULUM_TOTALS;
-  doc.info.Title = `Sanskritam — Complete Curriculum (${totals.chapters} Chapters · ${totals.units} Units)`;
-  doc.info.Author = 'Sanskritam';
-  doc.info.Subject = 'The complete Sanskrit course of the SanskritamApp: Varṇamālā to Pāṇini, Vedic Sanskrit, Darśana, Poetics, the Śāstras and the Dhātupāṭha';
-  doc.info.Keywords = `SanskritamApp ${APP_SOURCE.commit}`;
-
-  const t = new Typesetter(doc);
-
-  // Page 1 — cover
-  t.y = 250;
-  t.paragraph('संस्कृतम्', 'coverDeva', { after: 10 });
-  t.paragraph('Sanskritam — Complete Curriculum', 'coverTitle', { after: 14 });
-  t.paragraph('Chapters, units, lessons and exercises — the full course, with answers', 'coverText');
-  t.paragraph(`${totals.chapters} chapters · ${totals.units} units · ${totals.lessons} lessons · ${totals.exercises} exercises`, 'coverText', { after: 30 });
-  t.paragraph(`Typeset from the SanskritamApp curriculum (commit ${APP_SOURCE.commit.slice(0, 7)})`, 'coverSmall');
-  t.paragraph(`Generated ${new Date().toISOString().slice(0, 10)}`, 'coverSmall');
-
-  // Table of contents pages are reserved now and filled in at the end.
-  const tocEntries = CURRICULUM_CHAPTERS.flatMap((ch) => [{ chapter: ch }, ...ch.units.map((unit) => ({ unit }))]);
-  const tocPageCount = tocPagesFor(tocEntries.length);
-  const tocFirstPage = 2;
-  for (let i = 0; i < tocPageCount; i++) t.newPage();
-
-  // Chapters
-  const chapterPages = {};
-  const unitPages = {};
-  for (const ch of CURRICULUM_CHAPTERS) {
-    t.newPage();
-    chapterPages[ch.number] = t.pageNumber;
-    doc.addNamedDestination(`chapter-${ch.number}`);
-    const chapterOutline = doc.outline.addItem(`Chapter ${ch.number} — ${ch.title} / ${ch.sanskritTitle}`);
-    t.paragraph(`Chapter ${ch.number} — ${ch.title} / ${ch.sanskritTitle}`, 'chapter', { after: 4 });
-    t.paragraph(ch.subtitle, 'chapterSub', { after: 14 });
-    for (const unit of ch.units) {
-      t.ensureSpace(120);
-      unitPages[unit.number] = t.pageNumber;
-      doc.addNamedDestination(`unit-${unit.number}`, 'XYZ', null, PAGE.height - t.y + 10, null);
-      chapterOutline.addItem(`Unit ${unit.number} — ${unit.title}`);
-      t.paragraph(`Unit ${unit.number} — ${unit.title}`, 'unit', { after: 2 });
-      t.paragraph(unit.subtitle, 'unitSub', { after: 10 });
-      for (const lesson of unit.lessons) {
-        t.ensureSpace(90);
-        t.paragraph(`Lesson ${lesson.number} — ${lesson.title}`, 'lesson', { after: 2 });
-        t.paragraph(lesson.subtitle, 'lessonSub', { after: 8 });
-        for (const ex of lesson.exercises) exercise(t, ex);
-        t.space(6);
-      }
-    }
+  const data = loadGeneratedData();
+  const first = typeset(data, null);
+  await render(first.doc);
+  const second = typeset(data, first.index);
+  const bytes = await render(second.doc);
+  if (JSON.stringify(first.index) !== JSON.stringify(second.index)) {
+    throw new Error('Page numbers moved between the two layout passes');
   }
 
-  // Table of contents
-  let tocPage = 0;
-  doc.switchToPage(tocFirstPage - 1);
-  let y = MARGIN.top;
-  t.drawLine('Table of Contents', MARGIN.left, y, 18, true, INK);
-  y += TOC_HEADING;
-  const numberWidth = 30;
-  for (const entry of tocEntries) {
-    if (y + TOC_LINE > BOTTOM) {
-      tocPage++;
-      doc.switchToPage(tocFirstPage - 1 + tocPage);
-      y = MARGIN.top;
-    }
-    const isChapter = !!entry.chapter;
-    const page = isChapter ? chapterPages[entry.chapter.number] : unitPages[entry.unit.number];
-    const indent = isChapter ? 0 : 16;
-    const size = isChapter ? 10.5 : 9.5;
-    const label = isChapter
-      ? `Chapter ${entry.chapter.number} — ${entry.chapter.title} / ${entry.chapter.sanskritTitle}`
-      : `Unit ${entry.unit.number} — ${entry.unit.title}`;
-    const shown = truncate(t, label, size, isChapter, TEXT_WIDTH - indent - numberWidth - 16);
-    const textWidth = t.drawLine(shown, MARGIN.left + indent, y, size, isChapter, isChapter ? INK : BODY);
-    // Dotted leader, then the page number flush right.
-    const dotsFrom = MARGIN.left + indent + textWidth + 6;
-    const dotsTo = MARGIN.left + TEXT_WIDTH - numberWidth;
-    let dots = '';
-    while (t.width('sans', size, `${dots}. `) < dotsTo - dotsFrom) dots += '. ';
-    if (dots) t.drawLine(dots, dotsFrom, y, size, false, '#9CA3AF');
-    const num = String(page);
-    t.drawLine(num, MARGIN.left + TEXT_WIDTH - t.width('sans', size, num), y, size, false, INK);
-    doc.goTo(MARGIN.left + indent, y, TEXT_WIDTH - indent, TOC_LINE, isChapter ? `chapter-${entry.chapter.number}` : `unit-${entry.unit.number}`);
-    y += TOC_LINE;
+  const units = data.chapters.flatMap((c) => c.units);
+  const lessons = units.flatMap((u) => u.lessons);
+  const unindexed = [
+    ...units.filter((u) => !second.index.units[u.number]).map((u) => `unit ${u.number}`),
+    ...lessons.filter((l) => !second.index.lessons[l.number]).map((l) => `lesson ${l.number}`),
+  ];
+  if (unindexed.length) throw new Error(`Not placed in the PDF: ${unindexed.join(', ')}`);
+
+  for (const file of OUTPUTS) {
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, bytes);
   }
-  if (tocPage + 1 !== tocPageCount) throw new Error(`Table of contents used ${tocPage + 1} pages, ${tocPageCount} reserved`);
+  writeIndex(second.index, data.source);
 
-  // Running head and page numbers
-  const range = doc.bufferedPageRange();
-  for (let i = range.start; i < range.start + range.count; i++) {
-    doc.switchToPage(i);
-    const n = i + 1;
-    if (n > 1) {
-      doc.font(FONTS.sans.file).fontSize(8.5).fillColor(MUTED);
-      doc.text(RUNNING_HEAD, MARGIN.left + TEXT_WIDTH - doc.widthOfString(RUNNING_HEAD), 30, { lineBreak: false });
-    }
-    const label = `Page ${n} of ${range.count}`;
-    doc.font(FONTS.sans.file).fontSize(8.5).fillColor(MUTED);
-    doc.text(label, MARGIN.left + (TEXT_WIDTH - doc.widthOfString(label)) / 2, PAGE.height - 42, { lineBreak: false });
+  const stats = countBook(data.chapters);
+  console.log(`Typeset ${stats.chapters} chapters, ${stats.units} units, ${stats.lessons} lessons, ${stats.exercises} exercises `
+    + `→ ${second.index.totalPages} pages (${(bytes.length / 1024 / 1024).toFixed(2)} MB)`);
+  console.log(`Wrote ${OUTPUTS.map((f) => path.relative(ROOT, f)).join(', ')} and ${path.relative(ROOT, INDEX_FILE)}`);
+  if (second.fallbackUse.size) {
+    const byFont = {};
+    for (const [ch, font] of second.fallbackUse) (byFont[font] ??= []).push(ch);
+    console.log('Signs set from fallback fonts:', Object.entries(byFont).map(([f, chs]) => `${f} ${chs.join('')}`).join(' · '));
   }
-
-  doc.end();
-  await done;
-  const bytes = Buffer.concat(chunks);
-  for (const file of OUTPUTS) fs.writeFileSync(file, bytes);
-
-  const layout = [
-    '// ─────────────────────────────────────────────────────────────',
-    '//  GENERATED FILE — do not edit by hand.',
-    '//  Written by scripts/updatePdfCurriculum.mjs after it typesets',
-    '//  Sanskritam-Curriculum.pdf: the page each unit starts on.',
-    '// ─────────────────────────────────────────────────────────────',
-    'export const PDF_LAYOUT: { pageCount: number; contentHash: string; unitPages: Record<number, number> } = {',
-    `  pageCount: ${range.count},`,
-    `  contentHash: '${contentHash(CURRICULUM_CHAPTERS)}',`,
-    '  unitPages: {',
-    ...Object.entries(unitPages).map(([unit, page]) => `    ${unit}: ${page},`),
-    '  },',
-    '};',
-    '',
-  ].join('\n');
-  fs.writeFileSync(LAYOUT_FILE, layout);
-
-  if (missing.size) console.warn(`Characters with no glyph in any font (left out): ${[...missing].join(', ')}`);
-  console.log(
-    `Wrote ${OUTPUTS.map((f) => path.relative(ROOT, f)).join(' and ')}: ${range.count} pages, ` +
-      `${totals.chapters} chapters, ${totals.units} units, ${totals.lessons} lessons, ${totals.exercises} exercises.`,
-  );
-  console.log(`Updated ${path.relative(ROOT, LAYOUT_FILE)} (unit start pages).`);
+  if (second.missing.size) {
+    console.warn('WARNING — no embedded font has these characters; they were left out:',
+      [...second.missing].map(([ch, n]) => `${ch} U+${ch.codePointAt(0).toString(16).toUpperCase()} ×${n}`).join(', '));
+    process.exitCode = 1;
+  }
 }
 
 main().catch((err) => {
