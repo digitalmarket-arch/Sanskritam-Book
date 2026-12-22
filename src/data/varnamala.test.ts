@@ -34,3 +34,8 @@ test('only the semivowels get an element, and only sounds with a letter card get
     assert.equal(sound(letter).element, undefined, letter);
   }
 });
+
+test('example words are spelled with the sound they illustrate, in IAST', () => {
+  assert.deepEqual(sound('ऌ').examples, ['कॢप्त (kḷpta) — arranged, fixed']); // the vowel sign ॢ, not ल + ृ
+  assert.ok(sound('ग').examples.includes('गृह (Gṛha) — House'));
+});

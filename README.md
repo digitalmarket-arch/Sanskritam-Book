@@ -90,7 +90,8 @@ npm run build
 ```
 
 - `npm test` runs the tests in `src/**/*.test.ts`. They cover the
-  exercise-text rules, the alphabet data and the choice of reading voice.
+  exercise-text rules, the alphabet data, the lab headings, the sentence
+  builder, saved progress and the choice of reading voice.
 - `npm run lint` checks the TypeScript types.
 - `npm run build` makes the site in `dist/`.
 
@@ -98,8 +99,8 @@ npm run build
 
 The web book has no accounts and no server of its own.
 
-- **Bookmarks and recent lessons** are saved in your browser, on your device
-  only.
+- **Your place in the book, the exercises you finished, your bookmarks and the
+  units you opened lately** are saved in your browser, on your device only.
 - **Fonts** load from Google Fonts. So when the page opens, Google sees your
   IP address, as with any website that uses Google Fonts.
 - **Reading aloud** (the Listen buttons, choosing a letter in the Phonetics

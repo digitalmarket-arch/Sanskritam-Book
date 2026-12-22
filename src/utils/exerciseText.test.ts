@@ -2,7 +2,7 @@
 // Run with `npm test` (node:test; Node strips the TypeScript types itself).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { isIndentedItem, isSeparatorLine, memorizeMarker, scrambleOrderItems } from './exerciseText.ts';
+import { isIndentedItem, isSeparatorLine, memorizeMarker, scrambleOrderItems, spokenWordIsAnswer } from './exerciseText.ts';
 import { GENERATED_CHAPTERS } from '../data/generated/curriculum.ts';
 
 const bookExercises = GENERATED_CHAPTERS.flatMap((c) => c.units.flatMap((u) => u.lessons.flatMap((l) => l.exercises)));
@@ -161,5 +161,14 @@ test('scrambleOrderItems: no tap-in-order exercise in the book is solved by tapp
     if (answer.length >= 3) {
       for (const order of rotations(answer)) assert.notDeepEqual(tiles, order, `${ex.id}: a rotation`);
     }
+  }
+});
+
+test('spokenWordIsAnswer: a listen-and-choose exercise does not print the word it asks for', () => {
+  const hidden = bookExercises.filter(spokenWordIsAnswer).map((ex) => ex.id);
+  assert.deepEqual(hidden, ['ex-1-2-4', 'ex-3-1-4', 'ex-3-5-4']);
+  // अ is only the topic of these two; the answers are विष्णु and the throat.
+  for (const id of ['ex-1-1-3', 'ex-1-1-4']) {
+    assert.equal(spokenWordIsAnswer(bookExercises.find((ex) => ex.id === id)!), false);
   }
 });

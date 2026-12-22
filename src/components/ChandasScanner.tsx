@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Volume2 } from 'lucide-react';
 import { NAMED_METERS, SAMPLE_VERSES, describeWeight, markFor, scanVerse } from '../data/curriculumData';
+import { unitsOf } from '../data/lessonRefs';
 import { soundEngine } from '../utils/soundEngine';
 
 /** Meter scanner: the app's chandas.ts scanner (scanVerse) with its sample verses. */
@@ -30,7 +31,7 @@ export const ChandasScanner: React.FC = () => {
       <div className="border-b border-slate-200 pb-5 flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
           <div className="text-xs font-mono text-slate-500">
-            CHAPTER 12 · UNIT 36 · LESSONS 12.1–12.2 · CHANDAS (छन्दस्)
+            CHAPTER 12 · {unitsOf('12.1', '12.2')} · LESSONS 12.1–12.2 · CHANDAS (छन्दस्)
           </div>
           <h2 className="text-2xl font-bold text-slate-900 mt-1">
             Chandas Scanner — Light (लघु) & Heavy (गुरु) Syllables

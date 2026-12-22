@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Volume2, Play, RotateCcw, CheckCircle2, AlertTriangle, ArrowRight, Sparkles } from 'lucide-react';
 import { CurriculumExercise } from '../data/curriculumData';
 import { soundEngine } from '../utils/soundEngine';
-import { isIndentedItem, isSeparatorLine, memorizeMarker, scrambleOrderItems } from '../utils/exerciseText';
+import { isIndentedItem, isSeparatorLine, memorizeMarker, scrambleOrderItems, spokenWordIsAnswer } from '../utils/exerciseText';
 
 interface ExercisePlayerProps {
   exercise: CurriculumExercise;
@@ -34,6 +34,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
 
   // Listening state
   const [listeningRevealed, setListeningRevealed] = useState<boolean>(false);
+  const [wordShown, setWordShown] = useState<boolean>(false);
 
   // Quiz state
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
@@ -63,6 +64,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
     setMeditationLeft(exercise.durationSeconds || 6);
     setMeditationRunning(false);
     setListeningRevealed(false);
+    setWordShown(false);
     setSelectedOption(null);
     setQuizSubmitted(false);
     setMemoryPhase('memorize');
@@ -162,6 +164,9 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
     setOrderSubmitted(false);
   };
 
+  /** The spoken word in writing — held back while it would give the answer away. */
+  const spokenWord = spokenWordIsAnswer(exercise) && !quizSubmitted && !wordShown ? null : exercise.audioPlayed;
+
   return (
     <div className="bg-white border border-slate-200 rounded-xl p-6 md:p-8">
       {/* Header Metadata Bar (Zero-Pill Unboxed Text) */}
@@ -175,9 +180,9 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
         </div>
         <div className="text-xs font-mono tabular-nums">
           {isCompleted ? (
-            <span className="text-emerald-700 font-semibold">● NOMINAL / COMPLETED</span>
+            <span className="text-emerald-700 font-semibold">● COMPLETED</span>
           ) : (
-            <span className="text-sky-700 font-semibold">● ACTIVE STAGE</span>
+            <span className="text-sky-700 font-semibold">● IN PROGRESS</span>
           )}
         </div>
       </div>
@@ -463,9 +468,20 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
                   <div className="text-sm font-medium text-slate-800 font-devanagari mt-0.5 whitespace-pre-line">
                     {exercise.preText}
                   </div>
-                ) : (
+                ) : spokenWord ? (
                   <div className="text-sm font-medium text-slate-800 font-devanagari mt-0.5">
-                    Tap play to hear the Sanskrit sound: <span className="font-bold">{exercise.audioPlayed}</span>
+                    Tap play to hear the Sanskrit sound: <span className="font-bold">{spokenWord}</span>
+                  </div>
+                ) : (
+                  <div className="text-sm font-medium text-slate-800 mt-0.5">
+                    Tap play and listen, then choose the word you heard.{' '}
+                    <button
+                      type="button"
+                      onClick={() => setWordShown(true)}
+                      className="text-xs text-sky-700 hover:underline cursor-pointer"
+                    >
+                      No sound? Show the word
+                    </button>
                   </div>
                 )}
               </div>
@@ -478,7 +494,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
                 className="px-4 py-2 text-xs font-semibold text-white bg-sky-700 hover:bg-sky-800 rounded-lg transition-colors flex items-center gap-2 whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <Volume2 className="w-4 h-4" />
-                Play Audio ({exercise.audioPlayed})
+                Play Audio{spokenWord ? ` (${spokenWord})` : ''}
               </button>
             </div>
           )}
@@ -555,7 +571,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
 
           {matchError && (
             <div className="text-xs font-mono text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2">
-              ▲ MISMATCH DETECTED — Select a left item and click its corresponding meaning on the right.
+              ▲ NOT A PAIR — choose an item on the left, then its match on the right.
             </div>
           )}
 
@@ -649,7 +665,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
           <div className="p-4 rounded-lg border border-slate-200 bg-slate-50 min-h-[68px] flex flex-wrap items-center gap-2">
             {pickedOrderItems.length === 0 ? (
               <span className="text-xs text-slate-400">
-                Tap the items below in their canonical Sanskrit sequence...
+                Tap the items below in the right order...
               </span>
             ) : (
               pickedOrderItems.map((item, idx) => (
@@ -681,11 +697,11 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
             <div className="p-3.5 rounded-lg border border-slate-200 bg-slate-50 text-xs font-mono">
               {pickedOrderItems.every((val, i) => val === exercise.orderItems![i]) ? (
                 <span className="text-emerald-700 font-semibold">
-                  ● SEQUENCE VERIFIED — Canonical krama-pāṭha order achieved.
+                  ● CORRECT — every item is in its place.
                 </span>
               ) : (
                 <span className="text-amber-700 font-semibold">
-                  ▲ ORDER MISMATCH — Click "Reset Sequence" to arrange in exact progression.
+                  ▲ NOT YET — click “Reset Sequence” and try another order.
                 </span>
               )}
             </div>

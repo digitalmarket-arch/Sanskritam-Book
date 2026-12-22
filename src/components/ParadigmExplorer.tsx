@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { Volume2 } from 'lucide-react';
 import { DECLENSION_TABLES, VERB_BHU_TABLES, ParadigmTable } from '../data/curriculumData';
+import { unitsOf } from '../data/lessonRefs';
+import { OBJECTS, SUBJECTS, VERBS, composeSentence } from '../data/sentenceBuilder';
 import { soundEngine } from '../utils/soundEngine';
 
 const NUMBERS = [
@@ -56,88 +58,47 @@ export const ParadigmExplorer: React.FC = () => {
   const [selectedNounId, setSelectedNounId] = useState<string>(DECLENSION_TABLES[0].id);
   const [selectedVerbId, setSelectedVerbId] = useState<string>(VERB_BHU_TABLES[0].id);
 
-  // Interactive 5-Step Sentence Composer (Unit 39 · रचना)
+  // Sentence builder (Lesson 12.7 · अनुवादः)
   const [subjectChoice, setSubjectChoice] = useState<number>(0);
   const [objectChoice, setObjectChoice] = useState<number>(0);
   const [verbChoice, setVerbChoice] = useState<number>(0);
 
-  const SUBJECTS = [
-    { label: 'रामः (Rāma · 3rd Sg)', person: '3sg', sanskrit: 'रामः' },
-    { label: 'सीता (Sītā · 3rd Sg)', person: '3sg', sanskrit: 'सीता' },
-    { label: 'अहम् (I · 1st Sg)', person: '1sg', sanskrit: 'अहम्' },
-    { label: 'त्वम् (You · 2nd Sg)', person: '2sg', sanskrit: 'त्वम्' },
-    { label: 'छात्राः (Students · 3rd Pl)', person: '3pl', sanskrit: 'छात्राः' },
-  ];
-
-  const OBJECTS = [
-    { label: 'पुस्तकम् (a book · 2nd case)', sanskrit: 'पुस्तकं', english: 'the book' },
-    { label: 'ग्रामम् (to the village · 2nd case)', sanskrit: 'ग्रामं', english: 'to the village' },
-    { label: 'वेदम् (the Veda · 2nd case)', sanskrit: 'वेदं', english: 'the Veda' },
-    { label: 'फलम् (fruit · 2nd case)', sanskrit: 'फलं', english: 'the fruit' },
-  ];
-
-  const VERBS = [
-    {
-      label: '√पठ् (reads)',
-      english: 'reads / read',
-      forms: { '3sg': 'पठति', '1sg': 'पठामि', '2sg': 'पठसि', '3pl': 'पठन्ति' },
-    },
-    {
-      label: '√गम् (goes)',
-      english: 'goes / go',
-      forms: { '3sg': 'गच्छति', '1sg': 'गच्छामि', '2sg': 'गच्छसि', '3pl': 'गच्छन्ति' },
-    },
-    {
-      label: '√दृश्/पश्य (sees)',
-      english: 'sees / see',
-      forms: { '3sg': 'पश्यति', '1sg': 'पश्यामि', '2sg': 'पश्यसि', '3pl': 'पश्यन्ति' },
-    },
-    {
-      label: '√खाद् (eats)',
-      english: 'eats / eat',
-      forms: { '3sg': 'खादति', '1sg': 'खादामि', '2sg': 'खादसि', '3pl': 'खादन्ति' },
-    },
-  ];
-
   const activeNoun = DECLENSION_TABLES.find((t) => t.id === selectedNounId) || DECLENSION_TABLES[0];
   const activeVerb = VERB_BHU_TABLES.find((t) => t.id === selectedVerbId) || VERB_BHU_TABLES[0];
 
-  const sub = SUBJECTS[subjectChoice];
-  const obj = OBJECTS[objectChoice];
-  const vrb = VERBS[verbChoice];
-  const conjugatedVerb = vrb.forms[sub.person as keyof typeof vrb.forms];
-  const composedSentence = `${sub.sanskrit === 'अहम्' ? 'अहं' : sub.sanskrit === 'त्वम्' ? 'त्वं' : sub.sanskrit} ${obj.sanskrit} ${conjugatedVerb}।`;
+  const subject = SUBJECTS[subjectChoice];
+  const composed = composeSentence(subject, OBJECTS[objectChoice], VERBS[verbChoice]);
 
   return (
     <div className="space-y-8">
       {/* Header */}
       <div className="border-b border-slate-200 pb-5">
         <div className="text-xs font-mono text-slate-500">
-          UNITS 38 & 39 · FULL PARADIGMS (सुप्-तिङ्-तालिका) & COMPOSITION (अनुवादः)
+          CHAPTER 12 · {unitsOf('12.5', '12.6', '12.7')} · LESSONS 12.5–12.7 · TABLES (सुप्-तिङ्-तालिका) & COMPOSITION (अनुवादः)
         </div>
         <h2 className="text-2xl font-bold text-slate-900 mt-1">
           Master Noun Declensions, Verb Lakāras & Interactive Sentence Builder
         </h2>
       </div>
 
-      {/* Interactive 5-Step Sentence Composer */}
+      {/* Sentence builder */}
       <div className="bg-slate-900 text-slate-100 rounded-xl p-6 border border-slate-800 space-y-5">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
             <div className="text-xs font-mono text-sky-400">
-              UNIT 39 · 5-STEP COMPOSITION FORMULA (कर्ता 1st + कर्म 2nd + क्रिया Agreement + सन्धि)
+              LESSON 12.7 · COMPOSITION (कर्ता 1st case + कर्म 2nd case + क्रिया that agrees + सन्धि)
             </div>
             <h3 className="text-lg font-semibold text-white mt-0.5">
-              Interactive Sanskrit Sentence Synthesizer
+              Build a Sanskrit Sentence
             </h3>
           </div>
           <button
             type="button"
-            onClick={() => soundEngine.speakSanskrit(composedSentence)}
+            onClick={() => soundEngine.speakSanskrit(composed.sentence)}
             className="px-4 py-2 bg-sky-600 hover:bg-sky-500 text-white text-xs font-semibold rounded-lg flex items-center gap-2 whitespace-nowrap shrink-0 cursor-pointer"
           >
             <Volume2 className="w-4 h-4" />
-            Pronounce Composed Sentence
+            Hear the Sentence
           </button>
         </div>
 
@@ -197,16 +158,26 @@ export const ParadigmExplorer: React.FC = () => {
         <div className="p-4 rounded-lg bg-slate-950 border border-slate-800 flex flex-wrap items-center justify-between gap-4">
           <div>
             <div className="text-xs font-mono text-slate-400">
-              DERIVED SANSKRIT SENTENCE (WITH ANUSVARA SANDHI):
+              YOUR SENTENCE (A FINAL म् BECOMES ANUSVĀRA BEFORE A CONSONANT):
             </div>
             <div className="text-2xl font-bold font-devanagari text-sky-400 mt-1">
-              {composedSentence}
+              {composed.sentence}
             </div>
+            <div className="text-sm text-slate-200 mt-1">“{composed.english}”</div>
+            {composed.joined && (
+              <div className="text-sm text-slate-300 font-devanagari mt-2">
+                With visarga sandhi (Lesson 11.3): <span className="font-semibold text-sky-300">{composed.joined}</span>
+              </div>
+            )}
           </div>
           <div className="text-xs font-mono text-emerald-400">
-            ● AGREES IN PERSON ({sub.person.toUpperCase()})
+            ● VERB AGREES WITH THE SUBJECT ({subject.person.toUpperCase()})
           </div>
         </div>
+        <p className="text-xs text-slate-400">
+          The builder checks grammar, not sense: it will also let Rāma eat the village. Between the words of a
+          sentence sandhi is optional (Lesson 12.7).
+        </p>
       </div>
 
       {/* Two-Column Tables: Left Subanta Noun Declensions, Right Tinanta Verb Conjugations */}
@@ -271,8 +242,11 @@ export const ParadigmExplorer: React.FC = () => {
           <ParadigmTableView table={activeVerb} firstColumn="पुरुषः (Person)" />
 
           <div className="p-3.5 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-600 leading-relaxed">
-            <span className="font-semibold text-slate-900">Top 12 Verb Roots (धातवः) to Swap: </span>
-            √भू (भवति · be), √गम् (गच्छति · go), √पठ् (पठति · read), √पा (पिबति · drink), √स्था (तिष्ठति · stand), √दृश् (पश्यति · see), √दा (यच्छति/ददाति · give), √कृ (करोति · do), √ज्ञा (जानाति · know), √श्रु (शृणोति · hear), √लभ् (लभते · obtain), √सेव् (सेवते · serve).
+            <span className="font-semibold text-slate-900">Twelve common roots (धातवः): </span>
+            √गम् (गच्छति · go), √पठ् (पठति · read), √पा (पिबति · drink), √स्था (तिष्ठति · stand) and √दृश् (पश्यति · see)
+            take the endings of √भू (भवति · be) in the present. √लभ् (लभते · obtain) and √सेव् (सेवते · serve) take the
+            ātmanepada endings. √दा (ददाति · give), √कृ (करोति · do), √ज्ञा (जानाति · know) and √श्रु (शृणोति · hear)
+            build their present stems in other ways (Lesson 17.1).
           </div>
         </div>
       </div>

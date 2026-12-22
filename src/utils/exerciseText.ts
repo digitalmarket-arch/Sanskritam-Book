@@ -77,3 +77,10 @@ export const memorizeMarker = (item: string, index: number, ordered?: boolean) =
   if (ordered) return new RegExp(`^\\s*${index + 1}[.)]\\s`, 'u').test(item) ? '' : `${index + 1}.`;
   return /^\s*(\d+[.)]|[•·*–—✦+-])\s/u.test(item) ? '' : '•';
 };
+
+/**
+ * Whether the word an exercise plays is also its answer ("Which word is 'Soul'?" → आत्मा).
+ * Then the page must not print the word before the learner has answered.
+ */
+export const spokenWordIsAnswer = (ex: { audioPlayed?: string; options?: string[]; correctIndex?: number }) =>
+  !!ex.audioPlayed && (ex.options?.[ex.correctIndex ?? -1] ?? '').split(' (')[0] === ex.audioPlayed;

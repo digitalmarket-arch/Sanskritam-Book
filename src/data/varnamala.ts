@@ -87,7 +87,7 @@ const STATIC_PHONEMES: StaticPhoneme[] = [
   vowel('ऊ', 'ū', "oo (as in 'pool')", ['oshtha'], LONG, '1.4'),
   vowel('ऋ', 'ṛ', 'ri (tongue curls back)', ['murdha'], SHORT, '1.5'),
   vowel('ॠ', 'ṝ', 'ṛ held twice as long', ['murdha'], LONG, '2.8', ['पितॄन् (pitṝn) — fathers (accusative plural)']),
-  vowel('ऌ', 'ḷ', 'vocalic l (rare)', ['danta'], SHORT, '2.8', ['क्लृप्त (kḷpta) — arranged, fixed']),
+  vowel('ऌ', 'ḷ', 'vocalic l (rare)', ['danta'], SHORT, '2.8', ['कॢप्त (kḷpta) — arranged, fixed']),
   vowel('ए', 'e', "e (as in 'hey')", ['kantha', 'talu'], 'Guṇa (अ + इ) — long', '1.6'),
   vowel('ऐ', 'ai', "ai (as in 'aisle')", ['kantha', 'talu'], 'Vṛddhi (अ + ए) — long', '1.6'),
   vowel('ओ', 'o', "o (as in 'go')", ['kantha', 'oshtha'], 'Guṇa (अ + उ) — long', '1.7'),
@@ -99,7 +99,7 @@ const STATIC_PHONEMES: StaticPhoneme[] = [
   ...varga([
     ['क', 'ka', "ka (as in 'cup')"],
     ['ख', 'kha', 'kha (k + breath)'],
-    ['ग', 'ga', "ga (as in 'go')", 'गज (Gaja) — Elephant', 'गृह (Griha) — House'],
+    ['ग', 'ga', "ga (as in 'go')", 'गज (Gaja) — Elephant', 'गृह (Gṛha) — House'],
     ['घ', 'gha', 'gha (g + breath)', 'घट (Ghaṭa) — Pot'],
     ['ङ', 'ṅa', "nga (as in 'sing')", 'गङ्गा (Gaṅgā) — Ganges'],
   ], 'kantha', '2.1'),

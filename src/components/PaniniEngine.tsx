@@ -7,6 +7,7 @@ import {
   DASHAGANI_VERB_CLASSES,
   DhatuGanaClass,
 } from '../data/curriculumData';
+import { unitsOf } from '../data/lessonRefs';
 import { soundEngine } from '../utils/soundEngine';
 
 interface SandhiRuleCase {
@@ -27,7 +28,7 @@ const SANDHI_WORKBENCH_CASES: SandhiRuleCase[] = [
     leftWord: 'इति',
     rightWord: 'अपि',
     mergedResult: 'इत्यपि',
-    stepExplanation: 'इति ends in इ (member of इक्). Followed by अ (member of अच्), इ undergoes आदेश (substitution) to palatal semi-vowel य् → इत्यपि.',
+    stepExplanation: 'इति ends in इ (member of इक्). Followed by अ (member of अच्), इ is replaced (आदेश) by the palatal semi-vowel य् → इत्यपि.',
   },
   {
     id: 'yan-2',
@@ -36,7 +37,7 @@ const SANDHI_WORKBENCH_CASES: SandhiRuleCase[] = [
     leftWord: 'सु',
     rightWord: 'आगतम्',
     mergedResult: 'स्वागतम्',
-    stepExplanation: 'सु ends in उ (member of इक्). Before आ (अच्), उ substitutes to labial semi-vowel व् → स्वागतम् ("Welcome").',
+    stepExplanation: 'सु ends in उ (member of इक्). Before आ (अच्), उ is replaced by the labial semi-vowel व् → स्वागतम् ("Welcome").',
   },
   {
     id: 'guna-1',
@@ -45,7 +46,7 @@ const SANDHI_WORKBENCH_CASES: SandhiRuleCase[] = [
     leftWord: 'सूर्य',
     rightWord: 'उदयः',
     mergedResult: 'सूर्योदयः',
-    stepExplanation: 'अ + उ blend into Throat+Lips Guṇa vowel ओ (एङ् class) → सूर्योदयः ("Sunrise").',
+    stepExplanation: 'अ + उ are both replaced by one guṇa vowel, ओ, made at the throat and lips like the two of them → सूर्योदयः ("Sunrise").',
   },
   {
     id: 'dirgha-1',
@@ -54,7 +55,7 @@ const SANDHI_WORKBENCH_CASES: SandhiRuleCase[] = [
     leftWord: 'देव',
     rightWord: 'आलयः',
     mergedResult: 'देवालयः',
-    stepExplanation: 'Homorganic vowels अ + आ merge into long दीर्घ vowel आ → देवालयः ("Temple").',
+    stepExplanation: 'अ + आ are vowels of the same kind (सवर्ण), so one long (दीर्घ) आ replaces both → देवालयः ("Temple").',
   },
   {
     id: 'visarga-1',
@@ -227,8 +228,9 @@ export const PaniniEngine: React.FC = () => {
             ))}
           </div>
           <p className="text-xs text-slate-500">
-            ह appears twice (sūtras 5 and 14). Any first sound and marker make a range, but Pāṇini actually uses
-            about 42 of them; the buttons above are the ones learners meet first. See Lessons 11.1–11.2.
+            ह appears twice (sūtras 5 and 14). Any first sound and marker make a range, but Pāṇini uses only
+            41 of them (the Kāśikā’s count); the buttons above are the ones learners meet first. See
+            Lessons 11.1, 11.2 and 11.18.
           </p>
         </div>
 
@@ -286,7 +288,7 @@ export const PaniniEngine: React.FC = () => {
           <div className="bg-white border border-slate-200 rounded-xl p-6 space-y-4">
             <div>
               <div className="text-xs font-mono text-slate-500">
-                LOPA, ĀGAMA & ĀDEŚA · LESSONS 11.3–11.4, 11.15
+                SANDHI · LESSONS 4.5, 11.3, 11.4 & 12.8
               </div>
               <h3 className="text-base font-semibold text-slate-900 mt-0.5">
                 Sandhi & Sūtra Derivation Workbench
@@ -357,7 +359,7 @@ export const PaniniEngine: React.FC = () => {
         <div className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 pb-4">
           <div>
             <div className="text-xs font-mono text-slate-500">
-              CHAPTER 17 · UNIT 58 · LESSON 17.1 · DHĀTUPĀṬHA (ABOUT 2,000 ROOTS IN 10 CLASSES)
+              CHAPTER 17 · {unitsOf('17.1')} · LESSON 17.1 · DHĀTUPĀṬHA (ABOUT 2,000 ROOTS IN 10 CLASSES)
             </div>
             <h3 className="text-lg font-bold text-slate-900 font-devanagari mt-0.5">
               दश गणाः — The Ten Verb Classes and Their Present Stems

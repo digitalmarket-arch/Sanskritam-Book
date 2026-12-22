@@ -30,6 +30,8 @@ import { PaniniEngine } from './components/PaniniEngine';
 import { ChandasScanner } from './components/ChandasScanner';
 import { ParadigmExplorer } from './components/ParadigmExplorer';
 import { PdfBookStudio } from './components/PdfBookStudio';
+import { spokenWordIsAnswer } from './utils/exerciseText';
+import { browserStorage, loadProgress, saveDone, savePlace } from './utils/studyProgress';
 import { soundEngine } from './utils/soundEngine';
 
 type WorkspaceTab = 'curriculum' | 'phonetics' | 'panini' | 'chandas' | 'paradigms' | 'pdf_book';
@@ -213,21 +215,17 @@ function refreshSyllabusItems(items: unknown[]): RecentSyllabusItem[] {
     .filter((item, i, all) => all.findIndex((other) => other.id === item.id) === i);
 }
 
-const DEFAULT_BOOKMARK_ITEMS: RecentSyllabusItem[] = refreshSyllabusItems([{ unitNumber: 47 }]);
-
-const DEFAULT_RECENT_ITEMS: RecentSyllabusItem[] = refreshSyllabusItems([
-  { unitNumber: 1 },
-  { unitNumber: 30, searchTerm: 'Maheshvara' },
-  { unitNumber: 58, searchTerm: 'Dhatu' },
-]);
+const STORAGE = browserStorage();
+/** Where the reader stopped last time and what they finished; Lesson 1.1 for a new reader. */
+const SAVED = loadProgress(CURRICULUM_CHAPTERS, STORAGE);
 
 export function App() {
   const [activeTab, setActiveTab] = useState<WorkspaceTab>('curriculum');
-  const [selectedChapterIdx, setSelectedChapterIdx] = useState<number>(12);
-  const [selectedUnitIdx, setSelectedUnitIdx] = useState<number>(0);
-  const [selectedLessonIdx, setSelectedLessonIdx] = useState<number>(0);
-  const [selectedExerciseIdx, setSelectedExerciseIdx] = useState<number>(0);
-  const [completedExercises, setCompletedExercises] = useState<Record<string, boolean>>({});
+  const [selectedChapterIdx, setSelectedChapterIdx] = useState<number>(SAVED.place.chapterIdx);
+  const [selectedUnitIdx, setSelectedUnitIdx] = useState<number>(SAVED.place.unitIdx);
+  const [selectedLessonIdx, setSelectedLessonIdx] = useState<number>(SAVED.place.lessonIdx);
+  const [selectedExerciseIdx, setSelectedExerciseIdx] = useState<number>(SAVED.place.exerciseIdx);
+  const [completedExercises, setCompletedExercises] = useState<Record<string, boolean>>(SAVED.done);
   const [chapterFilter, setChapterFilter] = useState<string>('');
   const [selectedVolumeId, setSelectedVolumeId] = useState<VolumeFilterId>('all');
   const [audioVolume, setAudioVolume] = useState<number>(85);
@@ -255,12 +253,12 @@ export function App() {
       const saved = window.localStorage.getItem(RECENT_STORAGE_KEY);
       if (saved) {
         const parsed = JSON.parse(saved);
-        if (Array.isArray(parsed) && parsed.length > 0) return refreshSyllabusItems(parsed);
+        if (Array.isArray(parsed)) return refreshSyllabusItems(parsed);
       }
     } catch {
       // ignore storage errors
     }
-    return DEFAULT_RECENT_ITEMS;
+    return [];
   });
 
   useEffect(() => {
@@ -281,7 +279,7 @@ export function App() {
     } catch {
       // ignore storage errors
     }
-    return DEFAULT_BOOKMARK_ITEMS;
+    return [];
   });
 
   useEffect(() => {
@@ -362,6 +360,7 @@ export function App() {
     const trimmedQuery = queryText?.trim() ? queryText.trim() : undefined;
 
     setRecentItems((prev) => {
+      if (prev[0]?.id === itemId && !trimmedQuery) return prev;
       const existing = prev.find((item) => item.id === itemId);
       const entry: RecentSyllabusItem = {
         id: itemId,
@@ -376,6 +375,24 @@ export function App() {
       const filtered = prev.filter((item) => item.id !== itemId);
       return [entry, ...filtered].slice(0, 6);
     });
+  };
+
+  // Remember the place, once the reader has moved from the page the book opened on.
+  const openedOn = useRef<string | null>(currentExercise.id);
+  useEffect(() => {
+    if (openedOn.current === currentExercise.id) return;
+    openedOn.current = null;
+    savePlace(STORAGE, currentLesson.number, selectedExerciseIdx);
+    recordRecentNavigation(selectedChapterIdx, selectedUnitIdx);
+  }, [currentExercise.id]);
+
+  useEffect(() => saveDone(STORAGE, completedExercises), [completedExercises]);
+
+  const hasStarted = SAVED.returning || completedCount > 0 || recentItems.length > 0;
+
+  const openCurrentLesson = () => {
+    setActiveTab('curriculum');
+    window.setTimeout(() => document.getElementById('lesson')?.scrollIntoView({ behavior: 'smooth' }), 0);
   };
 
   const selectChapter = (cIdx: number, uIdx = 0) => {
@@ -509,7 +526,7 @@ export function App() {
           currentLesson.title ||
           currentChapter.sanskritTitle;
         soundEngine.speakSanskrit(sanskritToSpeak);
-        setVoiceFeedback(`Reciting aloud: ${sanskritToSpeak}`);
+        setVoiceFeedback(spokenWordIsAnswer(currentExercise) ? 'Reciting aloud' : `Reciting aloud: ${sanskritToSpeak}`);
         return;
       }
 
@@ -980,33 +997,24 @@ export function App() {
                 </p>
               </div>
 
-              {/* Resume Where I Left Off Action Bar */}
+              {/* Start, or go on where the reader stopped */}
               <div className="pt-1 flex flex-wrap items-center gap-3">
                 <button
                   type="button"
-                  onClick={() => {
-                    const latest = recentItems[0];
-                    if (latest) {
-                      selectChapter(latest.chapterIdx, latest.unitIdx);
-                    } else {
-                      selectChapter(0, 0);
-                    }
-                  }}
+                  onClick={openCurrentLesson}
                   className="px-4 py-2.5 text-xs font-semibold text-white bg-slate-900 hover:bg-slate-800 rounded-lg transition-colors flex items-center gap-2 whitespace-nowrap shrink-0 cursor-pointer"
                 >
                   <Clock className="w-3.5 h-3.5 text-sky-400" />
-                  <span>Resume Where I Left Off</span>
-                </button>
-                {recentItems[0] && (
-                  <span className="text-xs text-slate-500 font-devanagari">
-                    Last visited:{' '}
-                    <span className="font-mono text-slate-700 font-semibold tabular-nums">
-                      Ch.{String(recentItems[0].chapterNumber).padStart(2, '0')} · Unit{' '}
-                      {recentItems[0].unitNumber}
-                    </span>{' '}
-                    · <span className="text-slate-700">{recentItems[0].title}</span>
+                  <span>
+                    {hasStarted ? 'Continue with' : 'Start with'} Lesson {currentLesson.number}
                   </span>
-                )}
+                </button>
+                <span className="text-xs text-slate-500 font-devanagari">
+                  <span className="font-mono text-slate-700 font-semibold tabular-nums">
+                    Ch.{String(currentChapter.number).padStart(2, '0')} · Unit {currentUnit.number}
+                  </span>{' '}
+                  · <span className="text-slate-700">{currentLesson.title}</span>
+                </span>
               </div>
 
               {/* Interactive Workspace Mode Segmented Control */}
@@ -1085,7 +1093,7 @@ export function App() {
 
               <div className="pt-4 mt-4 border-t border-slate-800 space-y-2">
                 <div className="flex items-center justify-between text-xs font-mono tabular-nums">
-                  <span className="text-slate-400">ACTIVE MODULE</span>
+                  <span className="text-slate-400">YOUR PROGRESS</span>
                   <span className="text-emerald-400 font-semibold">
                     ● {completedCount} / {allExercisesCount} COMPLETED
                   </span>
@@ -1167,7 +1175,7 @@ export function App() {
               </div>
 
               {/* Active Chapter / Unit / Lesson Header Deck */}
-              <div className="bg-white border border-slate-200 rounded-xl p-6 space-y-4">
+              <div id="lesson" className="scroll-mt-24 bg-white border border-slate-200 rounded-xl p-6 space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500 font-mono tabular-nums">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="text-sky-700 font-semibold">
@@ -1434,7 +1442,7 @@ export function App() {
                 {/* Volume Filter Tabs in Syllabus Index */}
                 <div className="flex flex-wrap gap-1">
                   {[
-                    { id: 'all', label: 'All (17)' },
+                    { id: 'all', label: `All (${CURRICULUM_STATS.chapters})` },
                     { id: 'vol1', label: 'Vol. I (1–6)' },
                     { id: 'vol2', label: 'Vol. II (7–10)' },
                     { id: 'vol3', label: 'Vol. III (11–12)' },
@@ -1568,13 +1576,13 @@ export function App() {
                   )}
                 </div>
 
-                {/* Recent Searches & Previously Viewed Units/Chapters List */}
+                {/* Units opened lately */}
                 {recentItems.length > 0 && (
                   <div className="pt-2 border-t border-slate-100 space-y-2">
                     <div className="flex items-center justify-between text-xs">
                       <span className="font-mono text-slate-500 flex items-center gap-1.5">
                         <Clock className="w-3.5 h-3.5 text-slate-400" />
-                        Recent searches
+                        Recently opened
                       </span>
                       <button
                         type="button"
@@ -1630,7 +1638,7 @@ export function App() {
                                 type="button"
                                 onClick={(e) => removeRecentItem(item.id, e)}
                                 className="p-0.5 text-slate-400 hover:text-slate-700 rounded transition-colors cursor-pointer"
-                                title="Remove from recent searches"
+                                title="Remove from this list"
                               >
                                 <X className="w-3 h-3" />
                               </button>
@@ -1703,7 +1711,7 @@ export function App() {
         )}
 
         {/* TAB 2: PDF BOOK VIEWER & EXPORT STUDIO */}
-        {activeTab === 'pdf_book' && <PdfBookStudio />}
+        {activeTab === 'pdf_book' && <PdfBookStudio chapter={currentChapter} />}
 
         {/* TAB 3: VARNAMALA PHONETICS LAB */}
         {activeTab === 'phonetics' && <PhoneticsLab />}

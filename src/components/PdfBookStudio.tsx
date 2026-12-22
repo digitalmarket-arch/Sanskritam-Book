@@ -6,19 +6,24 @@ import { soundEngine } from '../utils/soundEngine';
 
 const PAGES = CURRICULUM_STATS.pdfPages;
 const LAST_CHAPTER = CURRICULUM_CHAPTERS[CURRICULUM_CHAPTERS.length - 1]?.number ?? CURRICULUM_STATS.chapters;
-/** Chapters 13 onwards (Vol. IV): the default selection, as before. */
+/** Chapters 13 onwards (Vol. IV). */
 const ADVANCED = CURRICULUM_CHAPTERS.filter((c) => c.number >= 13);
 const ADVANCED_FIRST_PAGE = ADVANCED[0]?.units[0]?.pageStart ?? 1;
 const ADVANCED_UNITS = ADVANCED.flatMap((c) => c.units.map((u) => u.number));
 const ALL_UNITS = CURRICULUM_CHAPTERS.flatMap((c) => c.units.map((u) => u.number));
 const DOWNLOAD_NAME = `Sanskritam-Curriculum-${CURRICULUM_STATS.chapters}-Chapters.pdf`;
 
-export const PdfBookStudio: React.FC = () => {
+interface PdfBookStudioProps {
+  /** The chapter the reader is studying; the book opens there. */
+  chapter: CurriculumChapter;
+}
+
+export const PdfBookStudio: React.FC<PdfBookStudioProps> = ({ chapter }) => {
   const [viewMode, setViewMode] = useState<'book_pages' | 'embedded_pdf'>('book_pages');
-  const [selectedChapterNum, setSelectedChapterNum] = useState<number | 'all' | 'advanced'>('advanced');
+  const [selectedChapterNum, setSelectedChapterNum] = useState<number | 'all' | 'advanced'>(chapter.number);
   const [showAnswerKeys, setShowAnswerKeys] = useState<boolean>(true);
   const [searchQuery, setSearchQuery] = useState<string>('');
-  const [pdfPageAnchor, setPdfPageAnchor] = useState<number>(ADVANCED_FIRST_PAGE);
+  const [pdfPageAnchor, setPdfPageAnchor] = useState<number>(chapter.units[0]?.pageStart ?? 1);
 
   const visibleChapters: CurriculumChapter[] = useMemo(() => {
     let list = CURRICULUM_CHAPTERS;
@@ -431,7 +436,7 @@ export const PdfBookStudio: React.FC = () => {
                                                 }
                                               >
                                                 {String.fromCharCode(65 + oIdx)}. {opt}{' '}
-                                                {showAnswerKeys && isAns && ' ✓ CORRECT'}
+                                                {showAnswerKeys && isAns && ' ✓'}
                                               </li>
                                             );
                                           })}
