@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Volume2, Play, RotateCcw, CheckCircle2, AlertTriangle, ArrowRight, Sparkles } from 'lucide-react';
 import { CurriculumExercise } from '../data/curriculumData';
 import { soundEngine } from '../utils/soundEngine';
+import { isIndentedItem, isSeparatorLine, memorizeMarker, scrambleOrderItems, spokenWordIsAnswer } from '../utils/exerciseText';
 
 interface ExercisePlayerProps {
   exercise: CurriculumExercise;
@@ -12,6 +13,13 @@ interface ExercisePlayerProps {
   isCompleted: boolean;
 }
 
+/** Right-hand match tiles in a fixed order (alphabetical), remembering each one's pair. */
+const sortRightColumn = (exercise: CurriculumExercise) =>
+  (exercise.pairs ?? [])
+    .map((p, idx) => ({ text: p.right, origIdx: idx }))
+    .sort((a, b) => a.text.localeCompare(b.text));
+
+// App renders the player with key={exercise.id}, so each exercise starts from fresh state.
 export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
   exercise,
   exerciseIndex,
@@ -26,6 +34,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
 
   // Listening state
   const [listeningRevealed, setListeningRevealed] = useState<boolean>(false);
+  const [wordShown, setWordShown] = useState<boolean>(false);
 
   // Quiz state
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
@@ -38,11 +47,15 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
   // Match state
   const [selectedLeft, setSelectedLeft] = useState<number | null>(null);
   const [matchedPairs, setMatchedPairs] = useState<Record<number, number>>({});
-  const [shuffledRight, setShuffledRight] = useState<{ text: string; origIdx: number }[]>([]);
+  const [shuffledRight, setShuffledRight] = useState<{ text: string; origIdx: number }[]>(() =>
+    sortRightColumn(exercise)
+  );
   const [matchError, setMatchError] = useState<boolean>(false);
 
   // Order state
-  const [availableOrderItems, setAvailableOrderItems] = useState<string[]>([]);
+  const [availableOrderItems, setAvailableOrderItems] = useState<string[]>(() =>
+    exercise.type === 'order' && exercise.orderItems ? scrambleOrderItems(exercise.orderItems) : []
+  );
   const [pickedOrderItems, setPickedOrderItems] = useState<string[]>([]);
   const [orderSubmitted, setOrderSubmitted] = useState<boolean>(false);
 
@@ -51,6 +64,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
     setMeditationLeft(exercise.durationSeconds || 6);
     setMeditationRunning(false);
     setListeningRevealed(false);
+    setWordShown(false);
     setSelectedOption(null);
     setQuizSubmitted(false);
     setMemoryPhase('memorize');
@@ -61,15 +75,11 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
     setOrderSubmitted(false);
 
     if (exercise.type === 'match' && exercise.pairs) {
-      const items = exercise.pairs.map((p, idx) => ({ text: p.right, origIdx: idx }));
-      // Deterministic shuffle based on exercise id
-      const rotated = [...items].sort((a, b) => a.text.localeCompare(b.text));
-      setShuffledRight(rotated);
+      setShuffledRight(sortRightColumn(exercise));
     }
 
     if (exercise.type === 'order' && exercise.orderItems) {
-      const reversed = [...exercise.orderItems].reverse();
-      setAvailableOrderItems(reversed);
+      setAvailableOrderItems(scrambleOrderItems(exercise.orderItems));
       setPickedOrderItems([]);
     }
   }, [exercise]);
@@ -149,10 +159,13 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
 
   const resetOrder = () => {
     if (!exercise.orderItems) return;
-    setAvailableOrderItems([...exercise.orderItems].reverse());
+    setAvailableOrderItems(scrambleOrderItems(exercise.orderItems));
     setPickedOrderItems([]);
     setOrderSubmitted(false);
   };
+
+  /** The spoken word in writing — held back while it would give the answer away. */
+  const spokenWord = spokenWordIsAnswer(exercise) && !quizSubmitted && !wordShown ? null : exercise.audioPlayed;
 
   return (
     <div className="bg-white border border-slate-200 rounded-xl p-6 md:p-8">
@@ -167,9 +180,9 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
         </div>
         <div className="text-xs font-mono tabular-nums">
           {isCompleted ? (
-            <span className="text-emerald-700 font-semibold">● NOMINAL / COMPLETED</span>
+            <span className="text-emerald-700 font-semibold">● COMPLETED</span>
           ) : (
-            <span className="text-sky-700 font-semibold">● ACTIVE STAGE</span>
+            <span className="text-sky-700 font-semibold">● IN PROGRESS</span>
           )}
         </div>
       </div>
@@ -275,7 +288,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
                 </div>
 
                 <div className="pt-3 border-t border-slate-200">
-                  <div className="text-xs text-slate-500">Presiding Deity / अधिष्ठातृ देवता</div>
+                  <div className="text-xs text-slate-500">Deity — traditional association (mnemonic)</div>
                   <div className="text-sm font-semibold text-slate-900 font-devanagari">
                     {exercise.deity}
                   </div>
@@ -330,7 +343,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
       {exercise.type === 'info_card' && (
         <div className="space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-4">
-            <h3 className="text-lg font-semibold text-slate-900 font-devanagari">
+            <h3 className="min-w-0 text-lg font-semibold text-slate-900 font-devanagari [overflow-wrap:anywhere]">
               {exercise.infoTitle}
             </h3>
             {exercise.audioSample && (
@@ -349,14 +362,17 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
           </div>
 
           <div className="divide-y divide-slate-200 border border-slate-200 rounded-lg bg-slate-50/50">
-            {exercise.infoLines?.map((line, idx) => (
+            {exercise.infoLines?.map((line, idx, all) =>
+              isSeparatorLine(line) ? (
+                <div key={idx} role="separator" className="h-1.5 bg-slate-200/80" />
+              ) : (
               <div
                 key={idx}
                 className="p-3.5 flex items-start justify-between gap-4 hover:bg-white transition-colors"
               >
-                <div className="text-sm text-slate-800 font-devanagari leading-relaxed">
+                <div className="min-w-0 text-sm text-slate-800 font-devanagari leading-relaxed whitespace-pre-wrap [overflow-wrap:anywhere]">
                   <span className="font-mono text-xs text-slate-400 mr-2.5 tabular-nums">
-                    {String(idx + 1).padStart(2, '0')}.
+                    {String(all.slice(0, idx + 1).filter((l) => !isSeparatorLine(l)).length).padStart(2, '0')}.
                   </span>
                   {line}
                 </div>
@@ -372,7 +388,8 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
                   <Volume2 className="w-4 h-4" />
                 </button>
               </div>
-            ))}
+              )
+            )}
           </div>
 
           {!isCompleted && (
@@ -415,13 +432,29 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
                 </button>
               </div>
               {memoryPhase === 'memorize' && (
-                <ul className="space-y-2">
-                  {exercise.memorizeItems?.map((item, i) => (
-                    <li key={i} className="text-sm font-medium text-slate-800 font-devanagari">
-                      • {item}
-                    </li>
-                  ))}
-                </ul>
+                <div className="space-y-2">
+                  {exercise.memorizeTitle && (
+                    <div className="text-sm font-semibold text-slate-900 font-devanagari [overflow-wrap:anywhere]">
+                      {exercise.memorizeTitle}
+                    </div>
+                  )}
+                  <ul>
+                    {exercise.memorizeItems?.map((item, i) => {
+                      const marker = memorizeMarker(item, i, exercise.memorizeOrdered);
+                      return (
+                        <li
+                          key={i}
+                          className={`text-sm font-medium text-slate-800 font-devanagari [overflow-wrap:anywhere] ${
+                            isIndentedItem(item) ? 'mt-0.5 pl-6' : 'mt-2 first:mt-0'
+                          }`}
+                        >
+                          {marker && `${marker} `}
+                          {item.trim()}
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
               )}
             </div>
           )}
@@ -429,11 +462,28 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
           {/* Audio Prompt Button if present */}
           {exercise.audioPlayed && (
             <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg flex flex-wrap items-center justify-between gap-4">
-              <div>
+              <div className="min-w-0">
                 <div className="text-xs text-slate-500">श्रुति (Shruti) — Listen First</div>
-                <div className="text-sm font-medium text-slate-800 font-devanagari mt-0.5">
-                  Tap play to hear the Sanskrit sound: <span className="font-bold">{exercise.audioPlayed}</span>
-                </div>
+                {exercise.preText ? (
+                  <div className="text-sm font-medium text-slate-800 font-devanagari mt-0.5 whitespace-pre-line">
+                    {exercise.preText}
+                  </div>
+                ) : spokenWord ? (
+                  <div className="text-sm font-medium text-slate-800 font-devanagari mt-0.5">
+                    Tap play to hear the Sanskrit sound: <span className="font-bold">{spokenWord}</span>
+                  </div>
+                ) : (
+                  <div className="text-sm font-medium text-slate-800 mt-0.5">
+                    Tap play and listen, then choose the word you heard.{' '}
+                    <button
+                      type="button"
+                      onClick={() => setWordShown(true)}
+                      className="text-xs text-sky-700 hover:underline cursor-pointer"
+                    >
+                      No sound? Show the word
+                    </button>
+                  </div>
+                )}
               </div>
               <button
                 type="button"
@@ -444,13 +494,13 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
                 className="px-4 py-2 text-xs font-semibold text-white bg-sky-700 hover:bg-sky-800 rounded-lg transition-colors flex items-center gap-2 whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <Volume2 className="w-4 h-4" />
-                Play Audio ({exercise.audioPlayed})
+                Play Audio{spokenWord ? ` (${spokenWord})` : ''}
               </button>
             </div>
           )}
 
           {exercise.revealText && listeningRevealed && (
-            <div className="p-4 bg-sky-50/70 border border-sky-200 rounded-lg text-sm text-slate-800 font-devanagari">
+            <div className="p-4 bg-sky-50/70 border border-sky-200 rounded-lg text-sm text-slate-800 font-devanagari whitespace-pre-line">
               {exercise.revealText}
             </div>
           )}
@@ -458,7 +508,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
           {/* Question & Multiple Choice Options */}
           {(exercise.type !== 'memory' || memoryPhase === 'question') && (
             <div className="space-y-4">
-              <h3 className="text-base font-semibold text-slate-900 font-devanagari">
+              <h3 className="text-base font-semibold text-slate-900 font-devanagari [overflow-wrap:anywhere]">
                 {exercise.question}
               </h3>
 
@@ -482,7 +532,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
                       onClick={() => handleSelectQuizOption(idx)}
                       className={`p-4 rounded-lg border text-left transition-colors flex items-center justify-between gap-3 cursor-pointer ${btnStyle}`}
                     >
-                      <span className="text-sm font-devanagari">
+                      <span className="min-w-0 text-sm font-devanagari [overflow-wrap:anywhere]">
                         <span className="font-mono text-xs text-slate-400 mr-2">
                           {String.fromCharCode(65 + idx)}.
                         </span>
@@ -513,7 +563,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
       {exercise.type === 'match' && exercise.pairs && (
         <div className="space-y-5">
           <div className="flex items-center justify-between">
-            <h3 className="text-base font-semibold text-slate-900">{exercise.matchPrompt}</h3>
+            <h3 className="text-base font-semibold text-slate-900 font-devanagari">{exercise.matchPrompt}</h3>
             <span className="text-xs font-mono text-slate-500 tabular-nums">
               Matched: {Object.keys(matchedPairs).length} / {exercise.pairs.length}
             </span>
@@ -521,7 +571,7 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
 
           {matchError && (
             <div className="text-xs font-mono text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2">
-              ▲ MISMATCH DETECTED — Select a left item and click its corresponding meaning on the right.
+              ▲ NOT A PAIR — choose an item on the left, then its match on the right.
             </div>
           )}
 
@@ -588,7 +638,18 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
       {exercise.type === 'order' && exercise.orderItems && (
         <div className="space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <h3 className="text-base font-semibold text-slate-900">{exercise.orderPrompt}</h3>
+            <h3 className="text-base font-semibold text-slate-900 font-devanagari">{exercise.orderPrompt}</h3>
+            <div className="flex items-center gap-2">
+            {exercise.audioSample && (
+              <button
+                type="button"
+                onClick={() => soundEngine.speakSanskrit(exercise.audioSample!)}
+                className="px-3 py-1.5 text-xs font-medium text-sky-700 hover:text-sky-900 border border-slate-200 rounded-lg flex items-center gap-1.5 cursor-pointer"
+              >
+                <Volume2 className="w-3.5 h-3.5" />
+                Listen
+              </button>
+            )}
             <button
               type="button"
               onClick={resetOrder}
@@ -597,13 +658,14 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
               <RotateCcw className="w-3.5 h-3.5" />
               Reset Sequence
             </button>
+            </div>
           </div>
 
           {/* Constructed Sequence */}
           <div className="p-4 rounded-lg border border-slate-200 bg-slate-50 min-h-[68px] flex flex-wrap items-center gap-2">
             {pickedOrderItems.length === 0 ? (
               <span className="text-xs text-slate-400">
-                Tap the items below in their canonical Sanskrit sequence...
+                Tap the items below in the right order...
               </span>
             ) : (
               pickedOrderItems.map((item, idx) => (
@@ -635,11 +697,11 @@ export const ExercisePlayer: React.FC<ExercisePlayerProps> = ({
             <div className="p-3.5 rounded-lg border border-slate-200 bg-slate-50 text-xs font-mono">
               {pickedOrderItems.every((val, i) => val === exercise.orderItems![i]) ? (
                 <span className="text-emerald-700 font-semibold">
-                  ● SEQUENCE VERIFIED — Canonical krama-pāṭha order achieved.
+                  ● CORRECT — every item is in its place.
                 </span>
               ) : (
                 <span className="text-amber-700 font-semibold">
-                  ▲ ORDER MISMATCH — Click "Reset Sequence" to arrange in exact progression.
+                  ▲ NOT YET — click “Reset Sequence” and try another order.
                 </span>
               )}
             </div>

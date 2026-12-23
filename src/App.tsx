@@ -17,13 +17,21 @@ import {
   MicOff,
   X,
 } from 'lucide-react';
-import { CURRICULUM_CHAPTERS } from './data/curriculumData';
+import {
+  CURRICULUM_CHAPTERS,
+  CURRICULUM_STATS,
+  GENERATED_SOURCE,
+  PDF_PAGE_INDEX,
+  VARNAMALA_COUNTS,
+} from './data/curriculumData';
 import { ExercisePlayer } from './components/ExercisePlayer';
 import { PhoneticsLab } from './components/PhoneticsLab';
 import { PaniniEngine } from './components/PaniniEngine';
 import { ChandasScanner } from './components/ChandasScanner';
 import { ParadigmExplorer } from './components/ParadigmExplorer';
 import { PdfBookStudio } from './components/PdfBookStudio';
+import { spokenWordIsAnswer } from './utils/exerciseText';
+import { browserStorage, loadProgress, saveDone, savePlace } from './utils/studyProgress';
 import { soundEngine } from './utils/soundEngine';
 
 type WorkspaceTab = 'curriculum' | 'phonetics' | 'panini' | 'chandas' | 'paradigms' | 'pdf_book';
@@ -38,40 +46,34 @@ interface CurriculumVolume {
   pages: string;
 }
 
-const CURRICULUM_VOLUMES: CurriculumVolume[] = [
-  {
-    id: 'vol1',
-    number: 'Vol. I',
-    sanskritLabel: 'प्रथमः खण्डः',
-    title: 'Foundations, Script, Sandhi & Syntax (Ch. 1–6)',
-    chapterRange: [1, 6],
-    pages: 'pp. 1–50',
-  },
-  {
-    id: 'vol2',
-    number: 'Vol. II',
-    sanskritLabel: 'द्वितीयः खण्डः',
-    title: 'Classical Grammar, Samāsa, Chandas & Literature (Ch. 7–10)',
-    chapterRange: [7, 10],
-    pages: 'pp. 51–67',
-  },
-  {
-    id: 'vol3',
-    number: 'Vol. III',
-    sanskritLabel: 'तृतीयः खण्डः',
-    title: 'Pāṇini’s Aṣṭādhyāyī & Grand Synthesis (Ch. 11–12)',
-    chapterRange: [11, 12],
-    pages: 'pp. 68–137',
-  },
-  {
-    id: 'vol4',
-    number: 'Vol. IV',
-    sanskritLabel: 'चतुर्थः खण्डः',
-    title: 'Vedic, Darśana, Nāṭya-Kāvya, Śāstras & Dhātupāṭha (Ch. 13–17)',
-    chapterRange: [13, 17],
-    pages: 'pp. 138–161',
-  },
-];
+/** The book's four volumes; titles and PDF pages are worked out from the chapters they hold. */
+const CURRICULUM_VOLUMES: CurriculumVolume[] = (
+  [
+    ['vol1', 'Vol. I', 'प्रथमः खण्डः', [1, 6]],
+    ['vol2', 'Vol. II', 'द्वितीयः खण्डः', [7, 10]],
+    ['vol3', 'Vol. III', 'तृतीयः खण्डः', [11, 12]],
+    ['vol4', 'Vol. IV', 'चतुर्थः खण्डः', [13, 17]],
+  ] as const
+).map(([id, number, sanskritLabel, [first, last]]) => {
+  const chapters = CURRICULUM_CHAPTERS.filter((c) => c.number >= first && c.number <= last);
+  const titles = chapters.map((c) => c.title);
+  const firstPage = PDF_PAGE_INDEX.chapters[first] ?? 1;
+  const nextPage = PDF_PAGE_INDEX.chapters[last + 1];
+  const lastPage = nextPage ? nextPage - 1 : PDF_PAGE_INDEX.totalPages;
+  return {
+    id,
+    number,
+    sanskritLabel,
+    title: `${titles.length > 1 ? `${titles.slice(0, -1).join(', ')} & ${titles[titles.length - 1]}` : titles[0] ?? ''} (Ch. ${first}–${last})`,
+    chapterRange: [first, last] as [number, number],
+    pages: `pp. ${firstPage}–${lastPage}`,
+  };
+});
+
+const LAST_CHAPTER = CURRICULUM_CHAPTERS[CURRICULUM_CHAPTERS.length - 1];
+const LAST_UNIT = LAST_CHAPTER.units[LAST_CHAPTER.units.length - 1];
+const MAX_UNIT_NUMBER = Math.max(...CURRICULUM_CHAPTERS.flatMap((c) => c.units.map((u) => u.number)));
+const ADVANCED_CHAPTERS = CURRICULUM_CHAPTERS.filter((c) => c.number >= 13);
 
 function getVolumeForChapter(chapterNumber: number): CurriculumVolume {
   return (
@@ -181,57 +183,49 @@ interface RecentSyllabusItem {
 const RECENT_STORAGE_KEY = 'sanskritam_recent_syllabus_v1';
 const BOOKMARKS_STORAGE_KEY = 'sanskritam_bookmarked_units_v1';
 
-const DEFAULT_BOOKMARK_ITEMS: RecentSyllabusItem[] = [
-  {
-    id: 'ch-13-unit-47',
-    chapterIdx: 12,
-    unitIdx: 1,
-    chapterNumber: 13,
-    unitNumber: 47,
-    title: 'Ṛgveda Sūktas / ऋग्वेद-सूक्तानि',
-    pageStart: 141,
-  },
-];
+/** A syllabus link to a unit, by unit number, with its current title and PDF page. */
+function syllabusItemForUnit(unitNumber: number, searchTerm?: string): RecentSyllabusItem | null {
+  for (let chapterIdx = 0; chapterIdx < CURRICULUM_CHAPTERS.length; chapterIdx++) {
+    const ch = CURRICULUM_CHAPTERS[chapterIdx];
+    const unitIdx = ch.units.findIndex((u) => u.number === unitNumber);
+    if (unitIdx < 0) continue;
+    const u = ch.units[unitIdx];
+    return {
+      id: `ch-${ch.number}-unit-${u.number}`,
+      chapterIdx,
+      unitIdx,
+      chapterNumber: ch.number,
+      unitNumber: u.number,
+      title: u.title,
+      pageStart: u.pageStart,
+      ...(searchTerm ? { searchTerm } : {}),
+    };
+  }
+  return null;
+}
 
-const DEFAULT_RECENT_ITEMS: RecentSyllabusItem[] = [
-  {
-    id: 'ch-1-unit-1',
-    chapterIdx: 0,
-    unitIdx: 0,
-    chapterNumber: 1,
-    unitNumber: 1,
-    title: 'अ & आ (a & aa)',
-    pageStart: 4,
-  },
-  {
-    id: 'ch-11-unit-30',
-    chapterIdx: 10,
-    unitIdx: 0,
-    chapterNumber: 11,
-    unitNumber: 30,
-    title: 'Maheshvara Sutras / माहेश्वराणि सूत्राणि',
-    pageStart: 69,
-    searchTerm: 'Maheshvara',
-  },
-  {
-    id: 'ch-17-unit-58',
-    chapterIdx: 16,
-    unitIdx: 0,
-    chapterNumber: 17,
-    unitNumber: 58,
-    title: 'The 10 Verb Classes / दशगणी',
-    pageStart: 170,
-    searchTerm: 'Dhatu',
-  },
-];
+/** Saved items keep only their unit and search term; titles, positions and pages follow the data. */
+function refreshSyllabusItems(items: unknown[]): RecentSyllabusItem[] {
+  return items
+    .map((item) => {
+      const saved = item as Partial<RecentSyllabusItem>;
+      return typeof saved?.unitNumber === 'number' ? syllabusItemForUnit(saved.unitNumber, saved.searchTerm) : null;
+    })
+    .filter((item): item is RecentSyllabusItem => item !== null)
+    .filter((item, i, all) => all.findIndex((other) => other.id === item.id) === i);
+}
+
+const STORAGE = browserStorage();
+/** Where the reader stopped last time and what they finished; Lesson 1.1 for a new reader. */
+const SAVED = loadProgress(CURRICULUM_CHAPTERS, STORAGE);
 
 export function App() {
   const [activeTab, setActiveTab] = useState<WorkspaceTab>('curriculum');
-  const [selectedChapterIdx, setSelectedChapterIdx] = useState<number>(12);
-  const [selectedUnitIdx, setSelectedUnitIdx] = useState<number>(0);
-  const [selectedLessonIdx, setSelectedLessonIdx] = useState<number>(0);
-  const [selectedExerciseIdx, setSelectedExerciseIdx] = useState<number>(0);
-  const [completedExercises, setCompletedExercises] = useState<Record<string, boolean>>({});
+  const [selectedChapterIdx, setSelectedChapterIdx] = useState<number>(SAVED.place.chapterIdx);
+  const [selectedUnitIdx, setSelectedUnitIdx] = useState<number>(SAVED.place.unitIdx);
+  const [selectedLessonIdx, setSelectedLessonIdx] = useState<number>(SAVED.place.lessonIdx);
+  const [selectedExerciseIdx, setSelectedExerciseIdx] = useState<number>(SAVED.place.exerciseIdx);
+  const [completedExercises, setCompletedExercises] = useState<Record<string, boolean>>(SAVED.done);
   const [chapterFilter, setChapterFilter] = useState<string>('');
   const [selectedVolumeId, setSelectedVolumeId] = useState<VolumeFilterId>('all');
   const [audioVolume, setAudioVolume] = useState<number>(85);
@@ -259,12 +253,12 @@ export function App() {
       const saved = window.localStorage.getItem(RECENT_STORAGE_KEY);
       if (saved) {
         const parsed = JSON.parse(saved);
-        if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+        if (Array.isArray(parsed)) return refreshSyllabusItems(parsed);
       }
     } catch {
       // ignore storage errors
     }
-    return DEFAULT_RECENT_ITEMS;
+    return [];
   });
 
   useEffect(() => {
@@ -280,12 +274,12 @@ export function App() {
       const saved = window.localStorage.getItem(BOOKMARKS_STORAGE_KEY);
       if (saved) {
         const parsed = JSON.parse(saved);
-        if (Array.isArray(parsed)) return parsed;
+        if (Array.isArray(parsed)) return refreshSyllabusItems(parsed);
       }
     } catch {
       // ignore storage errors
     }
-    return DEFAULT_BOOKMARK_ITEMS;
+    return [];
   });
 
   useEffect(() => {
@@ -366,6 +360,7 @@ export function App() {
     const trimmedQuery = queryText?.trim() ? queryText.trim() : undefined;
 
     setRecentItems((prev) => {
+      if (prev[0]?.id === itemId && !trimmedQuery) return prev;
       const existing = prev.find((item) => item.id === itemId);
       const entry: RecentSyllabusItem = {
         id: itemId,
@@ -382,12 +377,40 @@ export function App() {
     });
   };
 
+  // Remember the place, once the reader has moved from the page the book opened on.
+  const openedOn = useRef<string | null>(currentExercise.id);
+  useEffect(() => {
+    if (openedOn.current === currentExercise.id) return;
+    openedOn.current = null;
+    savePlace(STORAGE, currentLesson.number, selectedExerciseIdx);
+    recordRecentNavigation(selectedChapterIdx, selectedUnitIdx);
+  }, [currentExercise.id]);
+
+  useEffect(() => saveDone(STORAGE, completedExercises), [completedExercises]);
+
+  const hasStarted = SAVED.returning || completedCount > 0 || recentItems.length > 0;
+
+  /** Bring a part of the page into view, once React has drawn it. */
+  const scrollToPart = (id: string) =>
+    window.setTimeout(() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' }), 0);
+
+  /** Open a page of the book and go to it: on a phone it starts far below the buttons. */
+  const openTab = (tab: WorkspaceTab) => {
+    setActiveTab(tab);
+    scrollToPart('page');
+  };
+
+  const openLesson = () => {
+    setActiveTab('curriculum');
+    scrollToPart('lesson');
+  };
+
   const selectChapter = (cIdx: number, uIdx = 0) => {
     setSelectedChapterIdx(cIdx);
     setSelectedUnitIdx(uIdx);
     setSelectedLessonIdx(0);
     setSelectedExerciseIdx(0);
-    setActiveTab('curriculum');
+    openLesson();
     recordRecentNavigation(cIdx, uIdx, chapterFilter);
   };
 
@@ -485,7 +508,7 @@ export function App() {
       setSelectedExerciseIdx(0);
       return `Chapter ${nextCh.number}: ${nextCh.title}`;
     }
-    return 'Reached final lesson of Chapter 17';
+    return `Reached final lesson of Chapter ${LAST_CHAPTER.number}`;
   }, [selectedLessonIdx, selectedUnitIdx, selectedChapterIdx, currentUnit, currentChapter]);
 
   const executeVoiceCommand = useCallback(
@@ -513,7 +536,7 @@ export function App() {
           currentLesson.title ||
           currentChapter.sanskritTitle;
         soundEngine.speakSanskrit(sanskritToSpeak);
-        setVoiceFeedback(`Reciting aloud: ${sanskritToSpeak}`);
+        setVoiceFeedback(spokenWordIsAnswer(currentExercise) ? 'Reciting aloud' : `Reciting aloud: ${sanskritToSpeak}`);
         return;
       }
 
@@ -557,7 +580,7 @@ export function App() {
               `Next Chapter → Ch.${CURRICULUM_CHAPTERS[nextIdx].number}: ${CURRICULUM_CHAPTERS[nextIdx].title}`
             );
           } else {
-            setVoiceFeedback('Already at Chapter 17');
+            setVoiceFeedback(`Already at Chapter ${LAST_CHAPTER.number}`);
           }
           return;
         }
@@ -605,7 +628,7 @@ export function App() {
               `Next Unit → Ch.${CURRICULUM_CHAPTERS[selectedChapterIdx + 1].number} Unit ${CURRICULUM_CHAPTERS[selectedChapterIdx + 1].units[0].number}`
             );
           } else {
-            setVoiceFeedback('Already at the final unit (Unit 60)');
+            setVoiceFeedback(`Already at the final unit (Unit ${LAST_UNIT.number})`);
           }
           return;
         }
@@ -794,7 +817,7 @@ export function App() {
       recognition.start();
       soundEngine.playResonanceTone(523.25, 0.15);
       setVoiceFeedback(
-        'Listening hands-free... Say "Next lesson", "Previous lesson", "Chapter 1..17", "Unit 1..60", or "Recite"'
+        `Listening hands-free... Say "Next lesson", "Previous lesson", "Chapter 1..${CURRICULUM_STATS.chapters}", "Unit 1..${MAX_UNIT_NUMBER}", or "Recite"`
       );
     } catch {
       setVoiceError(
@@ -852,6 +875,7 @@ export function App() {
           onClick={(e) => {
             e.preventDefault();
             setActiveTab('curriculum');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
           className="text-lg font-bold tracking-tight text-slate-900 font-display whitespace-nowrap shrink-0"
         >
@@ -864,7 +888,7 @@ export function App() {
             href="#curriculum"
             onClick={(e) => {
               e.preventDefault();
-              setActiveTab('curriculum');
+              openTab('curriculum');
             }}
             className={`transition-colors whitespace-nowrap shrink-0 ${
               activeTab === 'curriculum'
@@ -878,7 +902,7 @@ export function App() {
             href="#phonetics"
             onClick={(e) => {
               e.preventDefault();
-              setActiveTab('phonetics');
+              openTab('phonetics');
             }}
             className={`transition-colors whitespace-nowrap shrink-0 ${
               activeTab === 'phonetics'
@@ -892,7 +916,7 @@ export function App() {
             href="#panini"
             onClick={(e) => {
               e.preventDefault();
-              setActiveTab('panini');
+              openTab('panini');
             }}
             className={`transition-colors whitespace-nowrap shrink-0 ${
               activeTab === 'panini'
@@ -906,7 +930,7 @@ export function App() {
             href="#chandas"
             onClick={(e) => {
               e.preventDefault();
-              setActiveTab('chandas');
+              openTab('chandas');
             }}
             className={`transition-colors whitespace-nowrap shrink-0 ${
               activeTab === 'chandas'
@@ -920,7 +944,7 @@ export function App() {
             href="#pdf-book"
             onClick={(e) => {
               e.preventDefault();
-              setActiveTab('pdf_book');
+              openTab('pdf_book');
             }}
             className={`transition-colors whitespace-nowrap shrink-0 ${
               activeTab === 'pdf_book'
@@ -928,7 +952,7 @@ export function App() {
                 : 'hover:text-slate-900'
             }`}
           >
-            PDF Book (161p)
+            PDF Book ({CURRICULUM_STATS.pdfPages}p)
           </a>
         </nav>
 
@@ -936,12 +960,10 @@ export function App() {
         <div className="flex items-center gap-3 shrink-0">
           <button
             type="button"
-            onClick={() => {
-              setActiveTab('pdf_book');
-            }}
+            onClick={() => openTab('pdf_book')}
             className="px-4 py-2 text-xs font-semibold text-white bg-slate-900 rounded-lg hover:bg-slate-800 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
-            Open 17-Chapter PDF
+            Open {CURRICULUM_STATS.chapters}-Chapter PDF
           </button>
         </div>
       </header>
@@ -957,59 +979,60 @@ export function App() {
                 <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500 font-mono tabular-nums">
                   <span>4 Volumes (चत्वारः खण्डाः)</span>
                   <span aria-hidden="true">·</span>
-                  <span>17 Chapters</span>
+                  <span>{CURRICULUM_STATS.chapters} Chapters</span>
                   <span aria-hidden="true">·</span>
                   <span>{totalUnitsCount} Units</span>
                   <span aria-hidden="true">·</span>
-                  <span>{totalLessonsCount}+ Lessons</span>
+                  <span>{totalLessonsCount} Lessons</span>
                   <span aria-hidden="true">·</span>
-                  <span>161-Page Complete PDF</span>
+                  <span>{allExercisesCount} Exercises</span>
+                  <span aria-hidden="true">·</span>
+                  <span>{CURRICULUM_STATS.pdfPages}-Page PDF</span>
                 </div>
 
                 <h1 className="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
-                  संस्कृतम् — Complete 17-Chapter Interactive Curriculum
+                  संस्कृतम् — Complete{' '}
+                  <span className="whitespace-nowrap">{CURRICULUM_STATS.chapters}-Chapter</span> Interactive Curriculum
                 </h1>
 
                 <p className="text-base text-slate-600 max-w-2xl leading-relaxed">
-                  Complete 60-unit syllabus spanning foundational <span className="font-devanagari font-semibold text-slate-900">वर्णमाला</span>, <span className="font-devanagari font-semibold text-slate-900">Pāṇini’s Aṣṭādhyāyī</span>, and the 5 newly researched advanced modules: <span className="font-devanagari font-semibold text-slate-900">वैदिक-संस्कृतम्</span> (Ch.13), <span className="font-devanagari font-semibold text-slate-900">षड्दर्शनानि उपनिषदश्च</span> (Ch.14), <span className="font-devanagari font-semibold text-slate-900">नाट्यशास्त्रं महाकाव्यञ्च</span> (Ch.15), <span className="font-devanagari font-semibold text-slate-900">विज्ञानशास्त्राणि</span> (Ch.16), and <span className="font-devanagari font-semibold text-slate-900">धातुपाठः गणपाठश्च</span> (Ch.17).
+                  The full {totalUnitsCount}-unit syllabus of the Sanskritam app, from the <span className="font-devanagari font-semibold text-slate-900">वर्णमाला</span> and first words through <span className="font-devanagari font-semibold text-slate-900">Pāṇini’s Aṣṭādhyāyī</span> and chandas to the advanced chapters{' '}
+                  {ADVANCED_CHAPTERS.map((ch, i) => (
+                    <React.Fragment key={ch.id}>
+                      {i > 0 && (i === ADVANCED_CHAPTERS.length - 1 ? ', and ' : ', ')}
+                      <span className="font-devanagari font-semibold text-slate-900">{ch.sanskritTitle}</span> (Ch.{ch.number})
+                    </React.Fragment>
+                  ))}
+                  .
                 </p>
               </div>
 
-              {/* Resume Where I Left Off Action Bar */}
+              {/* Start, or go on where the reader stopped */}
               <div className="pt-1 flex flex-wrap items-center gap-3">
                 <button
                   type="button"
-                  onClick={() => {
-                    const latest = recentItems[0];
-                    if (latest) {
-                      selectChapter(latest.chapterIdx, latest.unitIdx);
-                    } else {
-                      selectChapter(0, 0);
-                    }
-                  }}
+                  onClick={openLesson}
                   className="px-4 py-2.5 text-xs font-semibold text-white bg-slate-900 hover:bg-slate-800 rounded-lg transition-colors flex items-center gap-2 whitespace-nowrap shrink-0 cursor-pointer"
                 >
                   <Clock className="w-3.5 h-3.5 text-sky-400" />
-                  <span>Resume Where I Left Off</span>
-                </button>
-                {recentItems[0] && (
-                  <span className="text-xs text-slate-500 font-devanagari">
-                    Last visited:{' '}
-                    <span className="font-mono text-slate-700 font-semibold tabular-nums">
-                      Ch.{String(recentItems[0].chapterNumber).padStart(2, '0')} · Unit{' '}
-                      {recentItems[0].unitNumber}
-                    </span>{' '}
-                    · <span className="text-slate-700">{recentItems[0].title}</span>
+                  <span>
+                    {hasStarted ? 'Continue with' : 'Start with'} Lesson {currentLesson.number}
                   </span>
-                )}
+                </button>
+                <span className="text-xs text-slate-500 font-devanagari">
+                  <span className="font-mono text-slate-700 font-semibold tabular-nums">
+                    Ch.{String(currentChapter.number).padStart(2, '0')} · Unit {currentUnit.number}
+                  </span>{' '}
+                  · <span className="text-slate-700">{currentLesson.title}</span>
+                </span>
               </div>
 
               {/* Interactive Workspace Mode Segmented Control */}
               <div className="flex flex-wrap items-center gap-1.5 pt-1">
                 {[
-                  { id: 'curriculum', label: '01. Guided Curriculum (Ch.1–17)', icon: BookOpen },
-                  { id: 'pdf_book', label: '02. PDF Book Viewer & Download (161p)', icon: FileText },
-                  { id: 'phonetics', label: '03. Varnamala Lab (46 Sounds)', icon: Compass },
+                  { id: 'curriculum', label: `01. Guided Curriculum (Ch.1–${CURRICULUM_STATS.chapters})`, icon: BookOpen },
+                  { id: 'pdf_book', label: `02. PDF Book Viewer & Download (${CURRICULUM_STATS.pdfPages}p)`, icon: FileText },
+                  { id: 'phonetics', label: `03. Varnamala Lab (${VARNAMALA_COUNTS.letters} Letters + अं अः)`, icon: Compass },
                   { id: 'panini', label: '04. Pāṇini & Daśagaṇī Engine', icon: Cpu },
                   { id: 'chandas', label: '05. Chandas Prosody Scanner', icon: Music },
                   { id: 'paradigms', label: '06. Paradigms & Sentence Builder', icon: Table2 },
@@ -1020,7 +1043,7 @@ export function App() {
                     <button
                       key={item.id}
                       type="button"
-                      onClick={() => setActiveTab(item.id as WorkspaceTab)}
+                      onClick={() => openTab(item.id as WorkspaceTab)}
                       className={`px-3.5 py-2 text-xs font-semibold rounded-lg border transition-colors flex items-center gap-2 whitespace-nowrap shrink-0 cursor-pointer ${
                         active
                           ? 'bg-sky-700 text-white border-sky-700'
@@ -1039,7 +1062,7 @@ export function App() {
             <div className="lg:col-span-4 bg-slate-900 text-slate-100 rounded-xl p-6 flex flex-col justify-between border border-slate-800">
               <div className="space-y-2.5">
                 <div className="flex items-center justify-between text-xs font-mono text-sky-400">
-                  <span>UPDATED PDF EDITION (161 PAGES)</span>
+                  <span>PDF EDITION ({CURRICULUM_STATS.pdfPages} PAGES)</span>
                   <button
                     type="button"
                     onClick={() =>
@@ -1057,20 +1080,20 @@ export function App() {
                   अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम्
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  Chapters 13–17 (Units 46–60) have been researched and appended to <span className="font-mono text-white">Sanskritam-Curriculum.pdf</span> (Pages 138–161).
+                  All {CURRICULUM_STATS.chapters} chapters, {CURRICULUM_STATS.lessons} lessons and {CURRICULUM_STATS.exercises} exercises are typeset in <span className="font-mono text-white">Sanskritam-Curriculum.pdf</span> ({CURRICULUM_STATS.pdfPages} pages), from the same data as this site: the SanskritamApp curriculum (commit {GENERATED_SOURCE.commit}).
                 </p>
                 <div className="pt-1 flex flex-wrap gap-2">
                   <a
                     href="/Sanskritam-Curriculum.pdf"
-                    download="Sanskritam-Curriculum-17-Chapters.pdf"
+                    download={`Sanskritam-Curriculum-${CURRICULUM_STATS.chapters}-Chapters.pdf`}
                     className="px-3.5 py-2 text-xs font-semibold bg-sky-600 hover:bg-sky-500 text-white rounded-lg inline-flex items-center gap-1.5 whitespace-nowrap shrink-0"
                   >
                     <Download className="w-3.5 h-3.5" />
-                    Download Updated PDF
+                    Download PDF
                   </a>
                   <button
                     type="button"
-                    onClick={() => setActiveTab('pdf_book')}
+                    onClick={() => openTab('pdf_book')}
                     className="px-3 py-2 text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-100 rounded-lg whitespace-nowrap shrink-0 cursor-pointer"
                   >
                     Read in Browser
@@ -1080,7 +1103,7 @@ export function App() {
 
               <div className="pt-4 mt-4 border-t border-slate-800 space-y-2">
                 <div className="flex items-center justify-between text-xs font-mono tabular-nums">
-                  <span className="text-slate-400">ACTIVE MODULE</span>
+                  <span className="text-slate-400">YOUR PROGRESS</span>
                   <span className="text-emerald-400 font-semibold">
                     ● {completedCount} / {allExercisesCount} COMPLETED
                   </span>
@@ -1094,12 +1117,13 @@ export function App() {
           </div>
         </section>
 
+        <div id="page" className="scroll-mt-24">
         {/* TAB 1: GUIDED CURRICULUM SANDBOX (TWO-ZONE SPLIT) */}
         {activeTab === 'curriculum' && (
           <section id="curriculum" className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             {/* Left / Main Interactive Stage (67% width on desktop) */}
             <div className="lg:col-span-8 space-y-6">
-              {/* Quick Jump Strip for All 4 Volumes & Newly Researched Chapters 13-17 */}
+              {/* Quick Jump Strip for the 4 Volumes & Chapters 13-17 */}
               <div className="bg-white border border-slate-200 rounded-xl p-4 space-y-3">
                 <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100">
                   <span className="text-xs font-mono text-slate-500 flex items-center gap-1.5">
@@ -1116,6 +1140,7 @@ export function App() {
                         <button
                           key={vol.id}
                           type="button"
+                          title={`${vol.title} · PDF ${vol.pages}`}
                           onClick={() => {
                             setSelectedVolumeId(vol.id);
                             if (firstChapIdx >= 0) selectChapter(firstChapIdx, 0);
@@ -1161,7 +1186,7 @@ export function App() {
               </div>
 
               {/* Active Chapter / Unit / Lesson Header Deck */}
-              <div className="bg-white border border-slate-200 rounded-xl p-6 space-y-4">
+              <div id="lesson" className="scroll-mt-24 bg-white border border-slate-200 rounded-xl p-6 space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500 font-mono tabular-nums">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="text-sky-700 font-semibold">
@@ -1375,7 +1400,7 @@ export function App() {
                   </div>
 
                   {/* Exercise Step Selector */}
-                  <div className="flex items-center gap-1.5">
+                  <div className="flex flex-wrap items-center gap-1.5">
                     {currentLesson.exercises.map((ex, eIdx) => {
                       const done = !!completedExercises[ex.id];
                       const active = selectedExerciseIdx === eIdx;
@@ -1403,6 +1428,7 @@ export function App() {
 
               {/* Interactive Exercise Stage */}
               <ExercisePlayer
+                key={currentExercise.id}
                 exercise={currentExercise}
                 exerciseIndex={selectedExerciseIdx}
                 totalExercises={currentLesson.exercises.length}
@@ -1412,22 +1438,22 @@ export function App() {
               />
             </div>
 
-            {/* Right Zone: Complete 17-Chapter / 60-Unit Syllabus Navigator (33% width) */}
+            {/* Right Zone: Syllabus Navigator (33% width) */}
             <aside className="lg:col-span-4 bg-white border border-slate-200 rounded-xl p-6 space-y-5">
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <h3 className="text-base font-semibold text-slate-900">
-                    17-Chapter Syllabus Index
+                    {CURRICULUM_STATS.chapters}-Chapter Syllabus Index
                   </h3>
                   <span className="text-xs font-mono text-slate-500 tabular-nums">
-                    4 Vols · 60 Units · 161p
+                    4 Vols · {totalUnitsCount} Units · {CURRICULUM_STATS.pdfPages}p
                   </span>
                 </div>
 
                 {/* Volume Filter Tabs in Syllabus Index */}
                 <div className="flex flex-wrap gap-1">
                   {[
-                    { id: 'all', label: 'All (17)' },
+                    { id: 'all', label: `All (${CURRICULUM_STATS.chapters})` },
                     { id: 'vol1', label: 'Vol. I (1–6)' },
                     { id: 'vol2', label: 'Vol. II (7–10)' },
                     { id: 'vol3', label: 'Vol. III (11–12)' },
@@ -1477,7 +1503,7 @@ export function App() {
                     type="text"
                     value={chapterFilter}
                     onChange={(e) => setChapterFilter(e.target.value)}
-                    placeholder="Filter 17 chapters or 60 units (press Enter to jump)..."
+                    placeholder={`Filter ${CURRICULUM_STATS.chapters} chapters or ${totalUnitsCount} units (press Enter to jump)...`}
                     className="w-full px-3 py-2 pr-8 text-xs rounded-lg border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:border-sky-600"
                   />
                   {chapterFilter && (
@@ -1561,13 +1587,13 @@ export function App() {
                   )}
                 </div>
 
-                {/* Recent Searches & Previously Viewed Units/Chapters List */}
+                {/* Units opened lately */}
                 {recentItems.length > 0 && (
                   <div className="pt-2 border-t border-slate-100 space-y-2">
                     <div className="flex items-center justify-between text-xs">
                       <span className="font-mono text-slate-500 flex items-center gap-1.5">
                         <Clock className="w-3.5 h-3.5 text-slate-400" />
-                        Recent searches
+                        Recently opened
                       </span>
                       <button
                         type="button"
@@ -1591,7 +1617,7 @@ export function App() {
                               setSelectedUnitIdx(item.unitIdx);
                               setSelectedLessonIdx(0);
                               setSelectedExerciseIdx(0);
-                              setActiveTab('curriculum');
+                              openLesson();
                               recordRecentNavigation(item.chapterIdx, item.unitIdx);
                             }}
                             className={`group flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-lg border text-xs transition-colors cursor-pointer ${
@@ -1623,7 +1649,7 @@ export function App() {
                                 type="button"
                                 onClick={(e) => removeRecentItem(item.id, e)}
                                 className="p-0.5 text-slate-400 hover:text-slate-700 rounded transition-colors cursor-pointer"
-                                title="Remove from recent searches"
+                                title="Remove from this list"
                               >
                                 <X className="w-3 h-3" />
                               </button>
@@ -1640,7 +1666,6 @@ export function App() {
                 {filteredChapters.map(({ ch, idx }) => {
                   const isCurrent = idx === selectedChapterIdx;
                   const isSearching = chapterFilter.trim().length > 0;
-                  const isNewChap = ch.number >= 13;
                   return (
                     <div key={ch.id} className="py-3 first:pt-0 last:pb-0">
                       <button
@@ -1651,10 +1676,9 @@ export function App() {
                         }`}
                       >
                         <div className="flex items-center justify-between text-xs font-mono tabular-nums">
-                          <span className={isNewChap ? 'text-sky-700 font-bold' : 'text-slate-500'}>
+                          <span className="text-slate-500">
                             {getVolumeForChapter(ch.number).number.toUpperCase()} · CHAPTER{' '}
-                            {String(ch.number).padStart(2, '0')}{' '}
-                            {isNewChap ? '· NEW' : ''}
+                            {String(ch.number).padStart(2, '0')}
                           </span>
                           <span className="text-slate-400">p.{ch.units[0]?.pageStart}</span>
                         </div>
@@ -1698,7 +1722,7 @@ export function App() {
         )}
 
         {/* TAB 2: PDF BOOK VIEWER & EXPORT STUDIO */}
-        {activeTab === 'pdf_book' && <PdfBookStudio />}
+        {activeTab === 'pdf_book' && <PdfBookStudio chapter={currentChapter} />}
 
         {/* TAB 3: VARNAMALA PHONETICS LAB */}
         {activeTab === 'phonetics' && <PhoneticsLab />}
@@ -1711,21 +1735,22 @@ export function App() {
 
         {/* TAB 6: PARADIGMS & SENTENCE BUILDER */}
         {activeTab === 'paradigms' && <ParadigmExplorer />}
+        </div>
       </main>
 
       {/* Quiet Editorial Footer */}
       <footer className="border-t border-slate-200 bg-white py-6 px-6 mt-12 print:hidden">
         <div className="max-w-[1360px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <div className="font-devanagari">
-            संस्कृतम् — Complete Curriculum (17 Chapters · 60 Units · 161 PDF Pages) · शुभं भवतु · सत्यमेव जयते
+            संस्कृतम् — Complete Curriculum ({CURRICULUM_STATS.chapters} Chapters · {CURRICULUM_STATS.units} Units · {CURRICULUM_STATS.pdfPages} PDF Pages) · शुभं भवतु · सत्यमेव जयते
           </div>
           <div className="flex items-center gap-4">
             <a
               href="/Sanskritam-Curriculum.pdf"
-              download="Sanskritam-Curriculum-17-Chapters.pdf"
+              download={`Sanskritam-Curriculum-${CURRICULUM_STATS.chapters}-Chapters.pdf`}
               className="text-sky-700 hover:underline font-medium"
             >
-              Download Updated PDF (161p)
+              Download PDF ({CURRICULUM_STATS.pdfPages}p)
             </a>
           </div>
         </div>
